@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at": "2026-11-28T07:36:47.055706+00:00",
-  "last_success_at": "2026-11-28T07:36:47.055706+00:00",
-  "status": "ok",
+  "checked_at": "2026-11-28T16:48:38.199357+00:00",
+  "last_success_at": "2026-11-28T16:48:38.199357+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Electric Coin Company",
@@ -11,8 +11,8 @@
     },
     {
       "name": "Zcash Foundation",
-      "status": "ok",
-      "matched": 0
+      "status": "error",
+      "error": "ParseError"
     },
     {
       "name": "Cointelegraph",
@@ -22,17 +22,17 @@
     {
       "name": "CoinDesk",
       "status": "ok",
-      "matched": 1
+      "matched": 0
     },
     {
       "name": "Google News EN",
       "status": "ok",
-      "matched": 91
+      "matched": 92
     },
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 25
+      "matched": 23
     }
   ],
   "items": [
@@ -63,19 +63,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "a5d433b646e57a6be047",
-      "title": "November 27, 2026: ZEC 15 min · 7:30–7:45 PM EST Crypto Prediction Market - Robinhood",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTXhqdFByWWpaY1FiNnd2bFlZemEyOFlSaG1Bckl5RXA5TEpUUmtva3lWUGVIWW1QSWlPdWNveFMxRXNEckFRR2RMa1hhVkQxX0lSNWJ1N0RlaEQ2aGhiNnA4T2pfU0hLMW9IOEpxNHRKU0Y0ZGFLNjB5VUc5UUN3Z1J2VjlndEVmajZHcXp0Y043cFJ4V25YZ21kNTdVcXZF?oc=5",
-      "source": "Robinhood",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-28T00:35:21+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "70bc4562f6de6b5ca77f",
       "title": "Zcash advances post-quantum security with Epoch project to protect private transactions by 2027. - Pluang",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UT3diNkp4dU1JcXAtb01SckFyV2VqNHpHRDFvRlhRd0JpUE1UOGVZOWZKTzgwT1F0Qk5ZRHNsZlJob2dIa2p2aENJd0VUcFlBS28zZjhBZ1N0YmEzT1lJWEZaZWo2S1ExQWdNT2l1OEFMV3pxcHVzQVNaLUJvWDQ?oc=5",
@@ -83,6 +70,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-28T00:29:49+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "23ef28d17b0247506324",
+      "title": "Pomp in Lagos, as LASUED hosts 81st SSANU ZEC, 2026 Women Conference - The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzA2ZjNCb3EtY3l3V3hwSHNvUDFpemIxS19oQnVvZUtpT20zR1cxOWRiQ1JqSWt5dEtUV3JjRF9pemw0WVlnTWpKRGRyY0tBcTN5Rm1WcFFDWFhteDZjX211YThRTlJoaWJlSkcwT213aEdzcTA4NGpkekNfTE90bjNuMzV1bjdGUzRFTmd3?oc=5",
+      "source": "The Sun Nigeria",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-28T00:06:58+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -115,10 +115,10 @@
       "verification": "未独立核实"
     },
     {
-      "id": "e1f9c6036b83ffff954f",
-      "title": "Zcash Price Prediction: Drop to $600 Likely Despite Today’s Jump - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQODdIQVp5cnVUeW9zanpHUlpsVnlXM3pIVWZHS0Z0ajgxVkxLZXVQYVA1RmhQQnVIakk5MDlyUUNzWjRjTnowX2NpTzNoUlQyM2Eya2hQYXlMeG1RNUw1Y0ZjWTBOcmZURC1JMmVJZkhhelNkdDhROXlMNDVpVGtVRFBrME5oUkN6RjFQZFNVLWFzRWtab3drOE1EZFpheDNEdzg2dUVVRzU0NE93YkZpQTB3?oc=5",
-      "source": "FXEmpire",
+      "id": "b2d4c4b0995a33ac9c2d",
+      "title": "Zcash Price Prediction: Drop to $600 Likely Despite Today’s Jump - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQclZEbEtyNlc1V3R3UVdCWE81OG13dVZOa3lqYzlPekprOV9hNUJxSGstWEJucjY1RW45R3MwU1M0UlE2M3VSbmlZN3JTMG5QTXZqaEZiVV9wdXZKTVNZSHM1eXU2aG9LaTMzNXZoc0s5ckkzcXItenVTLUM0MF8wS0E3YW5Zdkk?oc=5",
+      "source": "Yahoo Finance UK",
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-27T14:17:34+00:00",
@@ -128,10 +128,10 @@
       "verification": "未独立核实"
     },
     {
-      "id": "b2d4c4b0995a33ac9c2d",
-      "title": "Zcash Price Prediction: Drop to $600 Likely Despite Today’s Jump - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQclZEbEtyNlc1V3R3UVdCWE81OG13dVZOa3lqYzlPekprOV9hNUJxSGstWEJucjY1RW45R3MwU1M0UlE2M3VSbmlZN3JTMG5QTXZqaEZiVV9wdXZKTVNZSHM1eXU2aG9LaTMzNXZoc0s5ckkzcXItenVTLUM0MF8wS0E3YW5Zdkk?oc=5",
-      "source": "Yahoo Finance UK",
+      "id": "e1f9c6036b83ffff954f",
+      "title": "Zcash Price Prediction: Drop to $600 Likely Despite Today’s Jump - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQODdIQVp5cnVUeW9zanpHUlpsVnlXM3pIVWZHS0Z0ajgxVkxLZXVQYVA1RmhQQnVIakk5MDlyUUNzWjRjTnowX2NpTzNoUlQyM2Eya2hQYXlMeG1RNUw1Y0ZjWTBOcmZURC1JMmVJZkhhelNkdDhROXlMNDVpVGtVRFBrME5oUkN6RjFQZFNVLWFzRWtab3drOE1EZFpheDNEdzg2dUVVRzU0NE93YkZpQTB3?oc=5",
+      "source": "FXEmpire",
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-27T14:17:34+00:00",
@@ -193,11 +193,37 @@
       "verification": "未独立核实"
     },
     {
+      "id": "551a352a38a3112e0ad4",
+      "title": "Zcash plans to phase out Sapling privacy pool t... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHBXQ1oxa1JESUkxSTdwNkI2bjhwTm0tU0FfTnl3MVRKbkF3NG9NZzBWcTRvbGxDa0JJTERzZlJtdVJrMTExUjJEalhRTm14RDVTblBoc1FuREM0SS0temswMXJ2b1NxMXNXUmpJT0ZVME02RlRyOHRnRDhzUkphMThFSFZVSHdiVzVYZ1JEc2R3WlVxb18wY3U0dUg5V1dFX3Rv?oc=5",
+      "source": "Pluang",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-27T08:45:17+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "6939cceca7ea5a82bb25",
       "title": "ZEC at $750.99 Crosses an Arithmetic Price Level in CMC Data - CoinMarketCap",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TVXp5U21PcDhNWlViaS1mY19hZVZXTWswM3hGRzlIaXBrNXFCVDcyRjBGQzN6cGpTVXVJek5hRlBCbEJKMHZURHhMT3VkUG14RDNFZ1VDdjA5OElGRzJPU0F5Sk9SQmRKUTJ1dGd1VS0?oc=5",
       "source": "CoinMarketCap",
       "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-27T08:36:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "325d7692b210fbe162a1",
+      "title": "ZEC 在 CMC 数据中以$750.99 突破一个算术价格位| 头条资讯 - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90cUM0aHBZSVdDNUNjSkF5YldSU2xQdzdkS3Y5dFFIeDFaRl9TX0llaEw3alNPNVh3cy1qM0N6T21meEZkU1BaWUdNNF90U0ZrUngycEFCRHNuUTNMa01qUEN0Y2hhQXc0QzI1ZTVwejZ4NnhO?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-11-27T08:36:00+00:00",
       "event_time": null,
@@ -362,19 +388,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "38e9bc986cf13e36c2f1",
-      "title": "Loracle cuts 29% of leveraged Zcash position, l... - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1Y0cmpLY3kxSFBzaVFJNlpEYUt0cmN3dGNRbXFJZmZEdFlGeVRVVlRKYTNhRXV0TnNBQmlyT3FwUWRWbHpYbjdWZUdMOUFZMEdTSndqYzFoRnNRN3F5NFdlUXhXTGw5YzVWV3liMFB3S21NeWFrdlBqQ0tIWWk1ci0xLUF1STk2aHVsR09hWGNzTHk1dWtaQTJR?oc=5",
-      "source": "Pluang",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-27T00:23:50+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "9735f0d76e0dd36f1c93",
       "title": "Zcash developers urge retiring Sapling pool hol... - Pluang",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaGZuMnZZUFItOHNGbS1Pa09mNkY3WjlFMTI4QkZvVTUtd0stTW84M2FkMm9iSTNTOGJoeF9XRHpsX0sxLWxabExrMC1wRVdYczZSVjg2ajBGZ0pYTWhGUnQ1bE8tRm8ydWs1c182ekxVQ2hobnRvVjlnUHBNVjYtMFRCLUpxTXgyTUMySDcxNUIwQms?oc=5",
@@ -382,19 +395,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-27T00:05:46+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "f0d4f956a016922387a5",
-      "title": "ZEC’s Fourth-Largest Long Trader Loracle Stops Out of 29% of Position, Still Holds $4.52 Million Long - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSUV1eEcxcmVqUzlUc252RFlhaW1iOUZqbWIyYU5GREUtQkRnMVYxWXlFSFF2cVRsLU1qTGE0SHhKZGxaMkJJcXRNU1RPZzhmaXRqeG8wN1h5WEl3dVlISlN3Y0ZJenBXQVViUTR2ZEc2NEJxZ21mVGN2bFdqNDAzTDFOTHh5cEJWUlJMSnZSVjdKdllXNUZORzZmZ2dRMkpkS0RCMHVxRGUzSGh0MFc0Vl92TXNTcXJtNGlWRkkwUTgyaEE2aFBCb0x3d0dkc1pOMWNCOFVjcU1mUVpkYnRadkI3SFRZaE5tNW5JNXdXNTh6UGc?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-27T00:04:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -427,6 +427,32 @@
       "verification": "未独立核实"
     },
     {
+      "id": "881bea155a6aebdc73bd",
+      "title": "Zcash developers plan upgrades to enhance priva... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLV9BeWU2OUJnQXdrVi1iS0d6R1hWamFkb2J2Q1FwMENfVzZENVdDdi00c1RPRkVxOWl3dTM5aHdZMHM0QlpBZ25LblJRRTZvaDBCT1ZnR0Q1SzZJenNDOVZkRnE0QVZ3Q21WR1I5dS1McVBfRmZpdUpyb3ktbEtoUnk3eVVFbzZQMW9kOWdNR043eTQ1?oc=5",
+      "source": "Pluang",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-26T21:43:21+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：upgrade",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "67fcf74b83362921bfe5",
+      "title": "Zcash (ZEC) Drops 3.59% Amid Whale Deposits, Liquidations - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWUZZeDIyZGFYNU1aZkZ4YzBLMVhqU05ueEljWXk2MUpRSDBCZFExSkl1TnZBYm4tNGM0cngydW1XSENRNTVMSnFDTVpRUXVnVzZmbV8xYUd6SEVHX2hvbENjLUFaVkw2SU1VdFo2bm8?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-26T21:06:30+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "895b37435434ccdccf6f",
       "title": "Zcash Developers Map Out Response to Possible Cryptographic Breakthrough - CryptoPotato",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbUJaaEQyUDlHS0Z1cDU0b2NaR1dhYjduZDlXZTJnekg0UFhzb24wbUVzQmRjanpMSDNuNjVNcXZEOGQzV0I4R3RQc3VQRlYzMWNLQ1B6VHhWOWlGQjZvWEFhb3FoeDk2UlpndVhTVTdhN0hXMHhnM1lCMmt4OFBwUEhqcFlsTVVpMURtZmtiRGxWTlJ2MUJjbnExTUU0eTA?oc=5",
@@ -434,19 +460,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-26T20:50:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "2cbb50edb5c297b9d510",
-      "title": "Cypherpunk posts first profitable quarter from Zcash mining - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUJ1NHJBRXJrWXdodThQTzNyNXk5Q2EybWV5aU5za1NrNVlwMVQ3MGQxV2tqXzR1UVV2b3dHdi04YWxzdGpjbzRhOTNxcTFOMGktdDdYVk5LZVUxbkRQd3NpdzZSLTlQNzgxNnVRNEhDbVJxbjJKeFhVM0lhdG5xMHlR?oc=5",
-      "source": "Crypto Briefing",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-26T20:28:43+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -668,19 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-26T13:22:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "7b104aa15fb99a15eb0d",
-      "title": "Dormant Zcash Whale Wakes Up, Moves $11.39 Million ZEC and Sends $5.66 Million to Kraken - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90eGx5bk0xWGxHWmdObDdIQ1V0WUVYZi1YUldPaHdYcnNBbjBvRWZJU196dmpVMUdaWjkyUm1kRndJNlhiRm1keXhaelNfNExSVW1oOFFpbmhxb3NoZDdfdWJBMlVIOG5ndV96Wm5NR0xENUNpX0E?oc=5",
-      "source": "BigGo Finance",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-26T11:35:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
