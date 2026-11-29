@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-11-29T13:14:44.952239+00:00",
-  "last_success_at": "2026-11-29T13:14:44.952239+00:00",
+  "checked_at": "2026-11-29T21:40:20.271201+00:00",
+  "last_success_at": "2026-11-29T21:40:20.271201+00:00",
   "status": "ok",
   "sources": [
     {
@@ -27,15 +27,41 @@
     {
       "name": "Google News EN",
       "status": "ok",
-      "matched": 91
+      "matched": 94
     },
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 18
+      "matched": 21
     }
   ],
   "items": [
+    {
+      "id": "7c5daa84b20d14029d08",
+      "title": "Zcash (ZEC) price rises 3.27% in one hour with significant short liquidations. - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFJTRHk5NTU3cllzMTh6NklIRTg3Qnl0Q3BZaTR6T0ZRWVU1SXQybjBubVZTM1NSZ1F1eHBEUGdVXzZ4b1ItWXVGZGREbGM3R2Q2T0s5U25kZEpyNHdaYkJlMGwydkk3TUR4WXN6UFJQVWVqRVlVMWd1dl9EaFU5Z3hPaVVWUGQ2dEh2WDNqczBVb0xDNWd5aHdHY3NkTDI0Vm51enZPelNBLWctb1E?oc=5",
+      "source": "Pluang",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-29T13:47:53+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "ef729028327ecdc8dfd1",
+      "title": "Zcash Rises 3.27% in One Hour to $738 as Short Liquidations Reach $860,000 - www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45RHk1YkJyRHY3eFR5dC1QakZFSTVhYUxvYld6N0VOSkdLTFNxMHJqdTFHWU8yZGtWcnJIMGk2bU1sSlVDN3FFb1lkNXRQaHFsSzdJX3RtT3BkUQ?oc=5",
+      "source": "www.tokenpost.com",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-29T13:25:17+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "8a41cc19b0cc0efd8b94",
       "title": "Zcash (ZEC) jumps 3.12% in one hour despite 24-hour dip, hitting $715 on Binance - Pluang",
@@ -50,10 +76,10 @@
       "verification": "未独立核实"
     },
     {
-      "id": "10240532eb1925023548",
-      "title": "Zcash Rises 3.1% in One Hour to $715 as Short Liquidations Top $1 Million - www.tokenpost.com",
+      "id": "7e98ece4765e327e48b2",
+      "title": "Zcash Rises 3.1% in One Hour to $715 as Short Liquidations Top $1 Million - TOKENPOST",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhZHhzVXpDZ1p0SURTVlpxX3pMV280M1NDQUZONlJHdWxxQVVvc1MzSzlOY0R6T1k1amlQU2F1d0NYNGFURl8zRDZmV1RMbFVTTU5NMFA0YmVJQQ?oc=5",
-      "source": "www.tokenpost.com",
+      "source": "TOKENPOST",
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-29T11:44:07+00:00",
@@ -141,13 +167,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "e812e7efc436caace30b",
-      "title": "Zcash Shielded Assets (STAMP) 价格预测 | 2026、 2027、2028、2030 及未来走势 | MEXC - MEXC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55ZHFNZ0dkdHR3YnBTMmxIVlhtZHBMc21qM0Q2XzBBLV9BdUFKNUN6YTJRcDlVWkpUNF9OX2M3d3ZpUWNtVjlvczlZQWNhYVVCSGRUTk5FUVNjQWxwWXdkZ0RPWVBXTDBsdEFQOWtQQVZfMXBMVUE?oc=5",
+      "id": "42f1be52a1b05f2684ea",
+      "title": "ZEC 兑 BAM：将 Zcash 转换为 波斯尼亚可兑换马尔卡 | 实时 ZEC 兑 BAM 价格 | MEXC - MEXC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZM2p2RW1NSnJLbXlab3VGM3dfUUI5YkVhRzNFNVhjcjJ6NEMya01HcHN3ZTU1cFdpLTFpRU16M3pFM3VZSXZwVHAySXd2VmZrSTdqQg?oc=5",
       "source": "MEXC",
       "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-11-29T01:00:00+00:00",
+      "published_at": "2026-11-29T03:07:12+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -161,19 +187,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-28T23:40:37+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "3e4948a9cf3c866ad16d",
-      "title": "Zcash Reverses Part of Rally as November Selling Pressures Token - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IUW5RaFZZT1VUTkF0WDFEWnBKWXoxMVNaaElCOEpzc2ZwTzh6QWFrMWx5M2ZiMU9lRlpoWHV3bXRpMWF6QkhjX1B0MENYQWdWVUJqdXlqalp1cUk?oc=5",
-      "source": "www.tokenpost.com",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-28T22:56:11+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -232,19 +245,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "35843597c81b0dc73657",
-      "title": "Zcash Shielded Assets 今日价格：STAMP 兑 USD 实时价格图表和市场数据 - MEXC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rcGxzU2lQQzhZOVcyZkp3QlkyQ05zaU1iV2d1aWhPUzBONmdzMWF2QlVtX0lna1pXb0RVZzVaOU53bHpFeVgwckV5N2tMekFJcFUtUGk5T2VJWjljRnBBV1FpcHJ2U2M?oc=5",
-      "source": "MEXC",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-11-28T06:00:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "70bc4562f6de6b5ca77f",
       "title": "Zcash advances post-quantum security with Epoch project to protect private transactions by 2027. - Pluang",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UT3diNkp4dU1JcXAtb01SckFyV2VqNHpHRDFvRlhRd0JpUE1UOGVZOWZKTzgwT1F0Qk5ZRHNsZlJob2dIa2p2aENJd0VUcFlBS28zZjhBZ1N0YmEzT1lJWEZaZWo2S1ExQWdNT2l1OEFMV3pxcHVzQVNaLUJvWDQ?oc=5",
@@ -271,16 +271,16 @@
       "verification": "未独立核实"
     },
     {
-      "id": "afd1b7e77b3009eb3ea6",
-      "title": "Shielded Labs Weighs Post-Quantum Designs for Zcash Shielded Pool - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWN1c1N1lPV3l5YXlHNXpTMzBNQmJnYkYtRkZHRm5QdW02bGRsTEtZNUdUZzJ5UXVrai1kaTExWU1fZmJjOFdaZ0EzdG5OZEMxWTlIMk84YnB1d0U?oc=5",
-      "source": "www.tokenpost.com",
+      "id": "46c7027ed040195fe76b",
+      "title": "Zakura plans a freeze-and-recover path for 400,000 ZEC in Sapling - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWVFreFhuc3YtNDZGN1hhb2JEd0wtd2h0a1dsa3ZvNGw4clFsbjVsbDhLQ0VvdEh4VkYzSTB1Q1k1MzcxNUQtbFl6aFFwT09mNHJ1U09BUks4NGJtalBQYURYaXBTWXR3RDFLWjl4U2N6YXJnSVY1TlFMYTRRQkJnWXR1R3g?oc=5",
+      "source": "CryptoRank",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-11-27T23:07:16+00:00",
+      "published_at": "2026-11-27T20:18:35+00:00",
       "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
+      "sentiment": "偏利空",
+      "basis": "标题关键词：freeze",
       "verification": "未独立核实"
     },
     {
@@ -291,19 +291,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-27T18:08:33+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "a282c16f2864606edd4c",
-      "title": "Zcash Falls 3.25% In One Hour To $731 As Long Liquidations Reach $740,000 - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aMDVySXlOR2VtS1VKUzFRTlZDNXZEaGphUHpnNnpvQlNDZHY5UGQxaEtQTXpTY2pubWJFWDBvb3Y4UnUzZmhxcm5IbjN2enZQMHFWMks2b1NjZw?oc=5",
-      "source": "www.tokenpost.com",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-27T17:43:28+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -323,6 +310,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "e1f9c6036b83ffff954f",
+      "title": "Zcash Price Prediction: Drop to $600 Likely Despite Today’s Jump - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQODdIQVp5cnVUeW9zanpHUlpsVnlXM3pIVWZHS0Z0ajgxVkxLZXVQYVA1RmhQQnVIakk5MDlyUUNzWjRjTnowX2NpTzNoUlQyM2Eya2hQYXlMeG1RNUw1Y0ZjWTBOcmZURC1JMmVJZkhhelNkdDhROXlMNDVpVGtVRFBrME5oUkN6RjFQZFNVLWFzRWtab3drOE1EZFpheDNEdzg2dUVVRzU0NE93YkZpQTB3?oc=5",
+      "source": "FXEmpire",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-27T14:17:34+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "b2d4c4b0995a33ac9c2d",
       "title": "Zcash Price Prediction: Drop to $600 Likely Despite Today’s Jump - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQclZEbEtyNlc1V3R3UVdCWE81OG13dVZOa3lqYzlPekprOV9hNUJxSGstWEJucjY1RW45R3MwU1M0UlE2M3VSbmlZN3JTMG5QTXZqaEZiVV9wdXZKTVNZSHM1eXU2aG9LaTMzNXZoc0s5ckkzcXItenVTLUM0MF8wS0E3YW5Zdkk?oc=5",
@@ -336,13 +336,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "e1f9c6036b83ffff954f",
-      "title": "Zcash Price Prediction: Drop to $600 Likely Despite Today’s Jump - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQODdIQVp5cnVUeW9zanpHUlpsVnlXM3pIVWZHS0Z0ajgxVkxLZXVQYVA1RmhQQnVIakk5MDlyUUNzWjRjTnowX2NpTzNoUlQyM2Eya2hQYXlMeG1RNUw1Y0ZjWTBOcmZURC1JMmVJZkhhelNkdDhROXlMNDVpVGtVRFBrME5oUkN6RjFQZFNVLWFzRWtab3drOE1EZFpheDNEdzg2dUVVRzU0NE93YkZpQTB3?oc=5",
-      "source": "FXEmpire",
+      "id": "d92f609e924b4dd1ed04",
+      "title": "Zcash (ZEC) Price Prediction 2026, 2027–2030: Privacy Coin Growth Ahead - Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoU3dVWkJENVR3LUlKcVlnZnVCbFBSNXJ4NmpVdUhRbk8xYmJVbjRvZzBfdGNNRVdPSXN3LXJlaEotYnhhakI0X25Dd0kzanRUYmkwSlB1cURULTIyT3RaLWdsSzNWRE9vZHR0NWdpVU5LdmNt0gF6QVVfeXFMT1RvVFdPZ25LSC04T25ZSEJyZ3hHUEpHdzhDbkRUQWZ4YWhXX0hGLThKczlNUVZiSHoxUXlfcHN1S2x1YWZVOUcxOTM3YVMtY3pvUlBxNGUzRjZjUnEyRUplX1FuTl9mdU5lT1dQanRybVRCV0RmMk5OdUE?oc=5",
+      "source": "Coinpedia",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-11-27T14:17:34+00:00",
+      "published_at": "2026-11-27T11:02:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -466,6 +466,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "c68d8689098f55838a15",
+      "title": "Zcash (ZEC) Price Prediction: Today, This Week, 2026 to 2040 - CoinDCX",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oTVVSd0xLaFRFTkJOS2JOZ0ZXaENBR3NaX1VqRFJMR1M4MzlOMUlGbXpHTFhnNFVGaVRsbjkyaTh5R1RnX2hvZDN5emJtWF9zSERfZms3dFJ2bGtjeHl3bVlhdnY?oc=5",
+      "source": "CoinDCX",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-27T06:13:01+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "189df5d8a973a7b71fdd",
       "title": "数据：某 OG 巨鲸在沉寂 9 年后将价值 1139 万美元的 ZEC 存入 Kraken - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PNmcwRm5zcGxMbkd4dlByclI4THRiUVVuRjBWWjVCM0ZVdVpCTkhNN21vT1Y4REFrNFNuNE5TVzNpNThJUDUxc25VTTJYQmJqWldfLVlEZ2JuUmpI?oc=5",
@@ -499,19 +512,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-27T04:42:59+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "b63922f03a7848f41d45",
-      "title": "Zcash Rises 10% as Futures Inflows Outpace Spot Demand - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wMGtGTngxQV9mSmlLME4wYmJZZ1ZJN29JN3BiTUtDbnpTMUlCcmNQdDdWSHhNSkFzeDdFOUNoVExqZldKdko3V3EwaVVoM2FxbVd4ZHdNNUlyQQ?oc=5",
-      "source": "www.tokenpost.com",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-27T04:17:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -583,19 +583,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "88899ea21cbc82d3530a",
-      "title": "Zcash Rises 3.4% in One Hour to $730 as Short Liquidations Reach $910,000 - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BYlRCaFB5LVFWOVYtb0Q3ek5lZXNJckNScXVCbVk4ZEdRQjBtTzA3RkNsUzl6OTVEUEVQWkpQUDlKX3FCWWlqSzlrV0RhcU9vRUdVU0xRZFBiUQ?oc=5",
-      "source": "www.tokenpost.com",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-27T02:23:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "daeaf52e6d92f19c9e78",
       "title": "Zcash (ZEC) price drops 3.3% in one hour amid $1.15M long liquidations on Binance, Bybit, and OKX - Pluang",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzNtQzRjaG9wQ2NyY3diZ0JaREVuUTZmanFyS25NdjBDZ2hGMFFZckVhLWo5SjBraG5wZ19DRWQ0Xy1BN3R6WlcxSVRZaFJQR05JT3RuUHZKYlVJZUNTeFQ2VGNibU9BZXlHdXJXdndhNXVJbkhvM29RTHZTckZMZVpNT3BqSWZCTVdRSHhjVmFCVVJfUjVYMXBlTUpuZHlvWFA2TzlhNjRsdw?oc=5",
@@ -616,19 +603,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-26T23:04:30+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "55884e88479cde3b3300",
-      "title": "Zcash Drops 3.3% in One Hour to $692 as Long Liquidations Hit $1.15M - TOKENPOST",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1meVp4MTNXUlJxWlUteUFyUjhpcTRUZnd6aFRtRTg3Qk1oRHdaYWwyanN0Y1pNRWp6cktpSFBZaHVaUzh5dmR4eV9LbGpCU0hSbkxmWUwwN1BRdw?oc=5",
-      "source": "TOKENPOST",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-11-26T22:58:32+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -661,13 +635,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "2cbb50edb5c297b9d510",
-      "title": "Cypherpunk posts first profitable quarter from Zcash mining - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUJ1NHJBRXJrWXdodThQTzNyNXk5Q2EybWV5aU5za1NrNVlwMVQ3MGQxV2tqXzR1UVV2b3dHdi04YWxzdGpjbzRhOTNxcTFOMGktdDdYVk5LZVUxbkRQd3NpdzZSLTlQNzgxNnVRNEhDbVJxbjJKeFhVM0lhdG5xMHlR?oc=5",
-      "source": "Crypto Briefing",
+      "id": "895b37435434ccdccf6f",
+      "title": "Zcash Developers Map Out Response to Possible Cryptographic Breakthrough - CryptoPotato",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbUJaaEQyUDlHS0Z1cDU0b2NaR1dhYjduZDlXZTJnekg0UFhzb24wbUVzQmRjanpMSDNuNjVNcXZEOGQzV0I4R3RQc3VQRlYzMWNLQ1B6VHhWOWlGQjZvWEFhb3FoeDk2UlpndVhTVTdhN0hXMHhnM1lCMmt4OFBwUEhqcFlsTVVpMURtZmtiRGxWTlJ2MUJjbnExTUU0eTA?oc=5",
+      "source": "CryptoPotato",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-11-26T20:28:43+00:00",
+      "published_at": "2026-11-26T20:50:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -681,6 +655,32 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-11-26T19:26:40+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "2966b7c2d122c2579073",
+      "title": "Zcash Climbs 5.63% in Four Hours to $713 on Spot Market - TOKENPOST",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWUNWd0lHU3ppVWNEcl91XzVOMFF3VGRucWN1NHhOOF9OYzZyYm5OeWNvQ2dOMDVwMm5jcTRVZWxidkI0Uk1FVzdmb3lNeEdZX3lKcVFkdFFiQQ?oc=5",
+      "source": "TOKENPOST",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-26T19:07:46+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "2523154f84256f563ce2",
+      "title": "Zcash ZEC (ZEC-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LWUF3VTYyMmFad2tQamthVmVhT3dPWlh5NG01LUtxbm42S0pOU2R0Q2FQZHVlOHBhV29xSzdsTEExX21FTTd2cTNObTc3RlBQVGZLMm5n?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-11-26T16:51:03+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
