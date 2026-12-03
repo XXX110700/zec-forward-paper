@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_ts": 1796283900000,
+  "last_ts": 1796284800000,
   "above": {
     "long": false,
     "short": true
@@ -9,10 +9,23 @@
     "long": 0,
     "short": 5
   },
-  "pending": [],
+  "pending": [
+    {
+      "kind": "entry",
+      "id": "entry:short:1796283900000:1796284800000",
+      "side": "short",
+      "ts": 1796284800000,
+      "signal_ts": 1796283900000,
+      "score": 5,
+      "position": "已有模拟持仓",
+      "entry": 720.18,
+      "sl": 737.2808688719739,
+      "tp1": 699.6589573536313,
+      "tp2": 685.9782622560522
+    }
+  ],
   "lifecycle_after": 1793113200000,
   "lifecycle_seen": [
-    "entry:short:1795206600000:1795207500000",
     "signal:short:1795220100000",
     "entry:short:1795220100000:1795221000000",
     "signal:short:1795228200000",
@@ -75,6 +88,7 @@
     "entry:long:1796136300000:1796137200000",
     "signal:long:1796148900000",
     "entry:long:1796148900000:1796149800000",
-    "signal:short:1796283900000"
+    "signal:short:1796283900000",
+    "entry:short:1796283900000:1796284800000"
   ]
 }
