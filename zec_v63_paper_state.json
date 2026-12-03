@@ -2524,7 +2524,7 @@
   "long_confirm": 1,
   "short_confirm": 4,
   "max_drawdown": 9.095062000000002,
-  "updated_at": "2026-12-03T06:03:02.902455+00:00",
+  "updated_at": "2026-12-03T06:10:19.614661+00:00",
   "last_processed_close_ts": 1796277600000,
   "market_snapshot": {
     "source": "OKX public closed candles",
