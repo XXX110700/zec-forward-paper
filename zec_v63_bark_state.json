@@ -9,21 +9,7 @@
     "long": 4,
     "short": 0
   },
-  "pending": [
-    {
-      "kind": "entry",
-      "id": "entry:long:1796410800000:1796411700000",
-      "side": "long",
-      "ts": 1796411700000,
-      "signal_ts": 1796410800000,
-      "score": 5,
-      "position": "已有模拟持仓",
-      "entry": 955.86,
-      "sl": 929.3489269331008,
-      "tp1": 987.673287680279,
-      "tp2": 1008.8821461337984
-    }
-  ],
+  "pending": [],
   "lifecycle_after": 1793113200000,
   "lifecycle_seen": [
     "signal:long:1795452300000",
