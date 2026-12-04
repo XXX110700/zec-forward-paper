@@ -1,18 +1,27 @@
 {
   "version": 1,
-  "last_ts": 1796378400000,
+  "last_ts": 1796379300000,
   "above": {
-    "long": false,
+    "long": true,
     "short": false
   },
   "scores": {
-    "long": 3,
+    "long": 5,
     "short": 0
   },
-  "pending": [],
+  "pending": [
+    {
+      "kind": "signal",
+      "id": "signal:long:1796379300000",
+      "side": "long",
+      "ts": 1796379300000,
+      "signal_ts": 1796379300000,
+      "score": 5,
+      "position": "新待入场模拟信号"
+    }
+  ],
   "lifecycle_after": 1793113200000,
   "lifecycle_seen": [
-    "signal:long:1795443300000",
     "entry:long:1795443300000:1795444200000",
     "signal:long:1795448700000",
     "entry:long:1795448700000:1795449600000",
@@ -75,6 +84,7 @@
     "signal:long:1796322600000",
     "entry:long:1796322600000:1796323500000",
     "signal:long:1796332500000",
-    "entry:long:1796332500000:1796333400000"
+    "entry:long:1796332500000:1796333400000",
+    "signal:long:1796379300000"
   ]
 }
