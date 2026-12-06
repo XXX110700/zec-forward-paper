@@ -1,19 +1,8 @@
 {
   "version": "V6.3",
-  "last_processed_15m_ts": 1796553000000,
+  "last_processed_15m_ts": 1796553900000,
   "pending_signal": null,
-  "open_trade": {
-    "side": "short",
-    "signal_ts": 1796550300000,
-    "entry_candle_ts": 1796551200000,
-    "entry": 810.15,
-    "risk": 16.501524195797032,
-    "sl": 826.651524195797,
-    "tp1": 790.3481709650436,
-    "tp2": 777.146951608406,
-    "long_confirm": 0,
-    "short_confirm": 5
-  },
+  "open_trade": null,
   "closed_trades": [
     {
       "side": "short",
@@ -2683,22 +2672,39 @@
       "reason": "SL",
       "gross_r": -1.0,
       "net_r": -1.043388
+    },
+    {
+      "side": "short",
+      "signal_ts": 1796550300000,
+      "entry_candle_ts": 1796551200000,
+      "entry": 810.15,
+      "risk": 16.501524195797032,
+      "sl": 826.651524195797,
+      "tp1": 790.3481709650436,
+      "tp2": 777.146951608406,
+      "long_confirm": 0,
+      "short_confirm": 5,
+      "exit_ts": 1796553900000,
+      "exit_price": 826.651524195797,
+      "reason": "SL",
+      "gross_r": -1.0,
+      "net_r": -1.068734
     }
   ],
-  "long_confirm": 0,
-  "short_confirm": 5,
+  "long_confirm": 1,
+  "short_confirm": 4,
   "max_drawdown": 9.095062000000002,
-  "updated_at": "2026-12-06T10:48:03.511561+00:00",
-  "last_processed_close_ts": 1796553900000,
+  "updated_at": "2026-12-06T11:03:03.116038+00:00",
+  "last_processed_close_ts": 1796554800000,
   "market_snapshot": {
     "source": "OKX public closed candles",
-    "close_ts": 1796553900000,
-    "close": 809.17,
-    "rsi_15m": 46.29250364556473,
-    "atr_15m": 11.399013279515115,
+    "close_ts": 1796554800000,
+    "close": 818.51,
+    "rsi_15m": 52.99121586925521,
+    "atr_15m": 12.202655188205583,
     "score_1h": -3,
     "score_4h": -3,
-    "close_1h_ts": 1796551200000,
+    "close_1h_ts": 1796554800000,
     "close_4h_ts": 1796544000000,
     "supertrend_1h": -1,
     "supertrend_4h": -1
@@ -2712,18 +2718,17 @@
     "count": 68
   },
   "sl_confirmation_refresh": {
-    "event_id": "long:1796417100000:1796418000000:1796422500000:SL",
+    "event_id": "short:1796550300000:1796551200000:1796553900000:SL",
     "reason": "SL",
-    "decision_ts": 1796423400000,
-    "long_confirm": 4,
-    "short_confirm": 1,
-    "count": 64
+    "decision_ts": 1796554800000,
+    "long_confirm": 1,
+    "short_confirm": 4,
+    "count": 65
   },
   "recovery": {
     "mode": "historical_recovery",
     "source_cursor": 1793413800000,
     "prepared_at_ms": 1794049105074,
     "note": "Historical replay; not an uninterrupted forward run"
-  },
-  "csv_outbox": []
+  }
 }
