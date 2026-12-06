@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_ts": 1796568300000,
+  "last_ts": 1796569200000,
   "above": {
     "long": false,
     "short": false
   },
   "scores": {
-    "long": 1,
+    "long": 0,
     "short": 3
   },
   "pending": [],
