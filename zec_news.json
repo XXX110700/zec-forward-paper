@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-06T13:16:41.143178+00:00",
-  "last_success_at": "2026-12-06T13:16:41.143178+00:00",
+  "checked_at": "2026-12-06T21:47:01.118363+00:00",
+  "last_success_at": "2026-12-06T21:47:01.118363+00:00",
   "status": "ok",
   "sources": [
     {
@@ -32,10 +32,62 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 42
+      "matched": 41
     }
   ],
   "items": [
+    {
+      "id": "53a598b24f9664943fa7",
+      "title": "Zcash Lab Rejects Coinholder Vote on Quantum Fixes, Says Engineers Hold the Reins - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92LUJLWmhvNkZTUmYyN0pqSmNGWTJqSzhOSEZubzNqRjFtMDRJamdDNDZiRDFOdllfaHpENWVPaXVuRkRLY2N1VmNrNVNiTExmd1pHNXVXQmMtVF9MeEdwRXctbVR2aTc5dmtvdm1YcWxsdGxYRWc?oc=5",
+      "source": "BigGo Finance",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-06T18:05:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "233859e8f5d80dd7d55d",
+      "title": "$ZEC 永续75倍多单，756.83开，现803.64，浮盈+463.87%。 涨... - OKX",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leS13bmdNR3QxblZTVlFLZnFUYmpta1NoaGRNVjlNdElzbmRxdk9QczU1cDh4aVlyMTh1OTBtUHRrWmJzRE45ZzVuZ2V3UUtzdXUycDNTUlczQ3J1bFJVM0RQbXo?oc=5",
+      "source": "OKX",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-06T17:43:42+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "37d6fa3c327d7981d268",
+      "title": "ZEC: a +13.47% Week Contrasts With a -38.02% Month in CMC Data - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uOXM3ZjdjNUpUQjlkQ0t3TEthM0hNWUFnajZnbkVBTFJjSHRPYUtrQndTZmFvR2xwX3dLVHJEU3VvWGprSTRSalFDaHdFcWNSZ1FnRmNySDRkb1N1R25wMHFNSzhycm15TWtzUnZKZU8?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-06T16:33:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "df5b86d0eabf96d47684",
+      "title": "ZEC：CMC 数据显示，周涨幅 +13.47%，月跌幅 -38.02% | 头条资讯 - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zN0VseVhHcjZmcHhXbjByY0NkcVlwVmRmWkl5NTg2enRSdndVd2hZNjNwV21WNVRTZENuSkNqNDJYTWhOTGJVX2VianlVcnBwVFNtNG9MRTRod3A1eFVzeXAxSEI4dkNibXh0OWdxcWdTVG5T?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-06T16:33:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "298641f0c252395fe040",
       "title": "Zcash to Launch Transparent Post-Quantum Signatures Within Weeks - TradingView",
@@ -56,7 +108,7 @@
       "source": "The Defiant",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-06T10:15:13+00:00",
+      "published_at": "2026-12-06T10:53:45+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -89,13 +141,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "d1ea72d0404b157f3a0a",
-      "title": "Zcash 社区快速投票 99.2% 赞成后量子安全 - 区块周刊BlockWeeks",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jRmVjQW1PZWFrN3BtOFdhWWdxMFYxMHI5Tk5maFFaM1RIRnkxdHNFRkdTODdJSmxxakV0VEw4UGZPQTh1dENkc2xR?oc=5",
-      "source": "区块周刊BlockWeeks",
+      "id": "c4666485670eadf614d2",
+      "title": "加密货币普涨血洗空头！BTC 冲破8万美元，ZEC 与 HYPE 续创新高 - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ25xdllmUVFfOHhURXdmMDladC1yUm5sQVN5Wk1wTVZ4a0l5Q2tZcFVieEdVVlVDd2Z3d3lybnludHpKWlFEQURtQV9nNUtUT3VOVkFyeFdMbEJxNTR4VU5LMFN6UFdtWmhoazlRZzZxN2VmRXVFRTlKLW5Xa3puLWVvZjZFVUlJX3poSVdsNUJBaXM1N1BtbTR2YjBJOFR3VzlFazZyNUpuOUZHTmNSRW0xZnVYQXdfQ29MLXprRVozUXFUTlpJ?oc=5",
+      "source": "TradingKey",
       "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-12-06T01:43:49+00:00",
+      "published_at": "2026-12-06T03:25:07+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -122,6 +174,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-06T01:05:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "5eee27df71dc2b919549",
+      "title": "ZEC: a -9.99% Day and a +15.92% Week Point Different Ways in CMC Data - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUTFqYzZWbVBBYnVMUE9nNkZYemYzbVp6ZHN1NEJMSDlKVWt4SWhrckw2U20wTHNFNmh4cDdWZkxOdHdBb000YU5WUi1rSTBMUTRtNzVYZGhTczFVanFWaEI3aHd3UGRTT1Y3YWtaVFo?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-05T20:33:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -353,6 +418,19 @@
       "title": "Why I Wouldn't Buy Zcash Even After a 50% Drop in Price - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWFiQ2RyMkVERFJ2UDRNcmxfWENURDFkSHJKNDhrQjRTNTFsaWdJN1U5YnBmWmpERXRiMk5fcC1PRUNrYXo2eFNzYV9sTFVtcXQxZ3JwUlljX28tOTE2SVYwMm5pb3JaZFdwOXphRGRMQURSS3ZBYUs1VUVBakdObUdEalRtUmtDaVRXTktuYzFhYXcxNnc?oc=5",
       "source": "Yahoo Finance",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-04T18:36:23+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "fe0add985231c18cb9ea",
+      "title": "Why I Wouldn't Buy Zcash Even After a 50% Drop in Price - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fWVoyR0oyMVlrZk1UXzVLNW1QUjhkcm4xWkFaWmNBTEpaZzE1NnN4WDNTTkNDQ0R2YzJnMVoxa2NkaWhOWFA0RFRQZEtzcFNEU3Q1NXFOSU5RUDFRM2FINlo5bVQ3bmhUbkdiWHdHa01FeVZFZGxWcXdB?oc=5",
+      "source": "AOL.com",
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-04T18:36:23+00:00",
@@ -606,84 +684,6 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "80aeb667abcb6b5f77de",
-      "title": "Why Zcash Is Up 24% Today: Zakura’s Bonsai Quantum Proposal Draws a Bid - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55WGg5NmVHZmFDVmRDeENUYWJ6VEYzd3RBTzQyNHhKenZnN29ZLUVCc1R4cUNLaGM0MGFmRFF3QkpCNDRiUTVRVDR5Q3FNSHMyU3hQUzJvZzNfUG8?oc=5",
-      "source": "Cryptonews.net",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T06:12:40+00:00",
-      "event_time": null,
-      "sentiment": "待核实",
-      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "31b6291f08587887e19f",
-      "title": "Hayes Sees Bitcoin, Zcash and Ethena as Liquidity Winners If AI Lending Unravels - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4a3llam80QzRpeWNkQWZYcm8tRTRKMDFWZ21Rb2Fzdkgzb1pxRW1sRzllVzd0NGZIQmtEUV82OTVFbVk0dzRrUERKTVYxdjVTeFdPbnRmamtMMG5FQ1o4VGdhMzE5Wkx4ckI0bjMyLWd2aDdndUE?oc=5",
-      "source": "BigGo Finance",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T06:05:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "65f3aa5fa0b6cb7dfbe4",
-      "title": "Bitcoin approaches $50,000 as Starknet, Algorand and Zcash rally amid post-quantum and AI threats - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQS0RtbTBMS2RoV3ZqMnNSSmw0c2RnSGJKY1RDOWZrbV9MYVJxUEtJNEZpbWRjZDN4WVhzWDFScnkyWFphSk43bDlRQlVNanNSUksybWFHMWFVY080aFREdlBWUmxYR19CYVMwMjVZeGZNM3pnLUd4cWVCMVBHaUVMbkJQMmJDZGJOWmp5WVZoQmp3TmNYdHhsSFdxMzFOSVNvX19vb0R1bDNPS0pXX3J5aVcwWFJCZkRSZXZ3dTBfY01sQ1Z5NTA3RVVKZmZzdFAwUWJ0WWd1dDZkeGlLaG5ULUlTRjZQUTFZ?oc=5",
-      "source": "www.tmgm.com",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T05:13:01+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "99392d8fccb77a56902f",
-      "title": "Bitcoin risks losing $50K as quantum FUD sparks STRK, ALGO, ZEC rally - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaEMtX2xpZTUtZXZ5U1ZKa2djUnhRZ3NvMmNXemt4SVl4VWluXzBBN1d3d0o4QkNqTk90c1c3cm1KRW9LVWhkMmJ0bDItM0Y3UVpBMDBmMnpsc1lTUmhoOW9yZEhrRG9IX05FdXduWjctMy1ibHZHRkFSaGRfRjZNNDUyMmVmTnJRQlZlbndWc1h1LXo0aDNkSzV2Y0pJdmY2aTY4aGdwMzVzbnQ3RzMweE14WFFTc0VNSVVlbDhsMnVXOHdsTDlkYTFQZEQ5Q0dFN2VfQThhdTN0di0x?oc=5",
-      "source": "FXStreet",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T04:41:12+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "d827627a9d57af1aa9ba",
-      "title": "ZEC Address Holds 18,800-Token 10x Long With $2.862 Million in Unrealized Gains - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZi01WV9qcHUyWElUREVSd1FEMDJUblRzVi1NQmZicHhfa2NXYmRkdF9INGZLdFZpNzc4S3I4MG9xb2tTRS0wVWpSc2s3SEswMTFhNUNia3IyVV90YXRXQXhERDVtSUVnR3dXNURNelZKYUxDYk9aeTRQa05yR1EzbGhySEpHbm9qeHF3M1dvdkhpN1ZqSDRFbWZXd3RhMklvdkVyZ3d4SDY3Tkl2Q2tpTjZYRUctUHNfeE1UdzRmN0VoTkRxOG5ZZXBVQTljRmVoVHkwLVVWd1Y?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T03:03:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "010d3686675d9bb958b8",
-      "title": "Delphi Digital Content Lead: ZEC Surpassing BTC Is Not Far-Fetched - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQlV0NTFkcGRmYmdyYzN3VUN0elBveXM2NnBJaUQ5cGhudjlsMWU5S1VreTZLWXQ2V29lc3V5R2pfMkdPaHNUazZDYkNlN0o0UkFaaTFCdlllVzVoTWZTdlFJSEJQYmFFbHNEYlBwYXZQRVpha3p0QWZOS3BPNklob2JRYnVwY1YxUXRodVFvMzdLQ256QmtQZGZzODkydERmeWg2dHZvM09qM1dJTzBsVk0zNVk0MlhRMURVSjJQbTlxTUJDU1Vn?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T02:16:00+00:00",
-      "event_time": null,
-      "sentiment": "待核实",
-      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
       "verification": "未独立核实"
     }
   ]
