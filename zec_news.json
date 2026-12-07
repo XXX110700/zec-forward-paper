@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-06T21:47:01.118363+00:00",
-  "last_success_at": "2026-12-06T21:47:01.118363+00:00",
+  "checked_at": "2026-12-07T03:20:55.414134+00:00",
+  "last_success_at": "2026-12-07T03:20:55.414134+00:00",
   "status": "ok",
   "sources": [
     {
@@ -32,7 +32,7 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 41
+      "matched": 40
     }
   ],
   "items": [
@@ -174,19 +174,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-06T01:05:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "5eee27df71dc2b919549",
-      "title": "ZEC: a -9.99% Day and a +15.92% Week Point Different Ways in CMC Data - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUTFqYzZWbVBBYnVMUE9nNkZYemYzbVp6ZHN1NEJMSDlKVWt4SWhrckw2U20wTHNFNmh4cDdWZkxOdHdBb000YU5WUi1rSTBMUTRtNzVYZGhTczFVanFWaEI3aHd3UGRTT1Y3YWtaVFo?oc=5",
-      "source": "CoinMarketCap",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-05T20:33:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -681,6 +668,19 @@
       "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-12-04T07:46:35+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "31b6291f08587887e19f",
+      "title": "Hayes Sees Bitcoin, Zcash and Ethena as Liquidity Winners If AI Lending Unravels - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4a3llam80QzRpeWNkQWZYcm8tRTRKMDFWZ21Rb2Fzdkgzb1pxRW1sRzllVzd0NGZIQmtEUV82OTVFbVk0dzRrUERKTVYxdjVTeFdPbnRmamtMMG5FQ1o4VGdhMzE5Wkx4ckI0bjMyLWd2aDdndUE?oc=5",
+      "source": "BigGo Finance",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-04T06:05:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
