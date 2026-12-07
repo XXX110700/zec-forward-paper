@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-07T03:20:55.414134+00:00",
-  "last_success_at": "2026-12-07T03:20:55.414134+00:00",
+  "checked_at": "2026-12-07T15:03:49.998955+00:00",
+  "last_success_at": "2026-12-07T15:03:49.998955+00:00",
   "status": "ok",
   "sources": [
     {
@@ -32,10 +32,36 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 40
+      "matched": 43
     }
   ],
   "items": [
+    {
+      "id": "1573766a3fa55edc79c9",
+      "title": "Cypherpunk acquires 15MW Tennessee data center for Zcash mining - Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeFRJUGdMemhUYzhZcEgyRUpQX3l3dGNuYnZ6S3Z4b1FrOWJicThPLTRnc0g4bFBuR2ZweG95bGM4Si1aaDZLdld0LTNSRWxpXzdzT09DamdLU01GMm5hRjVBRFh1SW5HTFdRdVhtRVh0elhDbmozRVFzVWRvNHd0WWl2RVRqeDh6Y182YVBGSFpNNkwzRUlNVC1xZnF2eE5MVE1YRnY5clBNMU0?oc=5",
+      "source": "Data Center Dynamics",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-07T14:48:45+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "2263ffb6b43d7641f4ab",
+      "title": "Fortitude Crypto mines 8,269 Zcash in November as hashrate hits 9.11 GSol/s - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMR3NaNGxxYmxtdjRQcU5iRF9hYmlXX3gtRGl5OFdQRkJBLV91azI5VlRtYVB0NldXOHlvZXV6ZXR4NWNDdi1CV0NoM3lGRmNrZnBkbm1GMTJLaTN0YTd6ejJ4U0xFNGRJSmNPUk9xRVV4dlFGRDNN?oc=5",
+      "source": "Crypto Briefing",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-07T14:08:16+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "53a598b24f9664943fa7",
       "title": "Zcash Lab Rejects Coinholder Vote on Quantum Fixes, Says Engineers Hold the Reins - BigGo Finance",
@@ -50,29 +76,16 @@
       "verification": "未独立核实"
     },
     {
-      "id": "233859e8f5d80dd7d55d",
-      "title": "$ZEC 永续75倍多单，756.83开，现803.64，浮盈+463.87%。 涨... - OKX",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leS13bmdNR3QxblZTVlFLZnFUYmpta1NoaGRNVjlNdElzbmRxdk9QczU1cDh4aVlyMTh1OTBtUHRrWmJzRE45ZzVuZ2V3UUtzdXUycDNTUlczQ3J1bFJVM0RQbXo?oc=5",
-      "source": "OKX",
+      "id": "38d5d9c6f7da471c7554",
+      "title": "Zcash：透明后量子签名将在数周内上线 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMmNISncxNDY3QW1VLUVuUk5kV0d0SkkyOGtVNnh0YkpadkhucVFTNHc3N250dDJ2RWxwQVRlN2hrU1c1dG1qMzZPSzRoMUFBN1N0ZTdyNWdyV1Vh?oc=5",
+      "source": "CryptoRank",
       "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-12-06T17:43:42+00:00",
+      "published_at": "2026-12-06T16:41:05+00:00",
       "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "37d6fa3c327d7981d268",
-      "title": "ZEC: a +13.47% Week Contrasts With a -38.02% Month in CMC Data - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uOXM3ZjdjNUpUQjlkQ0t3TEthM0hNWUFnajZnbkVBTFJjSHRPYUtrQndTZmFvR2xwX3dLVHJEU3VvWGprSTRSalFDaHdFcWNSZ1FnRmNySDRkb1N1R25wMHFNSzhycm15TWtzUnZKZU8?oc=5",
-      "source": "CoinMarketCap",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-06T16:33:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
+      "sentiment": "偏利好",
+      "basis": "标题关键词：上线",
       "verification": "未独立核实"
     },
     {
@@ -138,6 +151,19 @@
       "event_time": null,
       "sentiment": "待核实",
       "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "1fdcee47d3f7694f6a68",
+      "title": "$ZEC 昨天为什么突然爆拉？这轮行情到底走到哪了？ - OKX",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84NVlDX1dJQ2cyWm9zMlVDNDRfUkhJc1AwUUpkWTRGWWJBck43dWVkZGhSM083bk1RVHJVS2hIcDc3Z0ZNVlFUREVvWjZJcm15RU0tc194ODRBeWZfTVhKZ0xzNEEzTWdJMF9OZA?oc=5",
+      "source": "OKX",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-06T05:00:40+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -286,11 +312,11 @@
     {
       "id": "ef9204753e6668fa4dba",
       "title": "How to Swap Privacy Coins Like Monero and Zcash Without a Centralized Exchange - Coinpedia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHctTVdRQm1NUUpiZG03cFQ3elBjaHhFaEZLcENpVGFiQjJtWlZhMFlIMmtNdkUwV2YxamJiUktnSG55eXR6SEN3M21rMXNpcmE4Vk03WUs0WGcxRElaY2FCeGFTNk92Z0VhV21HZG5MZ3hBT3FCeHJHUHJ1aTM0bGNiclhPN24waGJaVjRpVG5KRTdDVUdMWjk1V1VlN21XZVdrQlJ6eTVQMmvSAbABQVVfeXFMUFVJNWtWZDFfcVBnLWlyNGlZMDNNbHV4SEI5OVF4eHhRY1dvek1BS0l4R1hxVjBzSHUyVHJaaHNKTUdVRmRxcUhtZzJ6M2tpdU5HVzVZdVFFMTJLcUd3OFZaRXBZV2xydzhLM2pDcFJ0T19teWZRZ1NGaTNRX2F6RW5wVDVXTDNTWktIdU5WTUpyckxfUEFNZ1ZPOTZzUGU2Y2U1UFRoMHJiOGFmUkdmMjI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUk1a1ZkMV9xUGctaXI0aVkwM01sdXhIQjk5UXh4eFFjV296TUFLSXhHWHFWMHNIdTJUclpoc0pNR1VGZHFxSG1nMnoza2l1TkdXNVl1UUUxMktxR3c4VlpFcFlXbHJ3OEszakNwUnRPX215ZlFnU0ZpM1FfYXpFbnBUNVdMM1NaS0h1TlZNSnJyTF9QQU1nVk85NnNQZTZjZTVQVGgwcmI4YWZSR2YyMtIBsAFBVV95cUxQVUk1a1ZkMV9xUGctaXI0aVkwM01sdXhIQjk5UXh4eFFjV296TUFLSXhHWHFWMHNIdTJUclpoc0pNR1VGZHFxSG1nMnoza2l1TkdXNVl1UUUxMktxR3c4VlpFcFlXbHJ3OEszakNwUnRPX215ZlFnU0ZpM1FfYXpFbnBUNVdMM1NaS0h1TlZNSnJyTF9QQU1nVk85NnNQZTZjZTVQVGgwcmI4YWZSR2YyMg?oc=5",
       "source": "Coinpedia",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-05T07:23:34+00:00",
+      "published_at": "2026-12-05T03:45:53+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -375,19 +401,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "dd8db981d4b39b4d297b",
-      "title": "Zcash (ZEC) Price Today: Bonsai Quantum Upgrade Sparks 17% Rally as ZEC Nears $1,000 - Brave New Coin",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXMxeHJlLXdQblRXN1FKNjQ1Z0JSREc4MV9CLXotM3UxUXdrSmJ4QndaazA0MU92OEhjMEZVUXR0V09wOXRyYXltaWVEZWFmX1dLS3c5UEVFWHcyTHZ4RWFJckRVSmxGNWM0SlZGaVVRNWtjVnZDamtRZEFkREN5NzZZRnVZeFlqaTZlbFRNNkxEREdoZ1J1YjgtMDdNb3dNc0VvRmZkdEpMVEhfdTVwcndR?oc=5",
-      "source": "Brave New Coin",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T19:09:11+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
       "id": "b9e91a2e6764fd69a607",
       "title": "Zcash falls more than 50% as ETF outflows mount and EU privacy coin ban nears - PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3B6WHdib2xRTTg3b19HZnpQZ05mTE9qeUZLSmJ0NVNCSUgtOUs0UFhfbF9qZy1IUG5meXN1b1o3V0JBUDc1YkRVWk1hcnJBczdNQmkyNHAtSlBadjNCem5lQ1M4ZFZZWEJYY3FuQ2ZnQ1Fwd0lERURLai1GOUdJLVpLUkxBNkZjd0JST09qZUl2a2Q2ZTlXbzB0NmZXYVFwd0p2Wnhn?oc=5",
@@ -405,19 +418,6 @@
       "title": "Why I Wouldn't Buy Zcash Even After a 50% Drop in Price - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWFiQ2RyMkVERFJ2UDRNcmxfWENURDFkSHJKNDhrQjRTNTFsaWdJN1U5YnBmWmpERXRiMk5fcC1PRUNrYXo2eFNzYV9sTFVtcXQxZ3JwUlljX28tOTE2SVYwMm5pb3JaZFdwOXphRGRMQURSS3ZBYUs1VUVBakdObUdEalRtUmtDaVRXTktuYzFhYXcxNnc?oc=5",
       "source": "Yahoo Finance",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T18:36:23+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "fe0add985231c18cb9ea",
-      "title": "Why I Wouldn't Buy Zcash Even After a 50% Drop in Price - AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fWVoyR0oyMVlrZk1UXzVLNW1QUjhkcm4xWkFaWmNBTEpaZzE1NnN4WDNTTkNDQ0R2YzJnMVoxa2NkaWhOWFA0RFRQZEtzcFNEU3Q1NXFOSU5RUDFRM2FINlo5bVQ3bmhUbkdiWHdHa01FeVZFZGxWcXdB?oc=5",
-      "source": "AOL.com",
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-04T18:36:23+00:00",
@@ -473,19 +473,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-04T18:16:23+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "bf7663b70d9f81e4e120",
-      "title": "$BTC Devs Speak Up, $ZEC Outperforms, OpenAI & NVDA Drive Lower and Hype’s Revenue ATH - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS2c4ZXNvbkpKRVZwbVZIZHg0Sm5wbDl0LXFBMkVuZ0dzRV92THM3Und3ZTBwUHI2dk0yWjJrY0g5aUV6V2NtZms5TlF1YjNmaTFTZnUxT0lCanMxbGNaMC0xdmYzN0M2akx5X3VMbDl5Wms0aTZsOHJldFRZUngtOUpPUXJqamJxSG0zMjRpR092bWc4WTc5dXBHV0c3Y0JKOVltUm9VU0pNNWcxdnFqM1R2NjdaNTQtc0JpakN0Nk5lM1doMGc?oc=5",
-      "source": "Decrypt",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-04T17:04:01+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -554,6 +541,19 @@
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "d8a154102ec30c95f58f",
+      "title": "AI sets Zcash (ZEC) price for the end of 2026 - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZcUNBS0hSY0VJT243a1B2R1NFZTlfRHp5WkZDVElPb2syaVJuU09zYUdZOXJGT19ib28tZm1KRUM3RWIwbFFpdkhiME9hamNpck1mOXNLZC1WSWc?oc=5",
+      "source": "Cryptonews.net",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-04T13:53:34+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -674,16 +674,16 @@
       "verification": "未独立核实"
     },
     {
-      "id": "31b6291f08587887e19f",
-      "title": "Hayes Sees Bitcoin, Zcash and Ethena as Liquidity Winners If AI Lending Unravels - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4a3llam80QzRpeWNkQWZYcm8tRTRKMDFWZ21Rb2Fzdkgzb1pxRW1sRzllVzd0NGZIQmtEUV82OTVFbVk0dzRrUERKTVYxdjVTeFdPbnRmamtMMG5FQ1o4VGdhMzE5Wkx4ckI0bjMyLWd2aDdndUE?oc=5",
-      "source": "BigGo Finance",
+      "id": "965d07bad223673bed36",
+      "title": "Zcash’s grants program could survive another seven years after losing nearly $44 million from its treasury - CryptoSlate",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1BHRmFYWXFhYmZOWEU1OHp0c0pVNUNudk82WFMxRnJ6Vmh3eHBLdGdXUXNqT3oyY01oNGlxNEEwellXYVZRbXQyTnRyRVNXaDZhRjdvcVNJQmpRWGc2TkZ1OGg1ZnhieUROVVJWTEhOY3dwUFJ6MnBxZ1QwemZJMmZfV0lSWXdnd09laHprMmdHQU8yTWdocnJFREN4UXk0MEdTcVBzN1l5YTAyZlJad251RDg3UFUzYkdLb0dYb0VGOURMeVp6Nw?oc=5",
+      "source": "CryptoSlate",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-04T06:05:00+00:00",
+      "published_at": "2026-12-04T07:10:00+00:00",
       "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
+      "sentiment": "待核实",
+      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
       "verification": "未独立核实"
     }
   ]
