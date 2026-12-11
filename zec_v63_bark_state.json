@@ -1,15 +1,23 @@
 {
   "version": 1,
-  "last_ts": 1797012900000,
+  "last_ts": 1797013800000,
   "above": {
     "long": false,
-    "short": false
+    "short": true
   },
   "scores": {
     "long": 0,
-    "short": 4
+    "short": 5
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "short:1797013800000",
+      "ts": 1797013800000,
+      "side": "short",
+      "score": 5,
+      "position": "模拟空单持仓"
+    }
+  ],
   "lifecycle_after": 1793113200000,
   "lifecycle_seen": [
     "entry:long:1796115600000:1796116500000",
