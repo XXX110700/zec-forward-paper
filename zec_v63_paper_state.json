@@ -1,19 +1,15 @@
 {
   "version": "V6.3",
-  "last_processed_15m_ts": 1796974200000,
-  "pending_signal": null,
-  "open_trade": {
+  "last_processed_15m_ts": 1796975100000,
+  "pending_signal": {
     "side": "short",
-    "signal_ts": 1796967900000,
-    "entry_candle_ts": 1796968800000,
-    "entry": 734.13,
-    "risk": 9.648587294294103,
-    "sl": 743.7785872942941,
-    "tp1": 722.5516952468471,
-    "tp2": 714.8328254114118,
+    "signal_ts": 1796975100000,
+    "signal_close": 710.49,
+    "atr": 6.7296835953879315,
     "long_confirm": 0,
     "short_confirm": 5
   },
+  "open_trade": null,
   "closed_trades": [
     {
       "side": "short",
@@ -2938,33 +2934,50 @@
       "reason": "SL",
       "gross_r": -1.0,
       "net_r": -1.098216
+    },
+    {
+      "side": "short",
+      "signal_ts": 1796967900000,
+      "entry_candle_ts": 1796968800000,
+      "entry": 734.13,
+      "risk": 9.648587294294103,
+      "sl": 743.7785872942941,
+      "tp1": 722.5516952468471,
+      "tp2": 714.8328254114118,
+      "long_confirm": 0,
+      "short_confirm": 5,
+      "exit_ts": 1796975100000,
+      "exit_price": 714.8328254114118,
+      "reason": "TP2",
+      "gross_r": 2.0,
+      "net_r": 1.893478
     }
   ],
   "long_confirm": 0,
   "short_confirm": 5,
   "max_drawdown": 12.378672000000003,
-  "updated_at": "2026-12-11T07:48:04.557828+00:00",
-  "last_processed_close_ts": 1796975100000,
+  "updated_at": "2026-12-11T08:03:04.139382+00:00",
+  "last_processed_close_ts": 1796976000000,
   "market_snapshot": {
     "source": "OKX public closed candles",
-    "close_ts": 1796975100000,
-    "close": 726.56,
-    "rsi_15m": 31.561638689558222,
-    "atr_15m": 5.651966948794452,
+    "close_ts": 1796976000000,
+    "close": 710.49,
+    "rsi_15m": 21.584223281475417,
+    "atr_15m": 6.7296835953879315,
     "score_1h": -3,
     "score_4h": -1,
-    "close_1h_ts": 1796972400000,
-    "close_4h_ts": 1796961600000,
+    "close_1h_ts": 1796976000000,
+    "close_4h_ts": 1796976000000,
     "supertrend_1h": -1,
     "supertrend_4h": -1
   },
   "tp_confirmation_refresh": {
-    "event_id": "short:1796734800000:1796735700000:1796741100000:TP1",
-    "reason": "TP1",
-    "decision_ts": 1796742000000,
+    "event_id": "short:1796967900000:1796968800000:1796975100000:TP2",
+    "reason": "TP2",
+    "decision_ts": 1796976000000,
     "long_confirm": 0,
     "short_confirm": 5,
-    "count": 72
+    "count": 73
   },
   "sl_confirmation_refresh": {
     "event_id": "short:1796783400000:1796784300000:1796788800000:SL",
@@ -2979,6 +2992,5 @@
     "source_cursor": 1793413800000,
     "prepared_at_ms": 1794049105074,
     "note": "Historical replay; not an uninterrupted forward run"
-  },
-  "csv_outbox": []
+  }
 }
