@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at": "2026-12-18T16:45:01.662478+00:00",
-  "last_success_at": "2026-12-18T16:45:01.662478+00:00",
-  "status": "partial",
+  "checked_at": "2026-12-18T21:04:12.855513+00:00",
+  "last_success_at": "2026-12-18T21:04:12.855513+00:00",
+  "status": "ok",
   "sources": [
     {
       "name": "Electric Coin Company",
@@ -31,8 +31,8 @@
     },
     {
       "name": "Google News 中文",
-      "status": "error",
-      "error": "HTTPError"
+      "status": "ok",
+      "matched": 28
     }
   ],
   "items": [
@@ -89,6 +89,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "e4ef97d6278958e81865",
+      "title": "Zcash NU7 主网升级激活：出块时间缩至 25 秒 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5leFZ4aURxNEl5d2szZnFQbDVSbmxUTTFVdUtIbm0tTWEtbHVjVEtjUUdyZVZzVWRZeTRQaG1hOVBESzZOLTRmX0VMVzdWcVlaRE5rZng5Y1g?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T06:59:35+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：升级",
+      "verification": "未独立核实"
+    },
+    {
       "id": "b4c1f605f31bc8652f5d",
       "title": "Zcash Price Forecast: ZEC vulnerable to downside move despite ETF inflow spark - tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNempOMnp6Y3BzN1hYNmhWTXY1MXBSTXhzRlBQakVtUVNPVnEzSHJnZUVZZU0xWjUwVC1VUENGTHlNb204MEJYUmtaVnpxT295M1dHajZ2eld2dE5lRnF3SmJVX3BzcFZocG5pdm1OVEJhU1haQzBXNllpWEx4d19XRkp6X080c0RzQ1RPMzRRZHlteUVERlRQd056WlZmUlA4dk5yQURRWVV0WnBVUFhfc1d3RUdsdzRtWUJHd0tyUnNpRFlmdFJ5dkxkNHBXRjE2aWozZFVkT2dWVzdhUGxLU1ZR?oc=5",
@@ -130,11 +143,11 @@
     {
       "id": "e7de43a3d883faa3f0cc",
       "title": "美国 NEAR、ZEC 现货 ETF 单日合计净流入 423.21 万美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wQlJZSWZHNkJEMG4xZnhLNzBrX19nZWNMTTJmdE5KQ1VTM2lWU0NQLXFxTjh3NEhGbkdSU3VJNFlLN0R6SUNOTWJuaFNUZlNhOE0yejl4N1NnV1hQOUVyNjVSaDhLUlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oN3Mwc2Nra1FfVTVJbF9NRW80Y0toQ2RzMVpQaWNfdDZJcUFaZVVXUlRlUk9tVnQ4RG9CS29zYkZUZHgxX0dmUFJJTzdnSm5FcnBhMURxLV9EVktEZzd0b3h5SWF4Zw?oc=5",
       "source": "TradingView",
       "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-12-18T01:06:00+00:00",
+      "published_at": "2026-12-18T01:06:19+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -193,19 +206,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "60719449d3c732e446bf",
-      "title": "Zcash Price Prediction: Can ZEC Break Above $845? - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVU5VYlpyNDFpckFUUVBYOWZyN0lrcUszaGRETnNEX0NkQmNZQ2JRUlQ4OHRsY09ZU0hRNlVoc0dNcE9DaFFUWWpvVVRzSUpCMVVjb2loSEs0YzBWSlBsdG0teTY1SEY0TUFQbXVnU3dLam9aNGxwc2pIc0EzMEVab2N1UHFYSm93alB5ag?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T16:00:31+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "addec5a16bf94f7f5790",
       "title": "Fortitude Crypto CEO Jaime Leverton discusses Zcash demand and ZEC mining with Fortune - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPS0lKTDZnR3F4MjJ2dFVISW5fR3RPSnQ3ajFIeGFKZUNWejlHa09ydVY0ejNDQWhpX1NoaWh4SzljZF90bHJlTWhmRXJaa3hjWlowMlJvQUhRUExqUWxQbkk3SVpqcmJuSDF2ZFV6VEM2WW51VHR4aFB1OA?oc=5",
@@ -226,6 +226,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T14:51:27+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "a808b2fd196d5e73b47f",
+      "title": "Zcash (ZEC) ETF Outflows Hit 7 Straight Days as $16 Million Walks Out - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45NGVuOFR0aWExN0dKOWtSaWhvT1NCRlVDXzBYM0VQZDRtbmU4U2FJZ1F6bWVpaldqVktOVkxZUnNUZXhZSlBMcWRZd2Rjd0hJMXFkc2xsSTNzUQ?oc=5",
+      "source": "Cryptonews.net",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T14:43:27+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -466,6 +479,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "a84795d576a57da7f0f1",
+      "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oblBlOTlmMGk5RC1hSXZIb19XcFkxVnFJcGxaejBMUmVrc2RtdGVMdnZGZHQ4eHg3cHZfRjdCc1J5Tkl0ejhOUTgxVzlFZ1FUVHZROG02eDdNUQ?oc=5",
+      "source": "Cryptonews.net",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T05:57:46+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：upgrade",
+      "verification": "未独立核实"
+    },
+    {
       "id": "fb56e177c05675405f8c",
       "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc3ZoN2VaeFBaOWFIOE9fZWd4LS1MRUF2ZUtNSXpra1RLc0ZLaWRiRUNKYm8zNklYYU1DaG16Wm5GYmtNclhiOUxRV2VnYzhxVWtZSmhwMEwyUllEYk9GSWI4X0JkLTlmcUx2a1pqSlJPUFlFaUJuUUV2RVcxd2RyV05qRFJiZDlua21iVU82dTBzLWVhakRVMjNvUnFiMHd4eU5NMlNzel9KY013dUR3bG9hOVV4YVkxbnBJRVJJaVc2SG8?oc=5",
@@ -596,19 +622,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "3dc8283a8c1c1d0c3514",
-      "title": "ZEC's $656.39 Quote Pairs a +5.52% Return With Measured Activity - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGeVRhM2hZODFRQVRzUHdZUmg2QTV2M2xvdTE5NGtKdURMWk1rbFB5bFktWjVPMFZYMGd3Q0RpMk8tWW1WS3lxUTVObDllNmxRTExRalp6dVBxSFZ6YWtaUHZ3VlpQUUFnSmpGU2twSW0?oc=5",
-      "source": "CoinMarketCap",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T02:33:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "f85ff257dce1ab614722",
       "title": "Zcash Rebounds & Heads to $850 as Liquidation Cluster Builds – Can Bulls Push the ZEC Price to $1000? - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVdrdmg1M3htZVo5VnpheTRyVjVKQ3o1dEIzUHJadmZGcXZCa0FkckplQWkzT19ya3lzVDluc1M5cU9FbEotZlZFUHBPc2hLd0dqLVBLZGJxbmdlR3oxWHFmdW9qbUFubEhUUEtSRkZCNS1fNHQ2aHhRLTlrUl8wLW9DWlBxQTZoV2hpT2l2YWg0bUk4b3pjWTVSS1c1MGI5VHNfTjdsYk9tWW5zUHh6dmk0RWhQZlRMeEVjczU5QktsTlQ4QVRZclU1Q2p5bnNJ?oc=5",
@@ -668,19 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-16T22:47:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "42a7ffc33f8d5c976402",
-      "title": "美国 ZEC 现货 ETF 单日净流出 1044.72 万美元，NEAR 现货 ETF 净流入 541.84 万美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIXzhTdHJaOVB0em5fTUp4c0ZsY3g3cXVreEVMR3pVeGhIdmpFbHptSTdoSXdXUHVyZy1qYjFGQWgyZ0pNTFRCQzhCN1d6cEFJclRjYjNqVDhTSXZtRjJxLWlIRXhGUQ?oc=5",
-      "source": "TradingView",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-16T22:33:33+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
