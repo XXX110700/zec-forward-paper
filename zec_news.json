@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at": "2026-12-18T11:11:05.730555+00:00",
-  "last_success_at": "2026-12-18T11:11:05.730555+00:00",
-  "status": "ok",
+  "checked_at": "2026-12-18T16:45:01.662478+00:00",
+  "last_success_at": "2026-12-18T16:45:01.662478+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Electric Coin Company",
@@ -12,7 +12,7 @@
     {
       "name": "Zcash Foundation",
       "status": "ok",
-      "matched": 4
+      "matched": 3
     },
     {
       "name": "Cointelegraph",
@@ -31,11 +31,37 @@
     },
     {
       "name": "Google News 中文",
-      "status": "ok",
-      "matched": 29
+      "status": "error",
+      "error": "HTTPError"
     }
   ],
   "items": [
+    {
+      "id": "2aec59431740aa2afee1",
+      "title": "Zcash activates quantum-resistant NU8 upgrade as macro headwinds persist - PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa1BUWm5WS3NEcEdHOWJjOGdILVVBeGVxeU44VTh0b0M1OEV3SnF2LThNMVMzSkp5WmU5dzlONDhHSGU0ZnI2d3d2eDREcXViT0Qwc0NHeTR3dXZMTGNGVnFrcGNPcXNNbWttQzVWMHk0SFQ2SGw0TFVmeXJlVjZIelBrd0VFRVF3djBfOHllNkZvNF9xYkFQdkJrMzZTYlR2?oc=5",
+      "source": "PrimeXBT",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T11:02:24+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：upgrade",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "987909c64ac2ac78bfee",
+      "title": "Zcash upgrades its quantum defences, but macro headwinds persist. What's next? - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnplT2pJb3ZJZU5RVVZjNXJQaFVVaWhPOVdSVXlicFB0SDNuU1Q1THRFSndNMjM1UkxnaDU0dy13YnYyUUxaRS1OQWxoUmRTYTMzNm5uT3pWZVhIZ3BtMm52dm12VUFzMEFtelZBelZfeVd5YnJzRjZBcThZWTdTOHo1TEFQeUI2dVV0RllvV0NycHNSMHVWNS1SdW9NUVNLSXhpT2dqa3JFT3Q0bEFDLS13dHhQWXow?oc=5",
+      "source": "investingLive",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T10:39:50+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：upgrade",
+      "verification": "未独立核实"
+    },
     {
       "id": "ecdda0cde1ca36725925",
       "title": "ZODL Explained How Ironwood Update Laid Groundwork for Zcash’s Transition to Post-Quantum Cryptography - Incrypted",
@@ -180,39 +206,26 @@
       "verification": "未独立核实"
     },
     {
-      "id": "a808b2fd196d5e73b47f",
-      "title": "Zcash (ZEC) ETF Outflows Hit 7 Straight Days as $16 Million Walks Out - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45NGVuOFR0aWExN0dKOWtSaWhvT1NCRlVDXzBYM0VQZDRtbmU4U2FJZ1F6bWVpaldqVktOVkxZUnNUZXhZSlBMcWRZd2Rjd0hJMXFkc2xsSTNzUQ?oc=5",
-      "source": "Cryptonews.net",
+      "id": "addec5a16bf94f7f5790",
+      "title": "Fortitude Crypto CEO Jaime Leverton discusses Zcash demand and ZEC mining with Fortune - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPS0lKTDZnR3F4MjJ2dFVISW5fR3RPSnQ3ajFIeGFKZUNWejlHa09ydVY0ejNDQWhpX1NoaWh4SzljZF90bHJlTWhmRXJaa3hjWlowMlJvQUhRUExqUWxQbkk3SVpqcmJuSDF2ZFV6VEM2WW51VHR4aFB1OA?oc=5",
+      "source": "Crypto Briefing",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-17T14:43:27+00:00",
+      "published_at": "2026-12-17T14:59:35+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
-      "id": "d80b614e001f3cbbff01",
-      "title": "Zcash NU8 Is Live: Old ZEC Isn't Quantum-Proof Until Moved - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0pJY1BKelp3VlJ0SkptRXBBY2dUcWQwOFkydlZONzI4R1luRE1kMDRIalFMU0o1anFuY20xYjNSem9PWC1OaVZaalRDWUtReF9yU1JIeTNQOTEtMkZ6T3JCbDZRVktlQzZ4U1JodHZrNUhZV0VjR0diTTlTOThZdXpLODBBT1RwM0VmV2hJTHRCTzVGMFNXQWc0UGh6WlpsR3kya3IySnRLOXpSZ0Z6bnd1OEVDS3FCbHVzSUx5NA?oc=5",
-      "source": "FinanceFeeds",
+      "id": "61789dd91c19c6b26a6e",
+      "title": "Zcash adds post-quantum signatures for transparent addresses covering 70% of ZEC - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmNTNlJfdlpaR0pqa3paNE81THhvYURxS1RtSUd2a0p2LWtUUHJPMkZuaDJBbnNVeFdmUW1HT1RjSExKSDAyVzRaOUNkdU4yamhGaVN3bjNuXy1kSEFlY1RkMVV1dXh4Y1JUZzBsaE1BVVJNXzJYX0ZuSXVsM3FWLXhNbTAybFF0N2FTV19wbXREbzU5dHdYc0l4dERUNWZ5el9Bb2RtWkFrbWM?oc=5",
+      "source": "Crypto Briefing",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-17T14:19:20+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "41c7ac58a1210589c7b2",
-      "title": "Zcash Becomes First Crypto to Add Post-Quantum Signatures Since NSA Announcement - CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmcwS3d2WXNJc24zT3BjWHFKUVdKTFk2VEJic1dzaFlxWW5yY3hWWVVpWTU4S3ZZeWdpSXdKdngtemxET3BycEhKTGpJeEN4ODducWg5NkYwVk9HcVBTUk5qZHU5UjhOODIzT2FyUjZ2X1hFYXgyOURYX1RSQm4xcGUtWmI1NWpadlVpQmh6el9Kc19zaVNKQTJHZmVOTVFSZ3dPLUlPTGlCME9rUHVGaFktZVBSQmFu?oc=5",
-      "source": "CoinCodex",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T13:23:00+00:00",
+      "published_at": "2026-12-17T14:51:27+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -336,32 +349,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "e59dbc6fc6044fe57324",
-      "title": "Zcash News: How Will the NU8 Upgrade Shape ZEC Price in 2027? - WEEX",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZHp1N0Fnbk41RVQtQWtWc0d4MU9naWFDX3YwNGZ4akJpX1VxWVFMNTlVM0VxOUlXQkN5YTY2QVQ2NDRfVDY3U1Y5eUplWTl0MXBEcTl2ak9nbFA5ckV4VzFiMGVRNlIzYnpnalNKQ0twTzlpTkFsVGYzenUxNmZpM1RPUUJoeF80a1Zvb1VWZ0RwWmNwSnV0dkVWSVc4MDEtemdNX1hoOTRmQm1VVDZ0MENrWm9fX3RYSkhNTg?oc=5",
-      "source": "WEEX",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T09:40:33+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "761ca5c75fe54702f993",
-      "title": "Zcash NU8 Is Live: What Quantum-Safe Addresses Mean for ZEC Now - WEEX",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2puMmwya1lVQVo1R0V6dGd5RVBFaUVBSXU1SmM4LW9FYWZjZHl3ckQtY3BKYUxyaWxsOUJwMXBnRGg3TENhcVhOcVpBcHFuOUtTN2FBOU1oTmd3ZWxvVmkxQXloR1psWFhiNEZ4R1JoQ21sX2dWcjMwRlBwYnF3c3N5SXgyd0gydzZ2VnFkQnZTRlpmUTd3Y01fM1d4NE90RUg3R2psdWZ4UFBPMTVHVHg2aGtUYk5lWHU2UWFweGg?oc=5",
-      "source": "WEEX",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T09:40:33+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "1744f2a7654556b5c12a",
       "title": "Zcash activates quantum-resistant payments in latest network upgrade",
       "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -479,13 +466,26 @@
       "verification": "未独立核实"
     },
     {
-      "id": "60ebceee7cf8fab862d8",
-      "title": "Zcash Activates Quantum-Resistant NU8 Upgrade, Adds New Addresses and Signature System - bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBONHFrX2JGLUtfT2dIbS1VZDRvMmtxT0ROLXRINzhzS0Q1ZzNLemxKeEdHOWhacG5lREoyMldGdzZ5MkNhbDBPSkdQTkdKT0tqWUZSUw?oc=5",
-      "source": "bloomingbit",
+      "id": "fb56e177c05675405f8c",
+      "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc3ZoN2VaeFBaOWFIOE9fZWd4LS1MRUF2ZUtNSXpra1RLc0ZLaWRiRUNKYm8zNklYYU1DaG16Wm5GYmtNclhiOUxRV2VnYzhxVWtZSmhwMEwyUllEYk9GSWI4X0JkLTlmcUx2a1pqSlJPUFlFaUJuUUV2RVcxd2RyV05qRFJiZDlua21iVU82dTBzLWVhakRVMjNvUnFiMHd4eU5NMlNzel9KY013dUR3bG9hOVV4YVkxbnBJRVJJaVc2SG8?oc=5",
+      "source": "TradingView",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-17T05:55:25+00:00",
+      "published_at": "2026-12-17T05:12:25+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：upgrade",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "4da27e08f7ab70ed6696",
+      "title": "Zcash activates Network Upgrade 8, adds quantum-resistant addresses - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR0N1bXNId2NMMVFVSHc5ZGEweE9qbFc5QUxyRWVwaElROWV6aUNLV2Q0OThSc255S2RmcWUzQzdqUUZDTE9sbkEtemNtSmVTUHoyS2JQYWdpM1ZLXy1Td1BfN3kyVUZJMWRlSjdBeG9SZ1ZDZTVheWZvNXZJZ19QaWowcjdKb1VybTgwUUJneTY1VVNoYW9ILXN3?oc=5",
+      "source": "Crypto Briefing",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T04:43:17+00:00",
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
