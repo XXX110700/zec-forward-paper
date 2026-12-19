@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-18T21:04:12.855513+00:00",
-  "last_success_at": "2026-12-18T21:04:12.855513+00:00",
+  "checked_at": "2026-12-19T00:22:24.674103+00:00",
+  "last_success_at": "2026-12-19T00:22:24.674103+00:00",
   "status": "ok",
   "sources": [
     {
@@ -32,10 +32,23 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 28
+      "matched": 30
     }
   ],
   "items": [
+    {
+      "id": "47dab4aa2e1fa1459844",
+      "title": "The Zcash ETF (Grayscale) (ZCSH) 今日价格| ZCSH/USD实时行情图表 - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uZlh3c0hCX0ZaYmMzbERUdFdaVmdCdWpFTFVjUXVtWUdfdEMwX21taWE1bmxiLTJTdU1xLUxrb2VMZS1fYkliRm5UYWt4VlYwMDRwODRJaHRDN2lBbFhWUld2aDY2TDdKb09ia3NEa0xDZw?oc=5",
+      "source": "WEEX",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T11:13:02+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "2aec59431740aa2afee1",
       "title": "Zcash activates quantum-resistant NU8 upgrade as macro headwinds persist - PrimeXBT",
@@ -102,6 +115,32 @@
       "verification": "未独立核实"
     },
     {
+      "id": "f0c40e300ebf09c4fcf0",
+      "title": "Zcash Price Analysis: Can ZEC Hold $730 Support, or Is a Drop Toward $675 Next? - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3Q3SWxBR0JQR2FCZ0pqSEgyQUh2SE9Xb2lhLU1jdElpVEFORW4yNjRQam1YSW5GenZGRkQxM1RYLVFXQjhkU05HMW9lbV9XNktmNEFZLVctd2ZyN2Y2MUxyVzdKci1MTE5lTm1EQ3kySG1xdHFBOHdKdUpVVE0yZWxvMTIyV3ljSWFJMEV0MVI5ZGgyd0VIM3ZxTXNuaWhHY1Jvd0hrVzVqMHZ2V1picnFOcjEydw?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T05:26:59+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "5dee0256e01a9cd7e5a8",
+      "title": "美国 ZEC、NEAR 现货 ETF 单日合计净流入 1600.73 万美元 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVTTNyYlYzZjAxWFpFblVubDhJNVlGd1IxbkJ2SnVrN1pmWE9SbkUzZUt1cnFCbzBnZS1pOEpWT3dqUGJaX1MwZ2Fnci1uMDhGdk4zQ1ozdC0?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T04:56:32+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "b4c1f605f31bc8652f5d",
       "title": "Zcash Price Forecast: ZEC vulnerable to downside move despite ETF inflow spark - tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNempOMnp6Y3BzN1hYNmhWTXY1MXBSTXhzRlBQakVtUVNPVnEzSHJnZUVZZU0xWjUwVC1VUENGTHlNb204MEJYUmtaVnpxT295M1dHajZ2eld2dE5lRnF3SmJVX3BzcFZocG5pdm1OVEJhU1haQzBXNllpWEx4d19XRkp6X080c0RzQ1RPMzRRZHlteUVERlRQd056WlZmUlA4dk5yQURRWVV0WnBVUFhfc1d3RUdsdzRtWUJHd0tyUnNpRFlmdFJ5dkxkNHBXRjE2aWozZFVkT2dWVzdhUGxLU1ZR?oc=5",
@@ -122,19 +161,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-18T04:39:22+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "be1acbc20398c20dbec8",
-      "title": "Zcash activates quantum-resistant transparent addresses - grafa.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkZHRGF0S3dMUE5DT0FiVndlcExuTV9TSlhTSi02NkFTMmplNzhDTnZndkVmU0lod0tPMUVQRnhFQTQzSFdzN2tmQU1TNWRISEJkb3FpUm8xZlFKU19aSjN0VFVYa3d5UFJQanIxcGM4c3hRNWNvU3hhUkFuOWxScVJySXVfdklQeEZjOUFmTXY4Zw?oc=5",
-      "source": "grafa.com",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-18T01:35:24+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -622,6 +648,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "3dc8283a8c1c1d0c3514",
+      "title": "ZEC's $656.39 Quote Pairs a +5.52% Return With Measured Activity - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGeVRhM2hZODFRQVRzUHdZUmg2QTV2M2xvdTE5NGtKdURMWk1rbFB5bFktWjVPMFZYMGd3Q0RpMk8tWW1WS3lxUTVObDllNmxRTExRalp6dVBxSFZ6YWtaUHZ3VlpQUUFnSmpGU2twSW0?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T02:33:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "f85ff257dce1ab614722",
       "title": "Zcash Rebounds & Heads to $850 as Liquidation Cluster Builds – Can Bulls Push the ZEC Price to $1000? - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVdrdmg1M3htZVo5VnpheTRyVjVKQ3o1dEIzUHJadmZGcXZCa0FkckplQWkzT19ya3lzVDluc1M5cU9FbEotZlZFUHBPc2hLd0dqLVBLZGJxbmdlR3oxWHFmdW9qbUFubEhUUEtSRkZCNS1fNHQ2aHhRLTlrUl8wLW9DWlBxQTZoV2hpT2l2YWg0bUk4b3pjWTVSS1c1MGI5VHNfTjdsYk9tWW5zUHh6dmk0RWhQZlRMeEVjczU5QktsTlQ4QVRZclU1Q2p5bnNJ?oc=5",
@@ -642,45 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T01:38:16+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "e93c41a7561e8144df88",
-      "title": "Placeholder Partner Says ZEC/USD and ZEC/BTC Have Returned to Support, Weekly Close in Focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOekM2ZklHR2FxQ3FITmtuajlCOXd3bFBqZUNfNTNjcUdQQ1o3bGZxM0NFQ0JmVi1SUlRCX1VsVlNKYkhRR2IycWxHS0Z2NnBuQUw0RU5wV3F6NUZfOXhOTFB5NnIzTElDSThZMm1uOVBFTVcxU05JTUFWMDJPRURVTzFCV3Z6YksxSlBUWWpjNDVBUzZ1a3QtZzczYmtIcjlucWh4ckpHbFJSaDFNMktPWmozal9mUm9CUGpFMXdkS3AtdlFheEZhMjlFRXdGQXlRa1QzQXNlb0cxUjIwUXFBR2s3bGtLVHZ3VkE?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T00:13:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "677ce9d844d81603f199",
-      "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8 - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43ckw1Z0VScVJ1UFc5TDZ4dXhCUmM4UXN2VFhDbWN5MmtmZGNQU2UxcG5wX2dudmpUTEZ5NGtJR25DRWpUVmR6MGxRamZIWEQ1ZEtwLXRPODcyZw?oc=5",
-      "source": "Cryptonews.net",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-16T23:01:18+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "84f37266a6f3b5f27def",
-      "title": "Zcash Is Getting Quantum Protection Before Bitcoin. How Far Behind Is BTC? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSFk3RURXRUZmYTZ6ZVNndVBFR0syRkluMnZfdEJaaDRpVUZVdC1FS1JNR285ckl2RXlTZGlZckk3T1dac2VXaDliXzRSci15WENlXzV3aWJnYUpKcEpYNWU2bEV0MEVUMGZxVnoxWUk3RHFRZzMxamZaOWJhRF82bEs3c2lRdjA5T3Z6aVdfSVVzX3FtaEt3ZXJKejN2VVdBTjFDejFFSHpnMlMtdDdaeFNCa01vOS11NXpYUkhtUm9ZazRPdWpaYlhSQQ?oc=5",
-      "source": "24/7 Wall St.",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-16T22:47:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
