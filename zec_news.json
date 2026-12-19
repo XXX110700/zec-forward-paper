@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-19T00:22:24.674103+00:00",
-  "last_success_at": "2026-12-19T00:22:24.674103+00:00",
+  "checked_at": "2026-12-19T06:06:04.805856+00:00",
+  "last_success_at": "2026-12-19T06:06:04.805856+00:00",
   "status": "ok",
   "sources": [
     {
@@ -36,6 +36,32 @@
     }
   ],
   "items": [
+    {
+      "id": "d02a26ca6745dbecac20",
+      "title": "美国 ZEC 现货 ETF 单日净流入 158.48 万美元 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMWN5S2phb1VNZXh1SFhGX0d4bGRxTEZxU3NOTDZKQVFCNzNHalF1OVZJNEtWRktBdTJybklvNnMtM0ptUi1ERkJXWDYxSzlaRzd4c1ktYWRDLU4tYktsWV9qTHRQdnJsRkwxN1M4em1DVDRvTjQweTdrZXMyTEhtTnUtaw?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-19T03:32:39+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "140450021881228feefb",
+      "title": "美国 ZEC 现货 ETF 单日净流入 158.48 万美元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SFNzRnJNeFY5R0c4dG5jNUhWMkZLclZ0RFltNWplNVZXZk53dlJsTUg4X1p3R28tMVB4VEJ1REI1azVNX0U2YWZGX3FjbFVBS2ZzdFp2bWNWR0JtU2Q3bXJJWF91Zw?oc=5",
+      "source": "TradingView",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-19T02:41:40+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "47dab4aa2e1fa1459844",
       "title": "The Zcash ETF (Grayscale) (ZCSH) 今日价格| ZCSH/USD实时行情图表 - WEEX",
@@ -112,19 +138,6 @@
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：升级",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "f0c40e300ebf09c4fcf0",
-      "title": "Zcash Price Analysis: Can ZEC Hold $730 Support, or Is a Drop Toward $675 Next? - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3Q3SWxBR0JQR2FCZ0pqSEgyQUh2SE9Xb2lhLU1jdElpVEFORW4yNjRQam1YSW5GenZGRkQxM1RYLVFXQjhkU05HMW9lbV9XNktmNEFZLVctd2ZyN2Y2MUxyVzdKci1MTE5lTm1EQ3kySG1xdHFBOHdKdUpVVE0yZWxvMTIyV3ljSWFJMEV0MVI5ZGgyd0VIM3ZxTXNuaWhHY1Jvd0hrVzVqMHZ2V1picnFOcjEydw?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-18T05:26:59+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -499,19 +512,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T06:00:36+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "a84795d576a57da7f0f1",
-      "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oblBlOTlmMGk5RC1hSXZIb19XcFkxVnFJcGxaejBMUmVrc2RtdGVMdnZGZHQ4eHg3cHZfRjdCc1J5Tkl0ejhOUTgxVzlFZ1FUVHZROG02eDdNUQ?oc=5",
-      "source": "Cryptonews.net",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T05:57:46+00:00",
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
