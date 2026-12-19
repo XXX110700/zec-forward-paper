@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at": "2026-12-19T11:53:31.985185+00:00",
-  "last_success_at": "2026-12-19T11:53:31.985185+00:00",
-  "status": "ok",
+  "checked_at": "2026-12-19T16:55:58.016610+00:00",
+  "last_success_at": "2026-12-19T16:55:58.016610+00:00",
+  "status": "partial",
   "sources": [
     {
       "name": "Electric Coin Company",
@@ -26,13 +26,13 @@
     },
     {
       "name": "Google News EN",
-      "status": "ok",
-      "matched": 98
+      "status": "error",
+      "error": "HTTPError"
     },
     {
       "name": "Google News 中文",
-      "status": "ok",
-      "matched": 30
+      "status": "error",
+      "error": "HTTPError"
     }
   ],
   "items": [
