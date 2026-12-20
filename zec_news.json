@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-20T10:44:36.478007+00:00",
-  "last_success_at": "2026-12-20T10:44:36.478007+00:00",
+  "checked_at": "2026-12-20T16:04:35.455727+00:00",
+  "last_success_at": "2026-12-20T16:04:35.455727+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,10 +32,23 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 29
+      "matched": 28
     }
   ],
   "items": [
+    {
+      "id": "3a53548a3d5ed5dd0e5a",
+      "title": "Key facts: Zcash NU8 launches; Gemini adds new-address withdrawals; draft proposes freezes - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRFBta1VFeHI2MmpjV3lIanBlLVFVbEV2V0dBcnVRTk52NDVxRTVodHR0XzJuOXBzSEc2UUlrYmNuVENvLTR4dDRUT2tyOW90LTZOMF9ZM2wxdm5yTG55Yl9SUDA5bmRyUVpoSTJoVTdlRldaWjY2cmlDeFgtN1UyR0F1Q3lERlZnMG1FaE9Rc05qVFZaQnh2LXBicUp6U3dzaEZQVXA5Y3VhbldrcHE3bHB3Q000ODNnOHJwcjc2cWFoVzZCVTh5ajZVVGxQQWpnUVVDTkVfcVZYdnBpdmY3Q2loRQ?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "event_time": null,
+      "sentiment": "待核实",
+      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
+      "verification": "未独立核实"
+    },
     {
       "id": "27dec4d3c45fbed53306",
       "title": "Tyler Winklevoss Says Zcash Is 'Leading The Way To A Post-Quantum World' But On-Chain Migration Remains Limited - Yahoo Finance",
@@ -50,6 +63,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "945e98eabbb1da3ff11f",
+      "title": "Zcash BTC (ZEC-BTC) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BRGR2MndFTExnWnlNRU1ZS09wMmhOd0RzbU1RRlBaazFoaEJteWFXVlBTTWpyakFNUXZqUU5oTWVHVG9mUmRKdWluUTZQTzZycmtWUmFra0ttb2l3Ql9FSzhvUlhXQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T04:04:11+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "3ddf162b5a9bf92c1ec8",
       "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG0yc0hZTmJTaHhPQjdvb2M4LURWY1hUWlo4SGVJZWMwUFIwSTl5b2pPc1l6aXI0SEdvb2dMeFAyM3RRQUwzVnB1TE9FbmZybDNHN3hDVF94WFJUMGphQ2gzNGdxeXNMU1R1YXh6Qk81SGxxaWgxM04tRlBqYmwtMW5UXzA4aGJHMnBhbW12bndKY1YzUEV6dWJiSQ?oc=5",
@@ -57,6 +83,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-20T02:39:56+00:00",
+      "event_time": null,
+      "sentiment": "偏利空",
+      "basis": "标题关键词：freeze",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "bbd6807282580a0daf87",
+      "title": "Zcash Draft Proposes Emergency Freeze Mechanism for Shielded Pools - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWkxSNU5BZVVudnlKcFdhT01STEh5bzNFaXhfdkM0UTVXRjFlTHZ3SHdDeVFrZWE4MGFJekxmMzRpQUhzNVJ0MXhZLW9JY012YXREY0U4ZVh2TFZ2TnltR1M3OTVFQ3ZMdlJ5bVNvN3ZxVVQ2VFdFOExJMlB0UDJKSE8xMlZ4ZmV1d1dWendmcG9ZSDdacmZRLTlNU1lTVnFPbWJQQjRWU21zSXJqQUhiTjBlWlJiNzlUYU5IYWtPa0lQZ2tGLXUxdQ?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T01:45:00+00:00",
       "event_time": null,
       "sentiment": "偏利空",
       "basis": "标题关键词：freeze",
@@ -95,7 +134,7 @@
       "source": "TradingView",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-19T02:42:43+00:00",
+      "published_at": "2026-12-19T02:42:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -518,13 +557,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "38e544d46bbeb6967eb9",
-      "title": "Zcash activates NU8 upgrade, introducing first post-quantum protections on mainnet - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdVhQSlhuby1WeExxR3BQR1lja1UyNXRsTkk2Q1ZXV1JTZGx1ZXl5bVNVNUdKWFp6REYzU1hMdWwzTW9jUGJoN05QNXpuVXNlbXQzU1gzS21pdGRGbFBVRmJhR0l2UzZSTklUYmlLUUFtOTljcEVONlYzczI0RVJuLTN5amFyQlRRd0xXdFVwMXZrbF9IYUhhM0xKMkR0aWIzWDRMTXZwTGllZGN2UWJjTkVkUWhiTFAyUkJ3TWNnaVFCSUdMQjVtYWFkR0p6enNUZHpXVEpEamJFMFhyZWF3?oc=5",
-      "source": "TradingView",
+      "id": "6565febabef67107a037",
+      "title": "Zcash activates NU8 upgrade, introducing first post-quantum protections on mainnet - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iWXVoUV9oaTFLbWt5dU1iMHBLQVpsOXhpSzhFMVh6c3lCVF9vU18yZ2RmWDhBb3JnT2FnZ01GM0ZKVFhjRmVRejlRaVNMYzVYd1dLbEQyZV8weGtZTlBGRktxcWs3Y1o3N0htUGk0SQ?oc=5",
+      "source": "Crypto Briefing",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-17T06:30:00+00:00",
+      "published_at": "2026-12-17T06:30:42+00:00",
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
@@ -596,19 +635,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "6a740731f0c7bcec6030",
-      "title": "Zcash NU8 Quantum Upgrade Just Went Live. What Will It Do? - BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GdzNCY19uZm1NSFYzRUFfZENqUTZXQUl2c2JYbWZ2SUxna2x3eVFjWUlfbTBiUGxGRVNOemZ0eVBYZG14aDFNcnJ3cFRZQ0dYMzBfLWpBZzFFaW9URVhJUnQzMHg?oc=5",
-      "source": "BeInCrypto",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T03:55:00+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
       "id": "c94452285e28de68d92d",
       "title": "Zcash NU8 Quantum Upgrade Just Went Live. What Will It Do? - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTjJEdmZpb3VNQTdhWDNIZ1dYTEkydF9yVXRWNklBUzhibDE2MXZxV1VIX1lTWU1ESThZUXpNcnYxc043OVBGUmtQMkdCNTRwX1AzYVhSNXN3Mkc3eW81dG1UNnYxc2lzZ1BZVExma24wTlRrWGlHVC1EcWdtUXJuYlJydl90djlxczNtS3UwR2VqbUZDeE5HWEU5OA?oc=5",
@@ -655,32 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T03:13:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "3ac15d547f04be1aeee5",
-      "title": "Zcash Community to Begin New Round of Retrospective Grant Voting Today - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUJRekVPWnZXc0t4LURBNXVjODh3XzNLNXZfVWtMUmRVTkJOR3VydHpzakZRM29tSzFkZmNDQTNxMEZTM2k4LU5VLWp1aTlnRTlPWXI0Y3BlSmQ1bnp1TlJiZTRWWXdCRWtvM1BMd0ZmV0pSTm1pZjhhZWwxZmZiRDFnUmpqSlhZNU9IVVFzd2xpUU5uYm43T3V5Y05PQ1ZRa0VmNWhjY1ZnN2U4SXUtalp4QzczV3Q3WlVFNFF6N2E4Tk1tVGRHQlR2ZU9WUQ?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T03:05:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "ae91062eb2a8b67b57e5",
-      "title": "Zcash 社区将于今日开启新一轮追溯性拨款投票 - 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VMWluLXpHOGUyY0hhOXhWdkpiVnVvZjhURkhiaDVJNFgxai1ZR3hDaEZ5MXN2aVBMMGtmc1l6cHlxeEVzOVY3UE5Kb2xzUmVod3ZHb1lR?oc=5",
-      "source": "腾讯新闻",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T03:03:48+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
