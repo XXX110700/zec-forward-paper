@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-20T16:04:35.455727+00:00",
-  "last_success_at": "2026-12-20T16:04:35.455727+00:00",
+  "checked_at": "2026-12-20T19:57:30.121633+00:00",
+  "last_success_at": "2026-12-20T19:57:30.121633+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,7 +32,7 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 28
+      "matched": 29
     }
   ],
   "items": [
@@ -57,19 +57,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-20T06:32:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "945e98eabbb1da3ff11f",
-      "title": "Zcash BTC (ZEC-BTC) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BRGR2MndFTExnWnlNRU1ZS09wMmhOd0RzbU1RRlBaazFoaEJteWFXVlBTTWpyakFNUXZqUU5oTWVHVG9mUmRKdWluUTZQTzZycmtWUmFra0ttb2l3Ql9FSzhvUlhXQQ?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-20T04:04:11+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -187,6 +174,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-18T15:55:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "0952ad02dee1702cae43",
+      "title": "美国 NEAR 现货 ETF 单日净流出 483.91 万美元，ZEC 现货 ETF 净流入 345.35 万美元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiTzZnNnVuNmJtNVlvTENQMmdSd0t0c1BhdUxtbFhadUd0aldWMWE4ZnRYN2tpcV9SaHcxUFRDMmJTZFppNTVZN0ljbnE4b3h4ckxhWGEyVjgyUEZJUTNqRDVhb3RhZw?oc=5",
+      "source": "TradingView",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T15:20:21+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -544,6 +544,19 @@
       "verification": "官方发布"
     },
     {
+      "id": "5d245dcc92567e638308",
+      "title": "Zcash: NU8 activates on mainnet - By 17 Dec 2026 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmlWZ0ZrOFlIT3NGOG5KaDQ0cG8wTUdJQTBLUFVmVTdiWjU0SW9TLTZtZlBqckdfVkgwZXBMTXlORUZ4eDZlUDhreGxmQm1WLWxoZ2NvUkZpaEY1TFdJTDA0b2lVMm9RdzdOOXpzdlVpLUdTREowVVRqdGNhajQ3N2FvNVlYWVBQUll1MWFDT3loUF9YMExlb0paSFdsMUNqYlZIRktidGdSRXpQV2c?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "d1a602084f8f7adf589b",
       "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDNqOGNXa200bVpuT2ppWnQ3UDMtNUQ1YnhBWXl6M3RrOU1MR0hHdjdhQldJOFhuR1ZoQy00UTRjX1M4QVY2WU9MWVhYWkZZcGlZUU41VHY5NEs2MER6Y01BaGYxOTVrTXp3Wm10RjR4ZGV5aDlodlczcngxVExVMXN4X1pCd0xWOFE?oc=5",
@@ -671,19 +684,6 @@
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "1001de9d146f3cee62c4",
-      "title": "ZODL Applies for Retroactive Zcash Third-Quarter Core Development Grant Covering 492 Pull Requests - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSUR0MjNYMkNJd1J3WWplQUhEa2NNZU9LZEFac2kwQWdFN0s1SU5rZnktc2NackQ5ZzFlNTlvVGxRUFRMNWs1U0Q0cnZsMzBSeEVWaEdVUFJsbTVDS3ZrR2ljVDl2emlCR2dZODBLMFY1LTU4TzFHdjFNZ0gwVGJiQ1M2eW0tXzA2NU11RXhxWk1FV1pJVG1xY3VEUkQ1LVFyLUcyeld1YTRXaVBXMkRSQUo5XzRQb2I3V2VaemFYbjVzSGdLdUdZeURhNFdkTUw5WUZkMUU4NkxlRm9mNHU2OTdlUUllVkp4NElkdDVoUHVlalE?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T03:13:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     }
   ]
