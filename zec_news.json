@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-20T04:47:45.197167+00:00",
-  "last_success_at": "2026-12-20T04:47:45.197167+00:00",
+  "checked_at": "2026-12-20T10:44:36.478007+00:00",
+  "last_success_at": "2026-12-20T10:44:36.478007+00:00",
   "status": "partial",
   "sources": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Cointelegraph",
       "status": "ok",
-      "matched": 1
+      "matched": 0
     },
     {
       "name": "CoinDesk",
@@ -32,10 +32,23 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 28
+      "matched": 29
     }
   ],
   "items": [
+    {
+      "id": "27dec4d3c45fbed53306",
+      "title": "Tyler Winklevoss Says Zcash Is 'Leading The Way To A Post-Quantum World' But On-Chain Migration Remains Limited - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY19rQ0hfVUFSTzJjdGU1S0UwTEZTRHNkWHZOTDNUZFRXWnh2Y3RuaWtHM0d4bVUwNXhqeDNsMGtoZXVLS0lkb2Y0MTdUc3BCS2ZVdDc2d3A4ZGRiYXp5MDltbzJNX0FfSnVTQVRfMW44QkpNZmR6WGJrZHlYWDlJbGI0TDI4ZlJPVFQxbXNOYVNqR1dDcHQtRTc5VmJnMVV2b1E?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T06:32:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "3ddf162b5a9bf92c1ec8",
       "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools - The Defiant",
@@ -43,16 +56,16 @@
       "source": "The Defiant",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-20T02:14:25+00:00",
+      "published_at": "2026-12-20T02:39:56+00:00",
       "event_time": null,
       "sentiment": "偏利空",
       "basis": "标题关键词：freeze",
       "verification": "未独立核实"
     },
     {
-      "id": "8cb3d3b4e8f44806f6da",
-      "title": "Key facts: Zcash added post-quantum signatures; ZEC ETFs drew $1.5848 million - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWpsVDZDT1FMYlNhNVpPWGEyOFdoSDNwVnVXM2lFOG15Z0tFNV9xVHFVMmdUVTdrWjVmRFRtR0I1S3M5UkI3U1VWSk9MLUJ4b3lZazNQSjJYbS1OanJLU0Y2Z0diZUwyNDRDbzJQR1U0SlFBLUdkcEVRMS1RTVVwNmI5bVRzdWY5clRPT3F6WHZ2RkxJQllCYWZWdnFWNm5nc1RDNlo0OG5zb3dGV3pCeHVmYXR0VmY3ZjJNSWhobTNibTNqWVhpdVg2TjB3WkcwWFE?oc=5",
+      "id": "29cc82af1e789a97df34",
+      "title": "Datos clave: Zcash incorporó firmas poscuánticas; los ETF de ZEC captaron $1.5848 millones - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ibGp1bktLdWZhSlNBdzYyUjBpaFNqNTB4TzluamEzRTBGdHNhN1FuMV9QeFVTc1RZZGxoZW96NTZhOHlZYllKcVJnT2xBZVIyLWRjX0pJZDYtNm5peWhtNm9LTnN2czUtVlNoNHln?oc=5",
       "source": "TradingView",
       "feed": "Google News EN",
       "kind": "aggregation",
@@ -336,6 +349,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "99145bc7353fa4d6ae89",
+      "title": "Barry Silbert：Zcash 开发者齐心协力，将 ZEC 升级为首个主要后量子加密货币 - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzNNZmE0ZlNVbHJlcjFLTmduc19tUGFIS2JfVC1BWTE1cDZ0ZWtINV9mTmg1Y0QtdVo2Q3BMYlB1ckdNZVIwUjRqaFNpTF9Zbm1ZYXR0ZFYwZmxYcnRsbDNndHR0U2daREgyZ0VQdlY3bGFnbElERWlaNXlmYm5iRnotQ0NhYzdFQU1WLWR3YW0?oc=5",
+      "source": "Traders Union",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T13:15:43+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：升级",
+      "verification": "未独立核实"
+    },
+    {
       "id": "74c4b46599c280f9fef7",
       "title": "ZEC and LINK Rebound 8%, BTC Eyes $45K: Market Watch - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRndfdEI1LUJPdlZ2cF9CV3RTZU4zQ2RPdXRrNkNNNFBOb2h5bi1wenVJTW93MVVua2pRcXVady1icmRWem1PRUZtX0JhVnlyTzZfRVpsVm9McWJnWXhOUXNkV3dEaE1JVHRTcGlRcFA5SkpyVjNURHVZUGF5VUJTQXo1czIwSk9BRGQ2R01faw?oc=5",
@@ -349,6 +375,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "bc21758fe5870110b33c",
+      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions - The Block",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYkpwcXRjbHZfR0U5UW1kN2pIN2d4aFM5QTFuWl9SV1ZuSnpqYjdWWmFFMm4tZS1Pb09GTVVpSUVuc3Z1OEpsT0V4N014N01qbVEwemZwNnJXTWxvX0UtbDJmY2pPeDRlbkNQTDJVQk5FOHNadGVSTW9BMk9oTVUyclFCQVFvdVREdGxENDY0bExvd0Jmd3RTal82ekVGZzJwQ3E1RnBqd2tldFhESXhMc25Mci1xM1ZlRHJIWWZYMDNHREp3czZKNVhiN3lIaEtiMGVZOUhfVzItT0E3MGtCdmR0aFQwNDZnUWtxclNfeDVUdjVIVFE?oc=5",
+      "source": "The Block",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T12:01:00+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：launch、upgrade",
+      "verification": "未独立核实"
+    },
+    {
       "id": "e160abdf98f8c8291dbc",
       "title": "Zcash Price Prediction: Can ZEC Break Above $845? - Coinpedia",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDJ2TC1Yb1VHb3NKZWl0eXdsT1hjUFliQWNLLW03UVNpOHpMUFFIMUgyNmZ2UnVIQUpqVVE2V3AtQlhlbkJHQW93bERseVdSTmtvSEZIaFlLSE15MzdxdUkxenZOZWhjNG5hTlhpbm9YLVNyMkhEZW81RUpjR2kwNnc2OXk3QXVBclBKadIBkgFBVV95cUxORmNfd0hoOHVLNEJJVEpLclpzWnQtay1iS0NZNWJtVk9WZXBjRFNRS05pSXpySnNRRjhIM2NzcTNxeEt1Q1M5UnRSeEdzQ0xKUk4zVW1KVUdndjlFbWhGaTBRb3lJUERuZzNJR1VTZTlRREhNeVlQM21XM1dVdkZxdU5UaGctV3B1QU9WV0laZG5pZw?oc=5",
@@ -359,19 +398,6 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "bc21758fe5870110b33c",
-      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions - The Block",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYkpwcXRjbHZfR0U5UW1kN2pIN2d4aFM5QTFuWl9SV1ZuSnpqYjdWWmFFMm4tZS1Pb09GTVVpSUVuc3Z1OEpsT0V4N014N01qbVEwemZwNnJXTWxvX0UtbDJmY2pPeDRlbkNQTDJVQk5FOHNadGVSTW9BMk9oTVUyclFCQVFvdVREdGxENDY0bExvd0Jmd3RTal82ekVGZzJwQ3E1RnBqd2tldFhESXhMc25Mci1xM1ZlRHJIWWZYMDNHREp3czZKNVhiN3lIaEtiMGVZOUhfVzItT0E3MGtCdmR0aFQwNDZnUWtxclNfeDVUdjVIVFE?oc=5",
-      "source": "The Block",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T11:08:00+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：launch、upgrade",
       "verification": "未独立核实"
     },
     {
@@ -414,19 +440,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "cf30f78eb84063708f94",
-      "title": "Zcash Post-Quantum Upgrade Goes Live, With Only 2.9 ZEC Converted So Far - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03OGlmc3ZYMk9LczVZRjRyLWwyTmhacUszTzRVU3UyMVBIa3N3RGZJeGhRTEotNU9rS1RINEowNFh3eWVEdk1SS0VEcmJPanVvT25GajRkWXRiTVkxdmF6dlQxLXh3elZxaVI2TUlWdEFPSnprWVE?oc=5",
-      "source": "BigGo Finance",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T10:05:00+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
       "id": "1ce04a87b74aa3411300",
       "title": "Zcash debuts quantum-proof crypto addresses on its mainnet - CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTm9uTzJ6RC1JMEdFNWxlS1VidEpTaVNDc3gtQVBOeWU2MlBuVW9GZ0FVa1FVbkJvOWhrT0xYVXdTeTQwZ3pLbVdfTUlHUmdmZFdYZ0lmMmlXdkRGRUxFUWR1Qmc2TXFxeHVVNi11cVRZWTlEZUphTllZR2hTR215NmhWcmp0WFRTSWtNZHpuOUxvVnZpX2lJZm5zZlpObnZzVlpyMzgzV2FWVVc1SHdkVQ?oc=5",
@@ -437,19 +450,6 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "1744f2a7654556b5c12a",
-      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-      "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "feed": "Cointelegraph",
-      "kind": "media",
-      "published_at": "2026-12-17T09:26:02+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
       "verification": "未独立核实"
     },
     {
@@ -503,19 +503,6 @@
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
       "verification": "官方发布"
-    },
-    {
-      "id": "5d245dcc92567e638308",
-      "title": "Zcash: NU8 activates on mainnet - By 17 Dec 2026 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmlWZ0ZrOFlIT3NGOG5KaDQ0cG8wTUdJQTBLUFVmVTdiWjU0SW9TLTZtZlBqckdfVkgwZXBMTXlORUZ4eDZlUDhreGxmQm1WLWxoZ2NvUkZpaEY1TFdJTDA0b2lVMm9RdzdOOXpzdlVpLUdTREowVVRqdGNhajQ3N2FvNVlYWVBQUll1MWFDT3loUF9YMExlb0paSFdsMUNqYlZIRktidGdSRXpQV2c?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
     },
     {
       "id": "d1a602084f8f7adf589b",
@@ -681,6 +668,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T03:05:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "ae91062eb2a8b67b57e5",
+      "title": "Zcash 社区将于今日开启新一轮追溯性拨款投票 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VMWluLXpHOGUyY0hhOXhWdkpiVnVvZjhURkhiaDVJNFgxai1ZR3hDaEZ5MXN2aVBMMGtmc1l6cHlxeEVzOVY3UE5Kb2xzUmVod3ZHb1lR?oc=5",
+      "source": "腾讯新闻",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T03:03:48+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
