@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-19T23:49:59.903815+00:00",
-  "last_success_at": "2026-12-19T23:49:59.903815+00:00",
+  "checked_at": "2026-12-20T04:47:45.197167+00:00",
+  "last_success_at": "2026-12-20T04:47:45.197167+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,10 +32,23 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 29
+      "matched": 28
     }
   ],
   "items": [
+    {
+      "id": "3ddf162b5a9bf92c1ec8",
+      "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG0yc0hZTmJTaHhPQjdvb2M4LURWY1hUWlo4SGVJZWMwUFIwSTl5b2pPc1l6aXI0SEdvb2dMeFAyM3RRQUwzVnB1TE9FbmZybDNHN3hDVF94WFJUMGphQ2gzNGdxeXNMU1R1YXh6Qk81SGxxaWgxM04tRlBqYmwtMW5UXzA4aGJHMnBhbW12bndKY1YzUEV6dWJiSQ?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T02:14:25+00:00",
+      "event_time": null,
+      "sentiment": "偏利空",
+      "basis": "标题关键词：freeze",
+      "verification": "未独立核实"
+    },
     {
       "id": "8cb3d3b4e8f44806f6da",
       "title": "Key facts: Zcash added post-quantum signatures; ZEC ETFs drew $1.5848 million - TradingView",
@@ -115,6 +128,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "fdacf333152455dcfebd",
+      "title": "CoinShares Zcash ETP Overview (ZCSH) - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Fa3daTzByVFZkNHU5NW1VdjJQNVBScW5LTEp5R1pmV2lCNnd6VVk0aWVvNGF2UnJDcWJ3akZncWIxM1U4OWFIMDczQkpXdS1RaGVmMV9rcG5NMGRrNXcyZmktaHZ2TElhT1lYQlVn?oc=5",
+      "source": "Barron's",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T15:55:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "2aec59431740aa2afee1",
       "title": "Zcash activates quantum-resistant NU8 upgrade as macro headwinds persist - PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa1BUWm5WS3NEcEdHOWJjOGdILVVBeGVxeU44VTh0b0M1OEV3SnF2LThNMVMzSkp5WmU5dzlONDhHSGU0ZnI2d3d2eDREcXViT0Qwc0NHeTR3dXZMTGNGVnFrcGNPcXNNbWttQzVWMHk0SFQ2SGw0TFVmeXJlVjZIelBrd0VFRVF3djBfOHllNkZvNF9xYkFQdkJrMzZTYlR2?oc=5",
@@ -182,7 +208,7 @@
     {
       "id": "89be8dd45ca86afb2f80",
       "title": "Zcash price faces dreaded Death Cross despite quantum breakthrough - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10YkxISHZtbFp6MDBZQU5EY05QLW5WaXpzSWtWT3lTTUhfR2FaVEw2eC1XLVNlZnY2NGpRVS1RYXhfQnRWUTAtTTFibXZVRUUyVjhDS3J0RWJlSThDYTZqNW9JSzZIZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkwwMU9sUDhHbVlYNTZZVjZIaDNpRDc4R29VUTRkeC1KVTVVdmdJV0VkMXdjLVdZUnJQQVotZHkzLUVHbHNVeS1sLUVQTVRPRDZ0VVYzVkgwQjZPMUlCLU9oLXlwS0xxdFNiRXJxSVRWSUx4bVdlSEJLc25hc1ZadFlHUUlSUFlBRUdnTU1PdUExR0xRbUoybkpNSjdvRWpsNTZqMHJ2clhUMnRGRGlUdUhORjZzYzUyekFuT0dOLUM?oc=5",
       "source": "TradingView",
       "feed": "Google News EN",
       "kind": "aggregation",
@@ -479,6 +505,19 @@
       "verification": "官方发布"
     },
     {
+      "id": "5d245dcc92567e638308",
+      "title": "Zcash: NU8 activates on mainnet - By 17 Dec 2026 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmlWZ0ZrOFlIT3NGOG5KaDQ0cG8wTUdJQTBLUFVmVTdiWjU0SW9TLTZtZlBqckdfVkgwZXBMTXlORUZ4eDZlUDhreGxmQm1WLWxoZ2NvUkZpaEY1TFdJTDA0b2lVMm9RdzdOOXpzdlVpLUdTREowVVRqdGNhajQ3N2FvNVlYWVBQUll1MWFDT3loUF9YMExlb0paSFdsMUNqYlZIRktidGdSRXpQV2c?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "d1a602084f8f7adf589b",
       "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDNqOGNXa200bVpuT2ppWnQ3UDMtNUQ1YnhBWXl6M3RrOU1MR0hHdjdhQldJOFhuR1ZoQy00UTRjX1M4QVY2WU9MWVhYWkZZcGlZUU41VHY5NEs2MER6Y01BaGYxOTVrTXp3Wm10RjR4ZGV5aDlodlczcngxVExVMXN4X1pCd0xWOFE?oc=5",
@@ -642,45 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T03:05:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "ae91062eb2a8b67b57e5",
-      "title": "Zcash 社区将于今日开启新一轮追溯性拨款投票 - 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VMWluLXpHOGUyY0hhOXhWdkpiVnVvZjhURkhiaDVJNFgxai1ZR3hDaEZ5MXN2aVBMMGtmc1l6cHlxeEVzOVY3UE5Kb2xzUmVod3ZHb1lR?oc=5",
-      "source": "腾讯新闻",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T03:03:48+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "3dc8283a8c1c1d0c3514",
-      "title": "ZEC's $656.39 Quote Pairs a +5.52% Return With Measured Activity - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGeVRhM2hZODFRQVRzUHdZUmg2QTV2M2xvdTE5NGtKdURMWk1rbFB5bFktWjVPMFZYMGd3Q0RpMk8tWW1WS3lxUTVObDllNmxRTExRalp6dVBxSFZ6YWtaUHZ3VlpQUUFnSmpGU2twSW0?oc=5",
-      "source": "CoinMarketCap",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T02:33:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "f85ff257dce1ab614722",
-      "title": "Zcash Rebounds & Heads to $850 as Liquidation Cluster Builds – Can Bulls Push the ZEC Price to $1000? - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVdrdmg1M3htZVo5VnpheTRyVjVKQ3o1dEIzUHJadmZGcXZCa0FkckplQWkzT19ya3lzVDluc1M5cU9FbEotZlZFUHBPc2hLd0dqLVBLZGJxbmdlR3oxWHFmdW9qbUFubEhUUEtSRkZCNS1fNHQ2aHhRLTlrUl8wLW9DWlBxQTZoV2hpT2l2YWg0bUk4b3pjWTVSS1c1MGI5VHNfTjdsYk9tWW5zUHh6dmk0RWhQZlRMeEVjczU5QktsTlQ4QVRZclU1Q2p5bnNJ?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T02:16:35+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
