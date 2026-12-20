@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-20T19:57:30.121633+00:00",
-  "last_success_at": "2026-12-20T19:57:30.121633+00:00",
+  "checked_at": "2026-12-20T23:25:22.435579+00:00",
+  "last_success_at": "2026-12-20T23:25:22.435579+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,7 +32,7 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 29
+      "matched": 28
     }
   ],
   "items": [
@@ -57,6 +57,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-20T06:32:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "945e98eabbb1da3ff11f",
+      "title": "Zcash BTC (ZEC-BTC) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BRGR2MndFTExnWnlNRU1ZS09wMmhOd0RzbU1RRlBaazFoaEJteWFXVlBTTWpyakFNUXZqUU5oTWVHVG9mUmRKdWluUTZQTzZycmtWUmFra0ttb2l3Ql9FSzhvUlhXQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T04:04:11+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -174,19 +187,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-18T15:55:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "0952ad02dee1702cae43",
-      "title": "美国 NEAR 现货 ETF 单日净流出 483.91 万美元，ZEC 现货 ETF 净流入 345.35 万美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiTzZnNnVuNmJtNVlvTENQMmdSd0t0c1BhdUxtbFhadUd0aldWMWE4ZnRYN2tpcV9SaHcxUFRDMmJTZFppNTVZN0ljbnE4b3h4ckxhWGEyVjgyUEZJUTNqRDVhb3RhZw?oc=5",
-      "source": "TradingView",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-18T15:20:21+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
