@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-21T14:56:45.687350+00:00",
-  "last_success_at": "2026-12-21T14:56:45.687350+00:00",
+  "checked_at": "2026-12-21T22:31:29.108816+00:00",
+  "last_success_at": "2026-12-21T22:31:29.108816+00:00",
   "status": "partial",
   "sources": [
     {
@@ -31,11 +31,76 @@
     },
     {
       "name": "Google News 中文",
-      "status": "ok",
-      "matched": 26
+      "status": "error",
+      "error": "HTTPError"
     }
   ],
   "items": [
+    {
+      "id": "97e3ef8d2b4fee1bfb8b",
+      "title": "Zcash faces $651.30 support as hourly weakness deepens - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkc3ZsZDdmS29ERzVrRXVLUDNMalJ1RjNaOHNablhpbllhNHk4d2xyeDE3MmxMUVkyVWhEVXhPQ0xoZ3ZzbndsSVFmZmpTc19UUk94SS1Sb2tRWjg?oc=5",
+      "source": "Cryptonews.net",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-21T21:26:09+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "ded4be15459c18292c71",
+      "title": "Zcash (ZEC) Receives Death Cross - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tUUVTTU1rTUx5Q0pMcFpoaHo2YzcwRGpUXy1oemJnTGlSVTIwNDdYUm10SjNuVnRqSWdaa1Z0MzhSd25OYk5sbWpyZkJ1dFc4R1Y4R3l2NGNOSk0?oc=5",
+      "source": "Cryptonews.net",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-21T21:16:09+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "2da42c2967d1c576a2b3",
+      "title": "Zcash Drafts an Emergency Freeze Plan for Its Shielded Pools - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd04yVTJuQ2w1U21NeXBCUUl0Q3p0M29SZi1JUHdmQWZTNW81ZGJ0RFhKMldmMXpTdndXODNFTWxoMkU2bHhGMzNHRUNXaHlIaGZvbC1IYUo2SUVNTHMwQzBzcDZyeXJPLUpGOHBHUVVVdXA4MDZCNXhQTHFHZENVMmxnTGx3aTUtZWhrMTRlVmVNcjZmcmVYTjRUOA?oc=5",
+      "source": "Yahoo Tech",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-21T17:57:43+00:00",
+      "event_time": null,
+      "sentiment": "偏利空",
+      "basis": "标题关键词：freeze",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "1c704d62175abf1c7352",
+      "title": "ZEC Moves -6.62% Across a Round-Number Price Level in CMC Data - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OTUtkRGhVazVfcEw2Mjd1RUtjSmxtWERuWFJQZE9uVHdoVVBJQ0ZKNm1LVFY0amlfQTN6NXhFRzZxeElhSTA1RVlLYjg2dHlRSHNtNWN5WGY0am5IbjA4a18zNENnVWd6bExVY3hhWGw?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-21T16:33:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "23c022c82d5d0ed3823b",
+      "title": "Zcash’s Sapling Pool Shrinks 41%, Mostly Before NU8 - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjRtb3AwSzFXejFIVzlQSWIyWExNTHNvUWxDMTYyeWFuRTYtTnBKWkZ2Q0ZPdTd4bUNrN09UTDBIQmd5eVV5Y0p1Vl8yN3ZkQzZqYzFUekNhcG9ZWVdMamhKcDc5Z0tsYlV1akhLbE5pdjNEamZ3bzNXX3B0S29INWtBaEFyRG5wOEpEU1lnVHVTZw?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-21T13:36:31+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "b0f16fc94cf81dc473f0",
       "title": "Zcash price prediction: will a looming Death Cross trigger another crash? - Invezz",
@@ -44,19 +109,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-21T09:03:52+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "de1bb1c81a6ab3a12590",
-      "title": "Zcash (ZEC) Receives Death Cross - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbm5BaW53TDNoc2gwWHBLUWJrTkw3a0tWREJCSkRTbkpWY1lNYWoxZWIxaWxIdzVQLUJTVHF1SVdQZWZ4VU4yMmQ3SG9IRHRySXBjVGxLZ1FPTHRwbmhxNVc2VXBXUnNhbUdNcGNzTWhuZFdQcGN3ZlE4c0x5N25pVWlCQ3dLWlFTWl8tUzIwZEFMQQ?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-21T09:00:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -102,19 +154,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "23c022c82d5d0ed3823b",
-      "title": "Zcash’s Sapling Pool Shrinks 41%, Mostly Before NU8 - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjRtb3AwSzFXejFIVzlQSWIyWExNTHNvUWxDMTYyeWFuRTYtTnBKWkZ2Q0ZPdTd4bUNrN09UTDBIQmd5eVV5Y0p1Vl8yN3ZkQzZqYzFUekNhcG9ZWVdMamhKcDc5Z0tsYlV1akhLbE5pdjNEamZ3bzNXX3B0S29INWtBaEFyRG5wOEpEU1lnVHVTZw?oc=5",
-      "source": "The Defiant",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-21T00:51:22+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "1b8146ccf504e92902db",
       "title": "PQAI Code Red: Not If, But When w/ Zcash, Aptos, Project Eleven - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHpNaUJ5cFJnU0VuQklzbU9JaHlZU2dyaUZQVmZ6RGJNRFJVbnc3d2l3blpSdWtJTjJ2MFc4OC01bWY0YXNmZjZDdGwxSDdzYVNEbFlFdkV3bmVUVEo0T1lzdkdneERNUTZKM3g1WlRLcmJyREluNFMzZDEzQ3lud2xyaTVXMk5FMWNOTTJ2cnlDZWJvN3FLbHY0bmhMT1ZlVklxMVVfaG1GWVFn?oc=5",
@@ -154,10 +193,23 @@
       "verification": "未独立核实"
     },
     {
-      "id": "27dec4d3c45fbed53306",
-      "title": "Tyler Winklevoss Says Zcash Is 'Leading The Way To A Post-Quantum World' But On-Chain Migration Remains Limited - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY19rQ0hfVUFSTzJjdGU1S0UwTEZTRHNkWHZOTDNUZFRXWnh2Y3RuaWtHM0d4bVUwNXhqeDNsMGtoZXVLS0lkb2Y0MTdUc3BCS2ZVdDc2d3A4ZGRiYXp5MDltbzJNX0FfSnVTQVRfMW44QkpNZmR6WGJrZHlYWDlJbGI0TDI4ZlJPVFQxbXNOYVNqR1dDcHQtRTc5VmJnMVV2b1E?oc=5",
-      "source": "Yahoo Finance",
+      "id": "8bdc7a0f64a4d9d991f1",
+      "title": "Zcash Moves Closer To Quantum Resistance With New Upgrade - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcXdVRkR5bmotdVdLNC1LN0EyNFhkS3E3aW5QeWlhY1p4RWIxVTk3MGk2QTQtWDhBTGZlclFjZ1VENl9FUjA1ZlhHdFk2RFRqSEFvOUFCYWpHLUZUV09PYmF6RTFRZVkyUWhmZWJwQUFLWUlneWZ0aFh2YW84Vmx5NzduenJwUlVvUEs5U1FHMXlxd00zekNoQnZ6d3pqTGZ6YllFaGw2Qnltcnp6VXBncWZDYlVqX01CV2pjUGl0dDJzNVRTekNQdA?oc=5",
+      "source": "Stocktwits",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T06:32:00+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：upgrade",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "77419a4a839d7e1f7345",
+      "title": "Tyler Winklevoss Says Zcash Is 'Leading The Way To A Post-Quantum World' But On-Chain Migration Remains Limited - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYWhLN3J4NlZaSGotd2ltTHJkTWpmei1Pb2szNkxfcjNDWmpacEF3Rkd6X0JzWWdsX0VfUlR6YkU3Y1BwM3RpTVY1SDNnSWRMY0NjM2dTSFNjZTlJNDZnSzZZamtPVjVmS2k4aktsWmxmT0N1S2RDdVVSWFdCcnpzYWR1WXc5VmVsYmQyYkVRNms1dDZwQ2tDUFpFblh6RUJXR2tfV2I1VHd5bHVfeUROLU9BT1phSFRPZ0luVkE5b0h5OXlZTzgzRU5YUHJYT1VWV25yeTJTck90QU8zSnJ3ZFFPbTdtMkt5ekFCRk12SVVhRERyMTZMalo5OVVjTGc?oc=5",
+      "source": "TradingView",
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-20T06:32:00+00:00",
@@ -203,19 +255,6 @@
       "event_time": null,
       "sentiment": "偏利空",
       "basis": "标题关键词：freeze",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "04b443ad06e86f2e0ad5",
-      "title": "Gemini adds fresh change addresses and Zcash post-quantum withdrawal support - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wUmxsUF9aX252aVI5RzNEb3hKZFNvWUNKZmNMQnJRc3dVUWlsR3dvUnBJanJDeUxocUhkZ0JfTXN5cm1SNGxDSS1GV1RyYURQT1FCWXhTaFpLak5jZ2pFZDJRQy1vUGxZbTJ0a3daRFFNNlNrUnpsZi1pcw?oc=5",
-      "source": "Crypto Briefing",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-19T23:40:02+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -479,6 +518,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "7823135d8278b8864db9",
+      "title": "ZEC and AVAX Prices Climb Amid Quantum Readiness Efforts - Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUk5BV09hY1Z0Q2ZhWl82Y0t2Snd5Nkc1RDlZNVBTQkxTcHlCYXg1ZDQxMGZuZGRUSEM0b3QwMjVNdGI3M2hWSk95M2x0YzF5VmxGSVZvSHJsSFlPQ3lmeVJzVWZwR3FpWC1zVVQ1U0tLaXFxcERBQ3ZwNnFNT3B0QTdHclV2OVBYMWhsdHh2VVNuY2ho?oc=5",
+      "source": "Bitcoin News",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-17T20:52:23+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "89132224508ceda0f463",
       "title": "Zcash Community Grants Committee Election Results – December 2026",
       "url": "https://zfnd.org/zcash-community-grants-committee-election-results--december-2026/",
@@ -512,32 +564,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T16:13:20+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "addec5a16bf94f7f5790",
-      "title": "Fortitude Crypto CEO Jaime Leverton discusses Zcash demand and ZEC mining with Fortune - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPS0lKTDZnR3F4MjJ2dFVISW5fR3RPSnQ3ajFIeGFKZUNWejlHa09ydVY0ejNDQWhpX1NoaWh4SzljZF90bHJlTWhmRXJaa3hjWlowMlJvQUhRUExqUWxQbkk3SVpqcmJuSDF2ZFV6VEM2WW51VHR4aFB1OA?oc=5",
-      "source": "Crypto Briefing",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T14:59:35+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "61789dd91c19c6b26a6e",
-      "title": "Zcash adds post-quantum signatures for transparent addresses covering 70% of ZEC - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmNTNlJfdlpaR0pqa3paNE81THhvYURxS1RtSUd2a0p2LWtUUHJPMkZuaDJBbnNVeFdmUW1HT1RjSExKSDAyVzRaOUNkdU4yamhGaVN3bjNuXy1kSEFlY1RkMVV1dXh4Y1JUZzBsaE1BVVJNXzJYX0ZuSXVsM3FWLXhNbTAybFF0N2FTV19wbXREbzU5dHdYc0l4dERUNWZ5el9Bb2RtWkFrbWM?oc=5",
-      "source": "Crypto Briefing",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T14:51:27+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -658,32 +684,6 @@
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "ea39c8314b4c73c93479",
-      "title": "Zcash Activates Quantum-Resistant Payments, Requiring Holders to Move Funds: how 8 outlets split - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSXJvbFdxZUlTd21EeklYVkQtc0gzT0c4YllfVnA1TFltYnNpNW1kdFJzNWprenN6ODB6cDQ4SXlXNmwxT2hEUUZyQ28xSkV0bmNQd0JMTmtSblctRUlranJKU1RRbWtYNE1xS3ZYX25FOTUxQjBpYXV5TzlHNkxfSDV4LUtnTFoxTGVSSHpZMDhSYTlRRnZOeUgwTk5vbWp4MVpUNDg3YldPTUItMUwxWEVmWkJIbWxZT0dOemJseWFzdmE2cnYyRjc1VGU4Sl90ODYwSTd3bXZQSVgxNnNzdHZ3?oc=5",
-      "source": "NewsCord",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T10:20:43+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "264580db4cf773a38f33",
-      "title": "Crypto: Zcash Lunches Its Quantum Response with Zebra 8.0.0 - Cointribune",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaUhPb3hzRnptMnZFSXV6STFCcng2eHVVTXBMTzdqOUNMS2p0cGcyVkNvcnFOM21BZ253OUtKeTJCdExpeE1WN2hxZXZrSTctNktTVXFpUEN0SFA5clhhdmdKREE3Nkx4RTFyZmRTd2Fod2lBcTVCYWNpbm9IN0Rpcy1oT25DV3hqWTdNaHhiYWM?oc=5",
-      "source": "Cointribune",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T10:10:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     }
   ]
