@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-20T23:25:22.435579+00:00",
-  "last_success_at": "2026-12-20T23:25:22.435579+00:00",
+  "checked_at": "2026-12-21T05:20:48.591718+00:00",
+  "last_success_at": "2026-12-21T05:20:48.591718+00:00",
   "status": "partial",
   "sources": [
     {
@@ -31,11 +31,24 @@
     },
     {
       "name": "Google News 中文",
-      "status": "ok",
-      "matched": 28
+      "status": "error",
+      "error": "HTTPError"
     }
   ],
   "items": [
+    {
+      "id": "1b8146ccf504e92902db",
+      "title": "PQAI Code Red: Not If, But When w/ Zcash, Aptos, Project Eleven - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHpNaUJ5cFJnU0VuQklzbU9JaHlZU2dyaUZQVmZ6RGJNRFJVbnc3d2l3blpSdWtJTjJ2MFc4OC01bWY0YXNmZjZDdGwxSDdzYVNEbFlFdkV3bmVUVEo0T1lzdkdneERNUTZKM3g1WlRLcmJyREluNFMzZDEzQ3lud2xyaTVXMk5FMWNOTTJ2cnlDZWJvN3FLbHY0bmhMT1ZlVklxMVVfaG1GWVFn?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T22:35:37+00:00",
+      "event_time": null,
+      "sentiment": "待核实",
+      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
+      "verification": "未独立核实"
+    },
     {
       "id": "3a53548a3d5ed5dd0e5a",
       "title": "Key facts: Zcash NU8 launches; Gemini adds new-address withdrawals; draft proposes freezes - TradingView",
@@ -668,19 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-17T03:54:00+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "d49d75bb6876394fc320",
-      "title": "Zcash Network Upgrade NU8 Activates on Mainnet - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX09FLUhpYkh3Q1FxcUl5UE9LYnRGRFZTUXpUaGlUYThuZ3NuUmtvOEFUWDlyMGlfdGlINzZEYkU5T3hjdFFiZ2xYMjRLcEdlWWJIeW4tN0JnTVdsZmx2RjdvNkNUdmViakRIcEZXZFdPaFpHbmhDY1o4dDhkRVBPN0FhZnpxVkFWYTUzVnU5UGR1VER5NVZVblNCN2RzUnZXNVJwRlpKWWUxUDR5M1E?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T03:39:00+00:00",
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
