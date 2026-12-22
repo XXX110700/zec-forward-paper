@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-22T11:24:18.414561+00:00",
-  "last_success_at": "2026-12-22T11:24:18.414561+00:00",
+  "checked_at": "2026-12-22T19:12:07.068644+00:00",
+  "last_success_at": "2026-12-22T19:12:07.068644+00:00",
   "status": "partial",
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "name": "Zcash Foundation",
       "status": "ok",
-      "matched": 3
+      "matched": 2
     },
     {
       "name": "Cointelegraph",
@@ -32,18 +32,44 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 21
+      "matched": 18
     }
   ],
   "items": [
     {
-      "id": "c522b75afeb5f4536313",
-      "title": "ZEC 兑 PEN：将 Zcash 转换为 秘鲁索尔 | 实时 ZEC 兑 PEN 价格 - MEXC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15Y0x4WU5WRThVWjhyQVNseUgzejhCeEt6UmtXbTdfOFM2TGlaY2ZreHkzb1A3c1duR2pFNFI2eUh3OVB3Z3dlTUVwc1BHU19KVXJvSQ?oc=5",
-      "source": "MEXC",
-      "feed": "Google News 中文",
+      "id": "d1f843b5042611cb1471",
+      "title": "Zcash (ZEC) Whale Loses $15 Million as 'Private Bitcoin' Drops Below $600 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeERUMG4tcFVENEw2aUhpY3ZnaUpkZHo5d0NmT1M0b3lOa0xJS085cW1mc2tWdzJXd0U4dV8zdDNOa3NpRnZFNGt3eDc0WXQzSlY1UGl2UWliUVB4bk1MN216S3dlTlhxTVJJcE41OWh0V1lJMjRqZFVLTVo5NmZOQlZXa0NZSE5oZExlRURnNFJ5czNWSTV6TmxpNzVXc280cTBlRUhqNl96MXpISjZ0SEVVRVhQbTJKSUdQR0ZyNUZTX1k?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-22T07:31:33+00:00",
+      "published_at": "2026-12-22T14:09:15+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "67baa5e77df206a908e4",
+      "title": "Arthur Hayes Buying Zcash, Hyperliquid, Ethena, Uniswap - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQazhEb2k4Q3VrSmJaMUotdmQyeVJsdUR2YklPVE10WWlrVURNcjNVVnFYRDFwekVVMGJJSHFPRXQ4VWN1Q3gtLUpkb1RkVE5lZDN4X0IyUkRkVk1qVHhEZ1JEMUM2RWZKWEc0T3pJNFMxY0Nnd01NU2NLeTBZWU8xNDFHOThhR0xXSEtkcjRyaVdLbklBYXhaVTFR?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "4c26171c2a1004a39e03",
+      "title": "Zcash (ZEC) Whale Moves 36,000 ZEC ($23M) to Binance in 50 Hours - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84cFVnSGFPYVpRVTRJSnM0cHUzWnNJRVduVTg2bGJmbE5TbVVQZGRTNzN0VmF6V29VTkJoQTFxdG5qNmJwN0RIZmx3WHRnSjFGeVBOMmtoM0RVUQ?oc=5",
+      "source": "Cryptonews.net",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-22T04:35:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -99,6 +125,19 @@
       "event_time": null,
       "sentiment": "偏利空",
       "basis": "标题关键词：freeze",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "82d5d4365e1ebecb36c1",
+      "title": "Zcash price today, ZEC to USD live price, marketcap and chart - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Bek1fNHRpOVZuUlFYRURHRUFaYTRTZFkwRldhWUt3ZFBocWpraFNka3M5aXNadUYyRFE5bHZyZDdSMElMNy1FNVVmLXdJV3FHOTE3MUpR?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-21T17:46:26+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -206,6 +245,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "3ddf162b5a9bf92c1ec8",
+      "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG0yc0hZTmJTaHhPQjdvb2M4LURWY1hUWlo4SGVJZWMwUFIwSTl5b2pPc1l6aXI0SEdvb2dMeFAyM3RRQUwzVnB1TE9FbmZybDNHN3hDVF94WFJUMGphQ2gzNGdxeXNMU1R1YXh6Qk81SGxxaWgxM04tRlBqYmwtMW5UXzA4aGJHMnBhbW12bndKY1YzUEV6dWJiSQ?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-20T21:00:42+00:00",
+      "event_time": null,
+      "sentiment": "偏利空",
+      "basis": "标题关键词：freeze",
+      "verification": "未独立核实"
+    },
+    {
       "id": "3a53548a3d5ed5dd0e5a",
       "title": "Key facts: Zcash NU8 launches; Gemini adds new-address withdrawals; draft proposes freezes - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRFBta1VFeHI2MmpjV3lIanBlLVFVbEV2V0dBcnVRTk52NDVxRTVodHR0XzJuOXBzSEc2UUlrYmNuVENvLTR4dDRUT2tyOW90LTZOMF9ZM2wxdm5yTG55Yl9SUDA5bmRyUVpoSTJoVTdlRldaWjY2cmlDeFgtN1UyR0F1Q3lERlZnMG1FaE9Rc05qVFZaQnh2LXBicUp6U3dzaEZQVXA5Y3VhbldrcHE3bHB3Q000ODNnOHJwcjc2cWFoVzZCVTh5ajZVVGxQQWpnUVVDTkVfcVZYdnBpdmY3Q2loRQ?oc=5",
@@ -271,19 +323,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "3ddf162b5a9bf92c1ec8",
-      "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG0yc0hZTmJTaHhPQjdvb2M4LURWY1hUWlo4SGVJZWMwUFIwSTl5b2pPc1l6aXI0SEdvb2dMeFAyM3RRQUwzVnB1TE9FbmZybDNHN3hDVF94WFJUMGphQ2gzNGdxeXNMU1R1YXh6Qk81SGxxaWgxM04tRlBqYmwtMW5UXzA4aGJHMnBhbW12bndKY1YzUEV6dWJiSQ?oc=5",
-      "source": "The Defiant",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-20T02:39:56+00:00",
-      "event_time": null,
-      "sentiment": "偏利空",
-      "basis": "标题关键词：freeze",
-      "verification": "未独立核实"
-    },
-    {
       "id": "bbd6807282580a0daf87",
       "title": "Zcash Draft Proposes Emergency Freeze Mechanism for Shielded Pools - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWkxSNU5BZVVudnlKcFdhT01STEh5bzNFaXhfdkM0UTVXRjFlTHZ3SHdDeVFrZWE4MGFJekxmMzRpQUhzNVJ0MXhZLW9JY012YXREY0U4ZVh2TFZ2TnltR1M3OTVFQ3ZMdlJ5bVNvN3ZxVVQ2VFdFOExJMlB0UDJKSE8xMlZ4ZmV1d1dWendmcG9ZSDdacmZRLTlNU1lTVnFPbWJQQjRWU21zSXJqQUhiTjBlWlJiNzlUYU5IYWtPa0lQZ2tGLXUxdQ?oc=5",
@@ -310,13 +349,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "92d16b65c73353db3f85",
-      "title": "Zcash ETF ZCSH Triples In Three Weeks, Grayscale Announces 3-For-1 Split As ZEC Tops $1,500 - Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1hiSll3OGZuYUlMUzR3dU51MUZZMDhubUFmLXZOZnpVZUMyYWhNcnd3Z2I1Mkw1bTloTWE1U0hHNUZQc1E4SXJqeXh2VUlMQkktOXZFWlh0QVZEcWFaNDdIdWVzQmVSNDJQaHNBLUZBck1QOE41OHdMYTM2SkNNdlVSTldfaEhKNGw3LVpyeHRobnNYV0wwdzBtcXVCSXNfNzk2aktxUjZBNlk?oc=5",
-      "source": "Stocktwits",
+      "id": "8cb3d3b4e8f44806f6da",
+      "title": "Key facts: Zcash added post-quantum signatures; ZEC ETFs drew $1.5848 million - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWpsVDZDT1FMYlNhNVpPWGEyOFdoSDNwVnVXM2lFOG15Z0tFNV9xVHFVMmdUVTdrWjVmRFRtR0I1S3M5UkI3U1VWSk9MLUJ4b3lZazNQSjJYbS1OanJLU0Y2Z0diZUwyNDRDbzJQR1U0SlFBLUdkcEVRMS1RTVVwNmI5bVRzdWY5clRPT3F6WHZ2RkxJQllCYWZWdnFWNm5nc1RDNlo0OG5zb3dGV3pCeHVmYXR0VmY3ZjJNSWhobTNibTNqWVhpdVg2TjB3WkcwWFE?oc=5",
+      "source": "TradingView",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-19T14:47:47+00:00",
+      "published_at": "2026-12-19T12:00:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -518,6 +557,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "1fb46f9beca3fccb03ac",
+      "title": "0.5 ZEC to BNB - Zcash to Binance Coin Live Exchange Rate - Bleap",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qTWFFMmJQa2c5TDVQRThFYVN5LXM4NjRYak5FSVNmNTR2T2FELW9oYlNjLXZ0UUM2MUE3ZW9PWmo5eHlLdVpnTGZEaHVQR1c4bGVzMzF4V1JveFYzZFBDbGZLSnFrUE1F?oc=5",
+      "source": "Bleap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-18T08:38:54+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "89be8dd45ca86afb2f80",
       "title": "Zcash price faces dreaded Death Cross despite quantum breakthrough - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkwwMU9sUDhHbVlYNTZZVjZIaDNpRDc4R29VUTRkeC1KVTVVdmdJV0VkMXdjLVdZUnJQQVotZHkzLUVHbHNVeS1sLUVQTVRPRDZ0VVYzVkgwQjZPMUlCLU9oLXlwS0xxdFNiRXJxSVRWSUx4bVdlSEJLc25hc1ZadFlHUUlSUFlBRUdnTU1PdUExR0xRbUoybkpNSjdvRWpsNTZqMHJ2clhUMnRGRGlUdUhORjZzYzUyekFuT0dOLUM?oc=5",
@@ -622,65 +674,13 @@
       "verification": "官方发布"
     },
     {
-      "id": "265623432cf79ee0a1fb",
-      "title": "Zcash Quantum Upgrade Leaves 70% of ZEC Supply Unprotected - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FMjgwU3U0d2dfMDFVMDJ6ekhtSC1Bd3ZSWmpKa2dndExkdlVjdWIxQl9vUy0yU2h1Z3pjcUhTUXdpcnQ1cUNTNUdJX3JOTkNpeVB4X3JjdktfQmM?oc=5",
-      "source": "Cryptonews.net",
+      "id": "bcf80a71aea3481ff650",
+      "title": "Grayscale Zcash ETF Filing Reveals DCG in Talks for 200,000 ZEC Seed Contribution - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5ckVoenF0dkRwelg2THdKYTh0UmptZjhpVWhjYXYwWndjcEpnLWFQZEpFWVNTQWtqcUJGTjhkMXNNVi1EUVBsWVR4cG1sSGR6eDJkQ1luOGtzQUlXODVlZF9XUEVPWmRrTHdtcXFJbkp0NzRhRGc?oc=5",
+      "source": "BigGo Finance",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-17T16:42:46+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "b5f9e757e4fa5cc4d1e2",
-      "title": "Barry Silbert Declares Dawn of 'Quantumcurrency' Era With Zcash - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdklDUm00WmYtRUpYYjJ1empaNDZueGVmRnE3OWNrcEM5aDNBNnNDU0NsQW9jNlhhUmI1Z2VycU5aM1BXVXEzZWVRS18tVFBoTUxwUU92blgwXy11YjdPVnJiTngteU93aEw0WTZMTjBYQjlFVHhCOVJhOE5fbTJ4U0xub0s4QlNKWTMwTHVPNFY0cWZfWUFjNGdEa3RSTmt6WUVKRS0tLXo0SGk0MkFuc2xwOHdnVnFvc3ZV?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T16:13:20+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "addec5a16bf94f7f5790",
-      "title": "Fortitude Crypto CEO Jaime Leverton discusses Zcash demand and ZEC mining with Fortune - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPS0lKTDZnR3F4MjJ2dFVISW5fR3RPSnQ3ajFIeGFKZUNWejlHa09ydVY0ejNDQWhpX1NoaWh4SzljZF90bHJlTWhmRXJaa3hjWlowMlJvQUhRUExqUWxQbkk3SVpqcmJuSDF2ZFV6VEM2WW51VHR4aFB1OA?oc=5",
-      "source": "Crypto Briefing",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T14:59:35+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "114bff0e712313335a07",
-      "title": "Zcash NU8 Upgrade Set for Dec 17: Zebra 8.0.0 Is Required - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEdmTDl5NWg0UlNMdjZUOGhjS1ppUjZ5XzhXTjNfVlpKMEZHd1BnZDNUZlNncGlCQXpjVjBBSzhsbUhLdlo5V19lZlJNVlBlUHZsMlltMEZaZWdfTE5CZzl2RFZQVktkR21IU3pUMkREX0tVOTNoSWxhc0ZfbFhqaEtyZTVMVXlPZ0VyU2dqNV9yUjFzYy1nbW9md1NVc1FYZHdId1R5YnRvQQ?oc=5",
-      "source": "FinanceFeeds",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T14:19:20+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "41c7ac58a1210589c7b2",
-      "title": "Zcash Becomes First Crypto to Add Post-Quantum Signatures Since NSA Announcement - CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmcwS3d2WXNJc24zT3BjWHFKUVdKTFk2VEJic1dzaFlxWW5yY3hWWVVpWTU4S3ZZeWdpSXdKdngtemxET3BycEhKTGpJeEN4ODducWg5NkYwVk9HcVBTUk5qZHU5UjhOODIzT2FyUjZ2X1hFYXgyOURYX1RSQm4xcGUtWmI1NWpadlVpQmh6el9Kc19zaVNKQTJHZmVOTVFSZ3dPLUlPTGlCME9rUHVGaFktZVBSQmFu?oc=5",
-      "source": "CoinCodex",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-17T13:23:00+00:00",
+      "published_at": "2026-12-17T19:16:17+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
