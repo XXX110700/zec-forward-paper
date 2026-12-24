@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-23T20:36:20.166465+00:00",
-  "last_success_at": "2026-12-23T20:36:20.166465+00:00",
+  "checked_at": "2026-12-24T01:22:09.404049+00:00",
+  "last_success_at": "2026-12-24T01:22:09.404049+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,10 +32,101 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 26
+      "matched": 28
     }
   ],
   "items": [
+    {
+      "id": "d94d982096466a441979",
+      "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12 - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWpLc0NWSlNwZW1KenUzQll1d3dzbEI0YVRRYmVxZWtpcTZXLW1mZ1piVEU0VndzQkFiYkJpMTNydnJHek55b2hfTmpGSFlsZ2d0dTRGOVA1Wk1lODVyaHdiRlF3azJGX3VXQjFsSHdnbjBnMHBNNXNEUWJVMTNpV1phUUNrR1lhM2tfcXZfUnBGMFVZZHc1YmlB?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-24T00:12:20+00:00",
+      "event_time": null,
+      "sentiment": "待核实",
+      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "812ce5fc501d4de41d99",
+      "title": "These 9 Words From Anthropic Just Made Zcash Fly 18% in 1 Hour. Should You Buy It Right Now? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSE5tR3RCQ3hwbGtjX3lJRVM0cnlOblZwUzR4Z3V5THNwMWRFYTRQSFFpcUlTTzlDSVo0LTcxMzhHS2pTMFhtS0M1TFYtT2E3V1ZleU5xcU9iVnVJRHRpOVdydUZ5Qlk5NkkwNE9nUnhMaTItYk5kTFczeW9zYWNOT3dwTDJlQ3QxalBKTTJqSS16bVF1U1NmVXVwbEhvNTFDdU56a2RReGtOQnh3MzdSZGpERVcxYW1PVEJ0VkppNW11TmhLQVdYNmh3WWZLTzZuX2NXMjJ4Z1duUjQxaGpkRF9QVWp3NzJtVTJRaUx5aHlZX0tOT29Hbm5Id0c0SmhFZzh3Nw?oc=5",
+      "source": "The Globe and Mail",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T22:11:17+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "33f9a551caf9dbef718f",
+      "title": "These 9 Words From Anthropic Just Made Zcash Fly 18% in 1 Hour. Should You Buy It Right Now? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNjFRbzRvdGtCRmJObFV1cDNwNUxmb2xCWnY2OFZJZnBmYzZVWUJnSjRST1NOeW0yWHNNTHl5THJ3UTdIdFJlNnk4MXlLdnU2N2I3RUpBSTRDUHh0M1M1QXQzNEIzWWtGSXo4emNsOEYtS2p2aVlBYl9pQXRzd1NWRVJPWFVaTmJfSnVEdUJtM2xMVTd0MUZTRWRVS0s4Q1ItQWh5d0RrcDdzMGRDNzdsTFo3UmtiUTRuM082VWxqVnNMTG9hNUhGYWVEaWlDTTcy?oc=5",
+      "source": "The Motley Fool",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T21:51:01+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "4a263ddf140e72514cd5",
+      "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3NMRklVWXBGb1owcGh4c21zMnpnRFR1V0xhcmR1MGRiTHhQVXA0VllTN2FGQ1FkbDQ1dkc0b0lIQ3IzMWFzTlpRSXdfN0RCVkt0TzlJQWw2WGtPT0E2T1p2Rk50enpReWk5TThCUVhkdExXdjVKVW1VZDFrTVBTN0xvX0JBNTJLY2hjNGl2bVpETTVHQTFhckxzUFlQTDZja013U1VYUWJzQkFvY0IyN21KZ1FJR3NCV0JLT1NUTHVjTFphUXhnQldSa2dnVmlYQTFYdFN3?oc=5",
+      "source": "Investing.com",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T20:57:09+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "b1f865935d8fba5734dc",
+      "title": "Public Zcash addresses expose a 184,000-ZEC buyer - Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsa0tLX1FJZGRDRFlDSFRacW5XNW9JOVVja05sLTltRUtEakhnY1VxeXVJbVVNbkZYLS1TU1VfcGNWZ0xVRXlEX0FqRWxxY0hrWE9OdmNtUzJxaTBCUmNGUzV4TFl6ejVkSWkwUFloVGpKN3NhQ0s0cDhn?oc=5",
+      "source": "Cryptopolitan",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T20:55:26+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "ef7b9ef1063a625d3db9",
+      "title": "Zcash Foundation Urges Some ZEC Holders to Move Funds Immediately - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3djNmlMZTQ5Nl9LTE9nNEhYVWN1TUNSa0p2UDJwazV1dVRObjNTQjFrb1NHOWRWLTc1SUp6N055azBSZVljam83NWRwSzNsdjJ6T3Q2RVNPM0lUYUc4Wl9COUlGS1FWZXZQTTJlUTFMZzRHSjRZOFFBLUF3S3pFYXBRTFAwZkhJaXJ0b2dabE9QMTNlUWRhWmFaQkJ0QUJFUVRDcGNpZ1dZVUE1T3pzTHJFaXpPSjVKbFVOaGV1MDg?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T20:49:09+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "a5542acd61d021d85af8",
+      "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T17:47:45+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "d3c3032a250b5cad0072",
       "title": "FROST on Zcash: Stop New Deployments and Move Funds Out of FROST Multisigs",
@@ -83,19 +174,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-23T17:00:15+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "ac0e95140c0a195adfce",
-      "title": "Latest Crypto News: Anthropic Research Boosts Bitcoin and Zcash, Major News Affect Trump's WLFI Project - CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVF9xd3Rva1g4SldWX2V1MU5JUFFkRUcyeGY3NWUwUGc4Mmo5N2xJeFJBa05ySXc5dmtQUXhVVmZUcURkVGpPSEZjaTlOa2ptZTNRV05IZEVaM0I5bFpOY1c3OGVIaTROT3VhMzl5MG9rNzc0LUVMOGRBVy1tNmFyTThKbHk5a2ZqMldqX1dtc21kTlpfTmp2U2IycmpBYV9mQjY0ZzBIbXpwb2RvTlZFa1RXaE9NbDJWLWJHUW4ta2d2SE5oSmVrMTBNMmRZMVpyXzF3?oc=5",
-      "source": "CoinCodex",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T16:35:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -167,6 +245,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "a6d6b3a560a19f257c61",
+      "title": "Zcash Price Prediction: $800 Sell Wall Holds Up for ZEC Despite Claude’s Tachyon Review - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkxObTFHbDZ1RlBid2otSjJ6bVFUYkx3VlcwZGhRWV9IMW8wYTk0emZTQ0ZKTGNYMmJELXd5aXU1VVo4U3NudmctbmdMbU1ZY19sVDZPdkdoemd2d04xR2JZV1RNSV9EYVZvc2pOcFVlUGt3T3E1NkV4dTBmWHFJdmZoNlNDZWowaVhVYjU0aTk0Z3lodDB3TlZEYnI?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T15:24:02+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "f93d2fa149e275520de2",
       "title": "某巨鲸六天内从 OKX 提取 19963 枚 ZEC，浮盈 163 万美元 - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTczhHSGxwenZxTEpmajE1VkhlNzNUSTBwZHlXUkIyczM0dXp4SkVVVk1CdFlTNTZWaW5vbEZNb3E1WnctNE5WUGUwbHRQbXltcnd6UWpIM0o?oc=5",
@@ -219,32 +310,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "d2e26afe6ea1cba47770",
-      "title": "38%-ot ugrott a ZEC árfolyama, miután az Anthropic posztkvantum Zcash-megoldásokat tesztelt - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFYtWTFWOWk5QS1ReVJHN1VGb0pmNllDNEJ1N0dKaHBXNnZOZldmOWxKNHBuaG45Q3hobGFzRU1mbWhLOU9fMTN6UjB1VkZYZFZwMjhUMG53UWdNN3NqODJHU3NBVFR3V1lUOFRLc1NlU2swa0J2NTI2QkxuSTdlWGJpZUZLYkNQSk9zNm4yZXZZcl9zS0drdDhjOWpsdw?oc=5",
-      "source": "CoinMarketCap",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T14:46:05+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "a5542acd61d021d85af8",
-      "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5",
-      "source": "The Defiant",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T14:44:57+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "922e8dc9a4f879ecb99d",
       "title": "Mystery Whale Amasses $150M in Zcash as ZEC Price Skyrockets Over 40% - Bitcoin News",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHlaX3lpSGVMWnczWXhPOHF0UmZPcG96TTRZU09NZ0hQMVNiZENqZUJGaWFzWGdzT2RVVEZEcEs4V2VyZFh6d0tIU1BfeUdoOWRPLUdMS09RV3Uxc2R0ZUV0SXRRQWRJdXR4OVJRbDNjMllUWEhrRVlCUHVpekhJQUNnZw?oc=5",
@@ -258,6 +323,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "7b920234a59862a7b1e4",
+      "title": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdxaFB0LVVfR1plMnVGMlU5Y1ZKUkFiaHRwUDM3elJ5NWZTblpyV2Y2b3RzWkVtNWVyVDRlcmhaSXlReTV2QjhBVUJFZjdmLVhOZ0I0cl9WOS1MMjVBb2tjVUd2LWJoZG1jZkowdG5kTlZhQ0Z6cDlncGZvXzVWZkowSGw0blpEZGhiMlJxNERIMzVKWEFhWERDZjFTZEM5d25YRi1nRElJcTZ6bFdOXzk3VFQ1N0h4U1NielVsYy3SAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5",
+      "source": "Coinpedia",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T14:01:42+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "f5c2686ed25919bbd975",
       "title": "Zcash Price Jumps 28% After Anthropic’s Claude Notes Praise Its Cryptography - FinanceFeeds",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01T0NxOXpnOEVtTm4wYy1RY1YwVkg4b1FHbklKZGlVZDVvZEFmNDJnbHpMRFZCek5OanBPTmtXNTRWQ1k1d2JlYmh5bGdMWTNYSk5JempLYjhzOXFzQTA2YVFXSmh0RmQxcHBiNw?oc=5",
@@ -265,19 +343,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-23T13:39:35+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "660ecf8caec71b2356d0",
-      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever' - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLW5NZFlHRHlZT1p6RXpBV2o5dzhPTU0xazNzeFlONHp0d1ZCaFMtOXkzejNibXNkTTFVUFBMMF8ybGxpVnZEZXQ2WjZEbGQ0WlR0VDYxLVUtWktTSV9FTUE3V2tlTVI1alJUWVNacVRBX2xWQ1Z0OTNEYjJ4d0ZGX3JldjNoNElsUzJoLUZ3T0ZTV3BnSU1DMXJyRnF4Tms?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T13:16:26+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -362,13 +427,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "5ac1a8a680a18e17e9a8",
-      "title": "zcash network speeds up before tenth anniversary milestone - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQkNQUjk1VjVCTUJfWWxWNU9wSVpRWFlscEd1XzRjU1pMZHNiV1F4X2R4QnFid29tbkF0WnVNM3VVUG4zSHhuTnlqWFpBbGQ0d3UyeW9sVi1uWXZhcFpaeTIwb3JTYmFqUDZWNVF1UXkyaUY3cnBwQU11WEpteFlvWm9ySmJrSFdSNGFZeHhjQlBVUHU1?oc=5",
-      "source": "Startup Fortune",
-      "feed": "Google News EN",
+      "id": "06d831fc4145048038d2",
+      "title": "Anthropic 发布 222 篇密码学笔记，Zcash 一度暴涨至 844 美元、比特币反弹逼近 5 万美元 - 区块周刊BlockWeeks",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94M3dEVjY4Zm11QkRlSGlHSEFnc2pzYU5uYmhwU2pINUgyaUhJXy1EMFN3WUhNWWZpODdEU2wwb1BxWk1jTTk5ZDhR?oc=5",
+      "source": "区块周刊BlockWeeks",
+      "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-12-23T11:32:59+00:00",
+      "published_at": "2026-12-23T10:44:31+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -453,16 +518,16 @@
       "verification": "未独立核实"
     },
     {
-      "id": "2447d57b2d5cc7019b74",
-      "title": "222 Notes Spark Debate: Anthropic Dampens Bitcoin and Zcash’s 'Quantum Anxiety' While Offering a Path Forward - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXR0eGMzNTJTeGpLSDNHR2c2TGFpNEpmcnN3QzFTcnFxTlFlRC1qWFdSaVBkSk9TU0MtMl9xUGxIYTVGSnQwdVl3WVo5d3o2MklvbEVjRXhVOVVhZFBsZXdBejdkWmhDZ1kxUmxQUTNxQVpIQUJsbnZ3b3R2ZFZjYU1BdUJyNFpDajUwaHJzWldaZUNwV0tEdFVrN1FUdXBLM19jTVF3?oc=5",
-      "source": "富途牛牛",
-      "feed": "Google News EN",
+      "id": "ca31ccbad117bc82238b",
+      "title": "拆解 Claude 加密报告：比特币与 ZEC 抗量子升级的致命暗雷 - Odaily星球日报",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DQzNqaVU0bEE5N2RnRnZMcExYMUhMQ1JXdTd0YTZpcHV1TWk0LW5VVkdsOEJJZUxuZm1ydmMxRGx0d09iR0pLUXFzaVhwX3VPM0IzTA?oc=5",
+      "source": "Odaily星球日报",
+      "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-12-23T08:52:25+00:00",
+      "published_at": "2026-12-23T08:53:47+00:00",
       "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
+      "sentiment": "偏利好",
+      "basis": "标题关键词：升级",
       "verification": "未独立核实"
     },
     {
@@ -557,13 +622,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "7b920234a59862a7b1e4",
-      "title": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdxaFB0LVVfR1plMnVGMlU5Y1ZKUkFiaHRwUDM3elJ5NWZTblpyV2Y2b3RzWkVtNWVyVDRlcmhaSXlReTV2QjhBVUJFZjdmLVhOZ0I0cl9WOS1MMjVBb2tjVUd2LWJoZG1jZkowdG5kTlZhQ0Z6cDlncGZvXzVWZkowSGw0blpEZGhiMlJxNERIMzVKWEFhWERDZjFTZEM5d25YRi1nRElJcTZ6bFdOXzk3VFQ1N0h4U1NielVsYy3SAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5",
-      "source": "Coinpedia",
+      "id": "f124b928d2a6993e569f",
+      "title": "Bitcoin and Zcash Attract Attention of AI Powerhouse Anthropic - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXV1R0ZZS0VnN3N6d3ZMTy1neFpRLURmLWIxSFpXMVFXRDZxS3NoUlR1blVhbEw2dHZpNldxVzlqdGVHYXZvVDhBZGNHR3c1cXdjcGZOLTFDckdSSFhDM2twNlA1WGdKSzBzcUsyQjh3bjl0TXFMSlpNT1VLOTlzQjR0VzAwZ2k2bDJBZkF0MjU4a0xoS0k4R3NvMDhLUGZfZnhxRXhzRFE0R3BHZ3I1dUxfcUxKckZPdy1oVA?oc=5",
+      "source": "TradingView",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-23T05:53:25+00:00",
+      "published_at": "2026-12-23T05:40:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -583,13 +648,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "57b72c24eefc5af2ff8e",
-      "title": "A Notable Development in Zcash (ZEC), Which Has Surpassed Bitcoin! - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yc1UyVVRYSkVzZ29oWGcyWkdJbEdtTl9tN2J0MjBCNkcyb2pRYmZFVV94dml4MzNoS3lLc0VIOWdXMjVpWnJNeDZPMExKZlJDN0FKb3BHcHN4dw?oc=5",
-      "source": "Cryptonews.net",
+      "id": "811b066e5a7ac3c258f2",
+      "title": "Zcash Outperformed Bitcoin in Crypto's Latest Bounce. That's Only Half the Story. - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3dEtYbHZVZTNLLWhmTUlsRGZCNTR6V0M1OHJOeU9BOEhZZVIwNGFfT0s5Q1VjODVYSXJDcXV2c2EyZHFmcVg1VnMxMHZVbnV2OFRGUkh4VHdXeHJ4OTRGMlg3UXhSaGFJVm5ELXdXZFZkV3hDMUI3Rm1KMXJ5UQ?oc=5",
+      "source": "Moomoo",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-23T05:30:00+00:00",
+      "published_at": "2026-12-23T05:30:48+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -619,71 +684,6 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "90b67fae78e104615713",
-      "title": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’ - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeXpvNkVfZnVFVy1xRGxfYUlacXRzT2JDM19vRGNOdnhvYVE2SVhwN25xQWczanJjWFJwYmwzSmY3ZEFOcnd0SHZLWDZNdGlnbmJlakdPVHpWcmthcGlCOHQ5cHJPY0EyYnhLa3pHMVVWbnN5cjQ1b2VEOXZjU0tsT0JjRjI4Qk1iTFVncVFnN202eFlpN1B5YVpuWnBFenR4VEh3MGc2WkdiU0NZWkk4SExycXRxa1JEeXpJc1FFTTNYOTVieThBUGp3SFJ4WmFGMXZaLXIxZUQxS3lpWUxDcGRNdlBjOEtpM0dLOWVZQlVudnhRN1oyekk4NjlPcGV1Z0tZQUc0QWxTR0hXWlMzVnI5Q1Y?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T04:45:25+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "071b8a710214d28519f4",
-      "title": "Zcash And Bitcoin Face Different Quantum Security Challenges In Anthropic’s New Research - Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY0NDM29vYnlKbUxsUmdtdG1qa1JBVERoS0hUMW9icWk3SXRrU3F0MUNOYW93RnM3ZTgwaW05TTZPTEh5MjhuVXVGNzI1dmtMRWpOM1pZQkJNdTcwQ005N3R0RzNIeDhFSHdieEpyMGZsX2RYNkp2Sk5kaWpUeW1YYWdqTG9WU2hERlpYZ3VWaC00djVoZEFfc3U3azZkM0xZa2t3cFIwRkNlR1RuZGMyQ2xyVTMtbmlfSE40cGZwQlh2Z05MNFc4?oc=5",
-      "source": "Stocktwits",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T04:45:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "0cc8a85d744f42803844",
-      "title": "Claude 为什么提 ZEC？原因竟是 Zcash 在 Anthropic 里有人？ - BlockBeats",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xREIybU9Hdnh0UG9qdjctN19CNUU4VjR0UnFjWXExZ2p0SzZxbmF3YnhKYS1MaFVYaVNyZTIzY0dmeU9TSTBtaHdQMXJZTTAtVEVr?oc=5",
-      "source": "BlockBeats",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T04:32:35+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "fef524ea477299600bb2",
-      "title": "Anthropic 公开 Claude 密码学研究仓库，探讨比特币与Zcash 后量子升级，ZEC 24 小时涨超30% - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GUWd1Q09rMTV4eVlhYzhiYVdONzBBUms2RUo0N21SX1JXWHBFc1FsMlk1WElFb0ctZVdjTHFxMDNpNjRPNl9raUpaUWtnMHNwZ3FIVTB5RnlaOU9zTlYtQ2tnbnVyYjRhS1Q3TURoM1BobDhLaVNuRXlkaW9ZdjQ?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T04:30:51+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：升级",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "1f417f555bb777b61114",
-      "title": "Anthropic 公开密码学研究仓库，涉及比特币与 Zcash 后量子升级 - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IRXFiZWNmMnFfdTE3Q1pobjROczdyQURSMDQzcFBXS1dhODBBRTVIM3lIQWJfNTlqYVk1MDlTdHVBZWZSYVVFdmpYalFRNDBJTDBubnNXUjVuQVNo?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T04:28:46+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：升级",
       "verification": "未独立核实"
     }
   ]
