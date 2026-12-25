@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-24T21:56:58.537699+00:00",
-  "last_success_at": "2026-12-24T21:56:58.537699+00:00",
+  "checked_at": "2026-12-25T02:27:09.685087+00:00",
+  "last_success_at": "2026-12-25T02:27:09.685087+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,10 +32,23 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 28
+      "matched": 24
     }
   ],
   "items": [
+    {
+      "id": "43882063d0072746bd9a",
+      "title": "ZEC Posts a +13.76% Move With Turnover at 1.47x Median in CMC Data - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJUEFZZFdhY20zTHNpMHpIaTY2bTlRV053MzBuQkdTVVZIVEVQNXBYLUhvcHNhbi1tRmtMZUg2UVpjRXVXZV8xZnlFdEFaWThsdmtvdTlSM2JwSjd1LVRUVnNmZTk1Qk43cDUtcmtVU08?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-25T00:33:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "2e45640ec2a697c11048",
       "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders - The Block",
@@ -96,6 +109,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-24T12:00:00+00:00",
+      "event_time": null,
+      "sentiment": "待核实",
+      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "d94d982096466a441979",
+      "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12 - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWpLc0NWSlNwZW1KenUzQll1d3dzbEI0YVRRYmVxZWtpcTZXLW1mZ1piVEU0VndzQkFiYkJpMTNydnJHek55b2hfTmpGSFlsZ2d0dTRGOVA1Wk1lODVyaHdiRlF3azJGX3VXQjFsSHdnbjBnMHBNNXNEUWJVMTNpV1phUUNrR1lhM2tfcXZfUnBGMFVZZHc1YmlB?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-24T11:56:31+00:00",
       "event_time": null,
       "sentiment": "待核实",
       "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
@@ -177,19 +203,6 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "d94d982096466a441979",
-      "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12 - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWpLc0NWSlNwZW1KenUzQll1d3dzbEI0YVRRYmVxZWtpcTZXLW1mZ1piVEU0VndzQkFiYkJpMTNydnJHek55b2hfTmpGSFlsZ2d0dTRGOVA1Wk1lODVyaHdiRlF3azJGX3VXQjFsSHdnbjBnMHBNNXNEUWJVMTNpV1phUUNrR1lhM2tfcXZfUnBGMFVZZHc1YmlB?oc=5",
-      "source": "The Defiant",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T23:56:28+00:00",
-      "event_time": null,
-      "sentiment": "待核实",
-      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
       "verification": "未独立核实"
     },
     {
@@ -375,9 +388,9 @@
       "verification": "未独立核实"
     },
     {
-      "id": "6de63d67d917bae22202",
-      "title": "Cena ZEC vyskočila o 38 % poté, co Anthropic testoval postkvantový Zcash - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzRibTl5WWJnWXNZcHJENUkzMDFiZ2FQeHR2dXQwTXRBVWFYM1djNzlYWW1wdHFNa1djXzdvZlBKOGUtclhCV2FiVnU5V3NsU0FNX0txRkJMaHJZemx4Q2dCTjdHdDhRQUx3TThNakdEMW40YXVqZENCR3BBOFFabG01d0o4eTZ1Z2xVanBuTGZ3dXZyd1FkV2twMkJ6X2oxQUE?oc=5",
+      "id": "ed22f07bf382502074c4",
+      "title": "ZEC Price Jumps 38% After Anthropic Tests Post-Quantum Zcash - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelBUa0sybF9hNm1PZUJpYVNLb3E2ejdVWm5zU1I5R0RCa1BNbTY5ZVA1T3gzb3ZwYlBSdTk1QllCY2tIRXRIUVNNeTlWUFZ4b3hHSXIyNFViRFRKZUo2NGc1TG9MVmU3YnctMHBEaWpwSHpHUUp6MEFZdVdqQmQ4OHhfNlA3Y2ZBR0VRTTI5RUR2X2hVSUliN1Zn?oc=5",
       "source": "CoinMarketCap",
       "feed": "Google News EN",
       "kind": "aggregation",
@@ -388,9 +401,9 @@
       "verification": "未独立核实"
     },
     {
-      "id": "ed22f07bf382502074c4",
-      "title": "ZEC Price Jumps 38% After Anthropic Tests Post-Quantum Zcash - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelBUa0sybF9hNm1PZUJpYVNLb3E2ejdVWm5zU1I5R0RCa1BNbTY5ZVA1T3gzb3ZwYlBSdTk1QllCY2tIRXRIUVNNeTlWUFZ4b3hHSXIyNFViRFRKZUo2NGc1TG9MVmU3YnctMHBEaWpwSHpHUUp6MEFZdVdqQmQ4OHhfNlA3Y2ZBR0VRTTI5RUR2X2hVSUliN1Zn?oc=5",
+      "id": "6de63d67d917bae22202",
+      "title": "Cena ZEC vyskočila o 38 % poté, co Anthropic testoval postkvantový Zcash - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzRibTl5WWJnWXNZcHJENUkzMDFiZ2FQeHR2dXQwTXRBVWFYM1djNzlYWW1wdHFNa1djXzdvZlBKOGUtclhCV2FiVnU5V3NsU0FNX0txRkJMaHJZemx4Q2dCTjdHdDhRQUx3TThNakdEMW40YXVqZENCR3BBOFFabG01d0o4eTZ1Z2xVanBuTGZ3dXZyd1FkV2twMkJ6X2oxQUE?oc=5",
       "source": "CoinMarketCap",
       "feed": "Google News EN",
       "kind": "aggregation",
@@ -609,6 +622,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "d6e10332684b151d500f",
+      "title": "Zcash Surges 25% as Anthropic Releases AI-Generated Bitcoin and Quantum Security Research - Crypto News Australia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbk1DeFZHLTNEaFVISVVQaXN5SFZWQUJzT044Z19vazByemVvNTQtY1pPYzVaUkpqMzU0WXVQM3I4OWdVWjhxR3cwcWtlM2MwdWJtSUxUTE45M2d4aUZUOWNJejd5SG1zTVJ4RUZUNHF1R0JJZENjUkkzVXdVWUROdWdKQzEybzJLSi1YNXdYZ2I5bmdRdTRUMXVoSmszd3kzQ1JJa0VYekpuV01RTjZUbG9zaEJsNXB4ZllCYW1iTzJHRHRXRkE?oc=5",
+      "source": "Crypto News Australia",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-23T09:32:33+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "cf1e4104d6c9c93ee11d",
       "title": "Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design - BeInCrypto",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MZENwQ0UwRTFHaFBHTXFBTHlPX1hwSlduS0o5SkZVb3VheEpTaHFLZGJRa3BiTjJ3Q1pmX3B6RGpnWENoaVJMXzZXaC0tbHRaZ2tObWxRbFRxaUxrcDFlSy02LWRya0RqR0hLdTd3OA?oc=5",
@@ -635,19 +661,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "af293173c1c901ce2fe0",
-      "title": "Zcash (ZEC) 合约做多与做空：实盘行情与交易指南 - WEEX",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUaVloMmhWUmJBQll3aUhzdjVPRE5JZEZKUzFRRTQ0R2l0S0tDZ0RVc3NiWVFLd3QzYWE4enQ1akVlM1V6c281VlVwM1FOenlsVkVmWkFFMHhGYU1LSm8wRUhQaEd2T21x?oc=5",
-      "source": "WEEX",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T07:30:55+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "3e04678d1dc047335046",
       "title": "Why Is Zcash Up Today? ZEC Surges Above $775 Following Anthropic Research - Cryptonews.net",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53Q1FoWU1JckdaTTduSnZkcDVKXzJiMW85Qk5tVVowRUFvZnFOcXhhUC1BUi1GeW94aDBPcF9NUVdXZW9HQnliVGN6WWpQbHpILTRoWGdpM21Mdw?oc=5",
@@ -668,19 +681,6 @@
       "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-12-23T06:19:07+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "8dc8a0df43af5108b4bd",
-      "title": "Zcash price rallies 18% after Anthropic praises its cryptography: can ZEC reclaim $800? - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Xei1DelF6UDY4c2pzZE5ZQUVWSHVLSEd6d01GcHRlLWtKVUtuN1RsVjA2djlkTmE4RHVvVFVhdlhWNi1IS1llOV9aQXpOdUJ0Ni1JSUtkUzdUNXZzNFRyazlhaXBHQmtKNndOM0hwb3A4cGs?oc=5",
-      "source": "Crypto News",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T06:14:00+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
