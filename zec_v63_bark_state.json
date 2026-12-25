@@ -9,30 +9,7 @@
     "long": 5,
     "short": 1
   },
-  "pending": [
-    {
-      "kind": "entry",
-      "id": "entry:long:1798233300000:1798234200000",
-      "side": "long",
-      "ts": 1798234200000,
-      "signal_ts": 1798233300000,
-      "score": 5,
-      "position": "已模拟平仓",
-      "entry": 808.61,
-      "sl": 799.4008102276221,
-      "tp1": 819.6610277268536,
-      "tp2": 827.0283795447559
-    },
-    {
-      "kind": "signal",
-      "id": "signal:long:1798234200000",
-      "side": "long",
-      "ts": 1798234200000,
-      "signal_ts": 1798234200000,
-      "score": 5,
-      "position": "新待入场模拟信号"
-    }
-  ],
+  "pending": [],
   "lifecycle_after": 1793113200000,
   "lifecycle_seen": [
     "entry:short:1797342300000:1797343200000",
