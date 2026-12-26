@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-26T02:54:42.665505+00:00",
-  "last_success_at": "2026-12-26T02:54:42.665505+00:00",
+  "checked_at": "2026-12-26T09:44:45.267557+00:00",
+  "last_success_at": "2026-12-26T09:44:45.267557+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,10 +32,49 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 24
+      "matched": 25
     }
   ],
   "items": [
+    {
+      "id": "12e77c9b074b191aa8e8",
+      "title": "Technical Analysis of 21shares Zcash ETP (EURONEXT:ZCASH) - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RUXBHeFQ3M0U5dV80YktDbUdaZDhFdENvSmNzWGJPQTFTeDA1SkJTekhzeHJtRnhra3gwNm1sNE1rMzZNT1prNG1vUXFIdVZtY0ZhTkljek1mejRhcUU0eVROSVNnWlNDdzdLOFFwaw?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-26T05:11:20+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "472369473b54e41de617",
+      "title": "交易员再次做多 14453 枚 ZEC，采用 10 倍杠杆 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2UDZfdUJsU19EMlNNRHFNZDZocUJJdVdZaElJUTgyc0RKSnZqOFRXNVhDTzBfMW9CdEVKMFN5R21yOWUtNW5hTVFPNGcwam0wWGlrcjhLSXhYSDd2?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-26T02:33:44+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "7de179a27b282325ad14",
+      "title": "ZCASH ETF Holdings List — EURONEXT:ZCASH - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoQnFRbF9nMl8wYXluV3I5eXc4S2h0aDJBajBFRjkwQU9wVUtMT3dJa1doUmFDaDlFcHlidDFjVFJWYWhBd1BUMFBqdkRLV09WdWRTNDk2VXBVWmJUSTdqNmpmZVVFR2Y5N2tlbg?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-26T01:40:18+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "42f14c624e93c5b7b7ed",
       "title": "Zcash Price Prediction: Anthropic Praises ZEC’s Cryptography — Is $1,000 Next? - Cryptonews.net",
@@ -112,6 +151,19 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "a11ab1692e69f83bf904",
+      "title": "HYPE, Ondo, Zcash: Mely kriptós narratívák fizetődtek ki 2026-ban? - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXk2T0tLTWRKRVRkc3ZYWndscVY0T2hyVS1yTTlNZ2JHTlk0bmpuZGFNUWpTV3ZHUDZseDRja1U5ekNQYXdpYlJ1OGVSUUFleXBMZV9tTkpqWVMxUXVfWGpaSnRyeTNSTkg2VHpnbktXZ3dldWhlcWc1aE1VbFM1RWxycVZXU0tNU3pn?oc=5",
+      "source": "CoinMarketCap",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-25T13:00:00+00:00",
+      "event_time": null,
+      "sentiment": "偏利空",
+      "basis": "标题关键词：ban",
       "verification": "未独立核实"
     },
     {
@@ -544,19 +596,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "b1f865935d8fba5734dc",
-      "title": "Public Zcash addresses expose a 184,000-ZEC buyer - Cryptopolitan",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsa0tLX1FJZGRDRFlDSFRacW5XNW9JOVVja05sLTltRUtEakhnY1VxeXVJbVVNbkZYLS1TU1VfcGNWZ0xVRXlEX0FqRWxxY0hrWE9OdmNtUzJxaTBCUmNGUzV4TFl6ejVkSWkwUFloVGpKN3NhQ0s0cDhn?oc=5",
-      "source": "Cryptopolitan",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T20:55:26+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "d3c3032a250b5cad0072",
       "title": "FROST on Zcash: Stop New Deployments and Move Funds Out of FROST Multisigs",
       "url": "https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/",
@@ -642,45 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-23T16:30:29+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "89ae032b32430b289bec",
-      "title": "The Price of Permanence: Inside Zcash's Plan to Outlast Halvings and Quantum Computers - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRi1QRG9YaGh3czVWdVJDUVZ4V0pJQTVJcW5tTVV3b1ZyVzZDSlAxc24yVmRDTENWX0VOd1dRNzNYVG14M2RGMWhXYk5WWEV3RFVUcC1CZHFybGJGTXBSY3laaktvdXhvbmsxS0pfOTdhaUtWTVNIcXVhQ2JWa2R4OXpqV2o2OU1RM2UyYUpCZTJjRzVncEkyZ2pDb2dpY2d6NkVyV2tRbGZGQXFlNmpFTEdIVmJaaURIemhZ?oc=5",
-      "source": "CoinDesk",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T16:23:19+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "93da805d3496b3073447",
-      "title": "ZEC Skyrockets by 18% After Anthropic Research, BTC Taps 2-Week Peak: Market Update - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlNjZkI2TTA1al9XbTh4TlU3SHRnOEsxaHIwZ1BGUjBlVUpDQWh2ZWZ5UGZONy03MHZvdzdSNkwtajRRc3BDSGNxd1pOZzNfSGVOMnpQdTFpWHI4b0VjT0tYbGxIT2hxMjZwWlo4X1NsVm9QVENqZXQ5anRUOWdPZDZDb0plNThiaHpOaEJzMS0wYjZndkV4dkk1VFRxcll1M0JlMnRoRUptdTdfbzhhSjdRSE9TNkkxQlE?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T15:33:01+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "8b07dcb6b70cb502a280",
-      "title": "Zcash Price Prediction: $800 Sell Wall Holds Up for ZEC Despite Claude’s Tachyon Review - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNERYU1JMbUVXU0NnLVI5NU05LVgyQVNNRlJFSGJjZG9hNGI3c2lHb2xfTnlERWxEbDNJaHN4RzVaeVNWTzZmM05HOTJmN2piX3BiaVRXeGpiazhUWndxc1Qzc24yeWR0SVE5OHRwdE90S0ZJQnRQeGYtRkhocHZuUmRkNzlSWFd5Q0pKRlV0Y2Z6elZId29yOElwaWt5bmJmRkx1QmtWVml4Zk1hOVRhT1NRUmlXT3g2TEdLX1lnU1ZlVDRSelN6WG0tcVVlc1lI?oc=5",
-      "source": "FXEmpire",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T15:24:51+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
