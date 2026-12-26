@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-26T09:44:45.267557+00:00",
-  "last_success_at": "2026-12-26T09:44:45.267557+00:00",
+  "checked_at": "2026-12-26T16:16:08.913775+00:00",
+  "last_success_at": "2026-12-26T16:16:08.913775+00:00",
   "status": "partial",
   "sources": [
     {
@@ -27,7 +27,7 @@
     {
       "name": "Google News EN",
       "status": "ok",
-      "matched": 96
+      "matched": 97
     },
     {
       "name": "Google News 中文",
@@ -36,6 +36,32 @@
     }
   ],
   "items": [
+    {
+      "id": "73dd195b872a093b148e",
+      "title": "Key facts: Zcash adds quantum signatures; WarpDrive targets 10,000 TPS; proposal maps exit - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeW5TSC1Ca1VGX3poZ20tNXFZbG5IWmFCOURTOVQ2c2ZEQjdSU1g4Q0NPekVzVlF1c0ZwYmgtaXJHc25SRmZNaHRYMnpSdHRjb0RRcFhPSlFMdUdpU2tzX2t5RkZzcGR5RmRwZHo5bGRuRTVwUVhsMFl1aDdmdEM2eXNlSXUwXzBLQkR2LXdsdlE5Nktmb09ybXBXQUoxWkxMTXRpVjAteWwtTzRvNkxqUmZrWmx5ZFoyRFBiNzhfWE45dDE5S3pvcUE4WGg2Wi1TZmpkVzRtRWFlSkRRUnhhaC16TQ?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "event_time": null,
+      "sentiment": "待核实",
+      "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "f0fb1a886dbdf321fdf2",
+      "title": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVNEVGp1QVdDWFVzZlJjaDJ1ek8xZ0FGQU5JZjFPbFRYVkY5M2lRZV8tWW1MbnpTdGZmV21uZVZ5a3Q4X2NpRllHVkw2R3ktUno5ZmNCSElQOXRfYmdwZndlMFNfVEU3N0I3R2dLN2UzNDd6S0lLdVJWbDJXSTdCZmN6enl2V1RIaWc?oc=5",
+      "source": "Cointribune",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-26T10:34:53+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "12e77c9b074b191aa8e8",
       "title": "Technical Analysis of 21shares Zcash ETP (EURONEXT:ZCASH) - TradingView",
@@ -655,32 +681,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-23T16:35:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "94caaebe806fc28a95d0",
-      "title": "Crypto News Today: Zcash Price Spikes 38%, BitGo Wins $100M Ruling - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kMFhDWnpoWVA2NV9DcWlrbURTUUc0RmVBR1JfanRNS080VGpTNHotQlctdVdjanNrVExqSDVpNzJ1Y2VBakZEbVR5NU41dWZfQTR3d0ljd2w3amdwMmU1WW1scXRsMDJEN2hmLWtNWTVZYjAxZjFMWWs5SQ?oc=5",
-      "source": "CoinMarketCap",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T16:30:29+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "939b0d4256e56722aef8",
-      "title": "Mai kriptohírek: 38%-ot ugrott a Zcash árfolyama, 100 millió dollárt ítéltek a BitGónak - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4aEYwSnRVel9OYURwa2tLTTlnRkkxalZBZUhXLTRaSHNXZ004dFhOdExEb25oR2dGUmNCYmxVbUI1djRyek9LT0R3VkZIYjV4NElhNE42MmIwR1BOTXZ3dU80MExLQmhqLUI2MEJMRGFVYkdxM3NlUHprakxOWmc?oc=5",
-      "source": "CoinMarketCap",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-23T16:30:29+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
