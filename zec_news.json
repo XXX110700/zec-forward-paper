@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-27T14:26:46.778804+00:00",
-  "last_success_at": "2026-12-27T14:26:46.778804+00:00",
+  "checked_at": "2026-12-27T19:38:40.788594+00:00",
+  "last_success_at": "2026-12-27T19:38:40.788594+00:00",
   "status": "partial",
   "sources": [
     {
@@ -26,13 +26,13 @@
     },
     {
       "name": "Google News EN",
-      "status": "ok",
-      "matched": 97
+      "status": "error",
+      "error": "HTTPError"
     },
     {
       "name": "Google News 中文",
-      "status": "ok",
-      "matched": 25
+      "status": "error",
+      "error": "HTTPError"
     }
   ],
   "items": [
