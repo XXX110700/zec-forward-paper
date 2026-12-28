@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-27T23:43:48.433114+00:00",
-  "last_success_at": "2026-12-27T23:43:48.433114+00:00",
+  "checked_at": "2026-12-28T16:21:57.875648+00:00",
+  "last_success_at": "2026-12-28T16:21:57.875648+00:00",
   "status": "partial",
   "sources": [
     {
@@ -26,16 +26,42 @@
     },
     {
       "name": "Google News EN",
-      "status": "ok",
-      "matched": 97
+      "status": "error",
+      "error": "HTTPError"
     },
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 24
+      "matched": 23
     }
   ],
   "items": [
+    {
+      "id": "1f07f0516f4600ca7cd6",
+      "title": "播客笔记｜Bankless 2027 年六大预测：加密总市值有望冲击 3 万亿美元，继续看好 ZEC - 深潮TechFlow",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOajJQcU9hUmhPa1ZzX3lBbi12dVRjcmlEdUpHenVoSTVOMExaekJoeGc1RWtrYU9IQ3NyU1o4TFdxRUNfTmtPZmZoV2hJY1k4YmI4dlc4bkc2WUFzVkluZ1ZMd3FGeVVwWUIxcWtpbjBSNDQyWTh2Vk1fMjRqR3hKeTJldE5EYjVvV2U2cnl3ODU3OXQ5VTg5MHh0TlRCQQ?oc=5",
+      "source": "深潮TechFlow",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-28T12:00:51+00:00",
+      "event_time": null,
+      "sentiment": "偏利空",
+      "basis": "标题关键词：ban",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "698cd82a779796bbb482",
+      "title": "The Zcash ETF (Grayscale) (ZCSH) 合约做多与做空：实盘行情与交易指南 - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0UwS0FQRjZQc2FCWEU3NnVObjVCbE1ubTdIRGcyWHg4R21tenUwQlg4Ul9PV0VxbW84TU4ySTVhcWZ6MkRDZ1BLQUpKZzhsdGR4TDl4RzAwQUg4VE1oQzNEZ3lZTDg1Mlc5bC1lampaZDRFR2ZWQ2dpblBDT3hBektXQUNCLWFWT2c?oc=5",
+      "source": "WEEX",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-28T10:26:49+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "4fc58c51c20f28a54dce",
       "title": "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? - CryptoRank",
@@ -271,19 +297,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "83d1da001276ffc275c7",
-      "title": "AI 从威胁变救兵：Anthropic 公开 Claude 撰写的222 份密码学笔记，比特币、Zcash 抗量子研究获提速 - 区块周刊BlockWeeks",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rT3hWUm4xWDBLY05paG5idGdoZ093VEU2ZVBzZTNQbFZZR3o1eG5IQ2pPZHhOUkVnbHg1aE5XR3Z1NjZsLXRyb2lKcFVZdw?oc=5",
-      "source": "区块周刊BlockWeeks",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-25T16:10:17+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "54a7069cadc7af9d252d",
       "title": "Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes - CryptoRank",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVM5Vk05YmZ1TmpGc2c4MVdQcW1MeFlhbEFCUGFZSS15OFJfZjcxak05RjAwZWt1OGdxd004ZXFoOERYTGhETmJITXFwUWJ0MmFObzVvVmRDNmdIZDlDZkdabTNPWmp3bXF4Z3p5OXN0SFB6ZDAtRDluWFNVWnZMeW85RU1WQV9xbXYwRWhURGFkQTlvcDVHaWNjVlU5cW5JRC1nZU9pcDc?oc=5",
@@ -440,19 +453,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "5af0fee98d5637584f58",
-      "title": "아서 헤이즈 최신 인터뷰: ZEC, HYPE, ENA, UNI 강세 전망, AI 주식은 구매하지 않음 - 深潮TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTand1ckUwS1IwX0QtMHBGbnpYRUFlakQzanB2Mkp2TlhiYzhNSVoyaEVfSXJtbHl4V0dla0N5Z0V1b0xCWjNFZWgyZkFfS2prVUVwQW01VWNoUkoyZjZ3bE82bVlaWlIweXV5cUZ1eTFoeTVtNVRZ?oc=5",
-      "source": "深潮TechFlow",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-25T03:41:51+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "bcee21a5a5b416ea2f67",
       "title": "Arthur Hayes 最新专访：看好 ZEC、HYPE、ENA 和 UNI，不买 AI 股票 - 深潮TechFlow",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RGM3OGhsNTJpeUo1SkVxNVNrZ1c0WlZoT050bVRPVTNhSk05TUVWSDl3Y29ZbEZuSTVPcVk2RUgzYzVnYl9QRDJkeHV0VDQ0b0l5NXhyX1Z2ZWZNMTJmUUs0bU45aGphZWFzV1ZQVQ?oc=5",
@@ -460,19 +460,6 @@
       "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-12-25T03:35:28+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "95274789545b1a767a3d",
-      "title": "比特币反弹逼近 5 万美元，ZEC 涨超 14% - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MS1lGYkxoNzh4aGRlYVZBZ0ZkWDZkWUVXdjMyNmp2SFJ6OHF4cmlGdURkWFRieTFhSjd1UzNLZGNwSmdPMUh1TWRzaWxpMWFuT1RHS2JUTlM5ZGE3?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-25T03:08:40+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -512,6 +499,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-24T20:00:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "d9a603b0268022ab48c4",
+      "title": "ZEC 兑换 巴巴多斯元（BBD）：Zcash 兑 巴巴多斯元实时汇率换算 - MEXC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UbElad3BwY3R4OVdfTkN4bW12Q0N2RHF6YW5DYUZhS0Y4RWhTaTVaNWh3WmdrSXlOSkt3UTgtSzVmdmI0NjRYU252Y0lOZHdhaXJRag?oc=5",
+      "source": "MEXC",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-24T19:29:43+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
