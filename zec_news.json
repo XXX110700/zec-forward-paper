@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-29T01:00:06.300507+00:00",
-  "last_success_at": "2026-12-29T01:00:06.300507+00:00",
+  "checked_at": "2026-12-29T08:13:11.551656+00:00",
+  "last_success_at": "2026-12-29T08:13:11.551656+00:00",
   "status": "partial",
   "sources": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "CoinDesk",
       "status": "ok",
-      "matched": 0
+      "matched": 1
     },
     {
       "name": "Google News EN",
@@ -32,10 +32,75 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 21
+      "matched": 27
     }
   ],
   "items": [
+    {
+      "id": "77ee8d6f1c6708e1ae56",
+      "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLV90NVZPSTZhcG9sUlN5ZnV6RGRZRS1lU3UybVJIajFBcW1VNFpKTlhhTDhEenNtRWFfUm1PY2RJQmNBTkdJblE4R0Rla3JRM0plWG1rQWRpSWtrUUNER3l4T0Jna3RXWGVmTFFoTVlRREo3cGhCbUU4WFU5V2dITGZnbw?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-29T05:15:14+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "9c0137430450335d638c",
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "source": "CoinDesk",
+      "feed": "CoinDesk",
+      "kind": "media",
+      "published_at": "2026-12-29T05:10:02+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "32f0cdfd743c31908833",
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUZGUGFQZTNzM2xDbmtubHFnSGN5Q1BPdEJPakJhdERreUR5UVhaUVlOaFo3Ykt4SzJxSGFkVEVIOFl0dnpMV3VIS2tfYWtBZFo0UzV1VERyMEpLMEFOY3k2NkZXSG1Ca0VmZC1BeHNESjdJeWw1TjVoUy1zRF9iY01YMUROYVM2WGtsNGxIbzE1Zk4wWXhhLTgxUFRDaFdyLWpJaFdRSXhieEVGeVB2ag?oc=5",
+      "source": "CoinDesk",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-29T05:10:02+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "3eb059b9455800cb7469",
+      "title": "Zcash 周涨34% 引机构增持，隐私用户却未跟风_滚动新闻_财经 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtbUlfdTlVaGxXOEg5X0pZRldNUThZOWlEa2Ywamljc0FQcGU3ZC1GMzk2dkd6d0gzNV8yYTdTM3BBa0FFWnZuNV9McktxUlNjVnRkbDBaNTl0VkU0Tkg0bw?oc=5",
+      "source": "证券之星",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-29T03:44:10+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：增持",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "887578f5d5267cade15f",
+      "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SbnQ3d1E1MlZkMGNETmdhUTE0cU9MWnRnY0xudFNpajA0QnpsNkVnVi1mNTdyMzVOc0pKTXZ1dXh2YXBjOWJFaEI4T2RMaFViRldKbWVvM05BQlRXQnlhZkJRbFB6Zw?oc=5",
+      "source": "TradingView",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-29T02:21:33+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "ff490faec960b3278557",
       "title": "为什么 Claude 称 Zcash 实际部署了迄今为止最复杂的密码学技术？ - 吴说",
@@ -44,6 +109,19 @@
       "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-12-28T23:53:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "85ee8049e40bb0f14fac",
+      "title": "Grayscale Zcash ETF Draws $20.5 Million in Christmas Week, Surpassing Bitcoin and Ether ETF Inflows - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zaDRPUFVlRm5zaGpmeXBKSnowQmszT0V4ZU9NTnNLNHlQT3c1Y3d2RGVna2xSX0VXbEdDRUJxQ3k3ZjFFcmxvVUNMOWxQRFExV25vRQ?oc=5",
+      "source": "bloomingbit",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-28T23:38:57+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -135,19 +213,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-28T11:08:48+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "698cd82a779796bbb482",
-      "title": "The Zcash ETF (Grayscale) (ZCSH) 合约做多与做空：实盘行情与交易指南 - WEEX",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0UwS0FQRjZQc2FCWEU3NnVObjVCbE1ubTdIRGcyWHg4R21tenUwQlg4Ul9PV0VxbW84TU4ySTVhcWZ6MkRDZ1BLQUpKZzhsdGR4TDl4RzAwQUg4VE1oQzNEZ3lZTDg1Mlc5bC1lampaZDRFR2ZWQ2dpblBDT3hBektXQUNCLWFWT2c?oc=5",
-      "source": "WEEX",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-28T10:26:49+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -284,6 +349,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "c58f83228a9313243fdf",
+      "title": "Zcash Foundation Urges FROST Users to Move Their ZEC - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFpsUUF0a0VNd0hBOE52UnBoSDNRU3JOaEcxUmZKdFFteUF5ZFNoU0lQMXd1RlNFb0ppVFhQb0FCU2JNaWs4eTRBSHgzZWtwbnZ2VFNfakpTTjRkcHJ5MVVQRVNnODZOTUJnZTJLWG0tWmlPZXBIQ0VhbWFENXdGZFllZ25nOUdOeTVlcGpxa2cyRWtYQ3c?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-27T12:28:52+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "8858ac086ffca1327716",
       "title": "Zcash Foundation tells FROST multisig users to move ZEC now - PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUkpqUEFQNDVqM05lVWozNWFEV0FCOHkydTY0dEtHVW5Eb0hUVFZfQ25CN0FXQ0FZbnlmNk5mODFNVFZKcm1kUkxtZkI1VHNXTF9UTjhBaFZyUUpRd3p0Q0hHOXZkV21EV3NVNDVsUjFhMDl1UGs2V0hsTDhtQWd3elpFNFBxWHdTaUktZnFBdw?oc=5",
@@ -307,19 +385,6 @@
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "c58f83228a9313243fdf",
-      "title": "Zcash Foundation Urges FROST Users to Move Their ZEC - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFpsUUF0a0VNd0hBOE52UnBoSDNRU3JOaEcxUmZKdFFteUF5ZFNoU0lQMXd1RlNFb0ppVFhQb0FCU2JNaWs4eTRBSHgzZWtwbnZ2VFNfakpTTjRkcHJ5MVVQRVNnODZOTUJnZTJLWG0tWmlPZXBIQ0VhbWFENXdGZFllZ25nOUdOeTVlcGpxa2cyRWtYQ3c?oc=5",
-      "source": "The Defiant",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-27T06:16:13+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -388,6 +453,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "472369473b54e41de617",
+      "title": "交易员再次做多 14453 枚 ZEC，采用 10 倍杠杆 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2UDZfdUJsU19EMlNNRHFNZDZocUJJdVdZaElJUTgyc0RKSnZqOFRXNVhDTzBfMW9CdEVKMFN5R21yOWUtNW5hTVFPNGcwam0wWGlrcjhLSXhYSDd2?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-26T02:33:44+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "7de179a27b282325ad14",
       "title": "ZCASH ETF Holdings List — EURONEXT:ZCASH - TradingView",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoQnFRbF9nMl8wYXluV3I5eXc4S2h0aDJBajBFRjkwQU9wVUtMT3dJa1doUmFDaDlFcHlidDFjVFJWYWhBd1BUMFBqdkRLV09WdWRTNDk2VXBVWmJUSTdqNmpmZVVFR2Y5N2tlbg?oc=5",
@@ -434,6 +512,19 @@
       "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-12-25T16:10:17+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "ecf6dea81cb0890178f1",
+      "title": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Surge - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTThZUUhfWkxXUE9HekdPckNmS1hlc2NWc1V4a2xjZXBUTWsxYWU4b2pjbUxQYkFqaHJYbnJtRG9IcjJPbVl6RXJtMC1nTm5uaFhUZg?oc=5",
+      "source": "bloomingbit",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-25T15:52:32+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -531,6 +622,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "a98f4714592c01b53238",
+      "title": "Crypto ETFs Record $27.5 Million in Inflows as Zcash and Bitcoin Lead Recovery - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmFJbTR4MVp2ZHdjVDBEZHFSZzJsOFVFRHV2cVR0VElMYmFNV3EtVlc3ejdGWm8zTFE5bGNrdlJLNy10a0MwNE43ZzFjajV1V1YzSGxxZy1tN0gwZFhUcENjb2MwNk9sNlhYMzREZm5ZR1FNV0lvVXJIeEdFaEZYM2ltQ1NtV0tOVEpyY2wtRl9IVkRqYmZrM1FtSmUxZGlFN0RFUjln?oc=5",
+      "source": "FinanceFeeds",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-25T08:13:07+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "22f9bee4e285a640b035",
       "title": "Zcash reclaims $800 as short sellers take most of the liquidations - PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX00tWVVpbUM0TWdqX2JqenRBdkdiMHRqVE1HSmJZamd1dVBDRzB1WExTNTJpZ09XNWdKeHFUN1MtNkl5UF8tZGVrUUhnWTkxWmwwTjAtM0U5M2pkY2w2cUZQV2xPTkh2WlZwNzRiTm1wUFZNbzRCMU5IVGdyM2NhMUNjZ0x2TEJRb1diNUczcEplTjFtSHdv?oc=5",
@@ -577,110 +681,6 @@
       "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-12-25T03:35:28+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "95274789545b1a767a3d",
-      "title": "比特币反弹逼近 5 万美元，ZEC 涨超 14% - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MS1lGYkxoNzh4aGRlYVZBZ0ZkWDZkWUVXdjMyNmp2SFJ6OHF4cmlGdURkWFRieTFhSjd1UzNLZGNwSmdPMUh1TWRzaWxpMWFuT1RHS2JUTlM5ZGE3?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-25T03:08:40+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "8184c57e169a2318287b",
-      "title": "Blockchain of the Year 2026: Hyperliquid, Zcash Among Rare Bright Spots Amid Crypto Decline - Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZllmVS1NZDQ2UWFsaHdMR0xkTWIybHo5dnNNZWNJd3BIMHA0b0hEd3l3WnVEeTZKOTF3aEwwUVl0TUpDckhNbUJwR21Kcjc3aUpyOFhXSmNJRzhWa3dFcnd0QWtYeEk3R1RDV0NFdEhpNUZYeXZ0ZkN0RDdpTjRrRlpHWU8tVUpJYmNYc0xUOEFDREVxZUJhMmFYdjh1OFU?oc=5",
-      "source": "Bitcoin News",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-24T20:00:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "d9a603b0268022ab48c4",
-      "title": "ZEC 兑换 巴巴多斯元（BBD）：Zcash 兑 巴巴多斯元实时汇率换算 - MEXC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UbElad3BwY3R4OVdfTkN4bW12Q0N2RHF6YW5DYUZhS0Y4RWhTaTVaNWh3WmdrSXlOSkt3UTgtSzVmdmI0NjRYU252Y0lOZHdhaXJRag?oc=5",
-      "source": "MEXC",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-24T19:29:43+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "00eeb4054d8d863bbb49",
-      "title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U?oc=5",
-      "source": "PrimeXBT",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-24T18:02:04+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "928edf7cb214aee63622",
-      "title": "XRP and Solana Lead 2026 Altcoin ETF Flows as ZEC, HYPE Emerge - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzBfcHl3UTBvUFZMb1llZ2toeDlpcUc3WjFJemdaSjZtNzU3VWloMnlZcDNuMXN1MnBvd1VkQXJlanNXaGZ5NXhlOEFiLUpCRi1XQmY1Wi14TUhESVpOeTlaR0JSbnotY0p0UzU3WW5McmFPeFFMcXcteGYwMm5KSlhNSlZXX1lsREw0ZER3Q0NIQXI1MWZNMHZwbXctaHFFeG9tRFR4RUhOQk9VSUpWLWRGekljTE5VNmJrYzZQZXdiUQ?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-24T17:01:58+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "2e45640ec2a697c11048",
-      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders - The Block",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkV0R0VHUjJaNDBRM193THdHWTRZblROdXlBb01EN0NYTEV6M0JRTFV4WmM0Y1VNQVRELXNRYzlrVXpQRDFUbFVQMTVFdHZ0MVRKRU9oSzV0Q3RCc1had09qeUpmX2hYdmpUMFVsNlpRZi11QVVxeTMyd2FkVm83MkdoSkhjSVVTejRXRS1NN3hCWDBOeUg3UkpQM3MxMFBPTWJDMFBYbTNRR3F4YURIY2JRV0hRS1BBX3JLU01kNDRWSXc?oc=5",
-      "source": "The Block",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-24T17:01:02+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "63250225824c38c6eea8",
-      "title": "Zcash Is Up 39% in 2026 While Bitcoin Is Down 46%. Why Has ZEC Outperformed BTC in 2026? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObVo0OU81N2drZ1FjQnJoSjJ0T2dyUFRqS0piS2RBWjNCY3BuZnBXMVhzUUNoY21YY2tTUW5ub1pBbVVQUjhKekNoVFMyZm9nbTB2MTJiRldWbzJ3bTAxQ1pLbG5OVUZ4OEcxVktpY0M1OVZYM2JfcnZYakNORFpRTXJzR1IzWWZmU0o3VUFVQTlqeGYwanAyU2k0ZFVPWGM0UGF0aURZVkFraW5fRVU2dTFUWVJfanp5VWZPUmxiMVFYT3VIVzAtRm5TNFZZcXVFUURnZXEyMW85Ymc?oc=5",
-      "source": "24/7 Wall St.",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-24T16:59:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "864c278326431d232a7c",
-      "title": "Anthropic's Crypto Notes Sent Zcash Up 23% Without Ever Endorsing It - Memeburn",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKSTFoMEpIQnAzb3NaQ292OWhTbUFpUEUtVlVnVHM5MjdIelF1cTJXUHF5SVlyMUQ4XzltNXByVHAwWUFtTEE3eUhRaEdEbnhUY1k3TVZLbw?oc=5",
-      "source": "Memeburn",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-24T14:53:59+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
