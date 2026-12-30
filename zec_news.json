@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-30T03:27:22.711005+00:00",
-  "last_success_at": "2026-12-30T03:27:22.711005+00:00",
+  "checked_at": "2026-12-30T11:46:08.725180+00:00",
+  "last_success_at": "2026-12-30T11:46:08.725180+00:00",
   "status": "partial",
   "sources": [
     {
@@ -22,20 +22,85 @@
     {
       "name": "CoinDesk",
       "status": "ok",
-      "matched": 2
+      "matched": 3
     },
     {
       "name": "Google News EN",
-      "status": "ok",
-      "matched": 99
+      "status": "error",
+      "error": "HTTPError"
     },
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 28
+      "matched": 32
     }
   ],
   "items": [
+    {
+      "id": "7086f6f0734d76311daf",
+      "title": "交易员 Ansem：关注 ZEC 在更深回调中的表现 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jRF9aOC1GZS1YdUhTeXU5Q3VjTkp1eXkwbERGdnk5Q05MREk4UUlRczdXcFNuRUhuNkhLTjdfanJrQ3c0aHRWLUVTZmlSbWozeEFuUERzcUY?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-30T06:00:20+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "0a3d8c5082511dabdea9",
+      "title": "Zcash 社区否决 55 项资金申请中的 44 项 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zX0M3VmtYbGdDQUpwRUtNQTdaMjR6RUVoME9hRnNjOFVXanJtX3Y0S3dCemNncXFuX09SU29WNjRCbkMtVlZSYjIyZUR5UDVzZFR2NE1RTzRuNVFY?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-30T05:12:35+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "de78fe533197e85e9c96",
+      "title": "Syncracy Capital 联创：已大幅增持 ZEC，合理配置约为 BTC 持仓的 5% - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Pd1BSSXpCeTk2dmh5TkRnLXE1UGhxQThpOTE4Z3o0Tk55VE5UTTJydk56N2lmX1dveW5GN0xQVWNyWmNaamdDVUdzNy04aF9QclpjUTVZblI4Rmx1?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-30T05:12:34+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：增持",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "b3c9329286e6ae2aa5e1",
+      "title": "美国 ZEC 现货 ETF 单日总净流入 1793.02 万美元 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUkI1ZVlTRUxPTnZPZzY1YzRiVFFjZU43WFgtZjM3NVFsQ09mcWs1bHlYbkM2V2pBZy1yam00Rm1EY3l6RElyUkRJWDIxMUg5LUJodWJkTHF2RzN0THZsUjVXSjBKaDF1QkZJX1psRXZBWGtDTXNVVkFxVFExT0swaFdMMA?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-30T05:12:34+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "b5eb464543a6c85f0e4d",
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "source": "CoinDesk",
+      "feed": "CoinDesk",
+      "kind": "media",
+      "published_at": "2026-12-30T04:50:01+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
     {
       "id": "08ba5fa9bd122795fab6",
       "title": "Arthur Hayes：年末 ZEC 表情包大赛，优胜者可获 10 ZEC - Traders Union",
@@ -44,6 +109,19 @@
       "feed": "Google News 中文",
       "kind": "aggregation",
       "published_at": "2026-12-30T02:55:21+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "9bd6ff69eb40f0d93109",
+      "title": "灰度 Zcash ETF 12月净流入8090万美元 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWhhMkNaR3FBRnVGOTBnOTF6cTNOYmJ5R1Fqd1RDb3hSZDZwRGZsN2RkQjNJUk82aVd4clJHX0NjTng4OEZKVGdobURNcDg2bno4WlV0UmR3clVSS2lVd2t3TktUZC1VdEp3YkpsdUhnd3BJMTNIWG85X21rUkJsVnJKdHdoODdsV1JybnR0MUY4ajVUSC0ybDljOHI?oc=5",
+      "source": "富途牛牛",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-30T02:48:44+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -91,7 +169,7 @@
     {
       "id": "501432e9f32fc4296429",
       "title": "美国 ZEC 现货 ETF 单日总净流入 1793.02 万美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95SjdGT1RpQWVUazFCWmlINEMxeWViZ0NmM0c0TjVPZlVmYjl5TWF6YnczV1dYZnZTcVd1MHdvb1ZnNDNqa0swTnM1V2w2elYtSGFBalYxTmhIdy13RmVxNkJTYll1Zw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8ySTM0b0t4NU81SlduNEEwcklsaHVuelp5d2JxYm4zTXFpZzdVSnMtTW1aTUhzUmhObXZUNWU4bDJVYlZaU3dKQmxpZ2E3T2wweXJsQUVUU3JQNl8wMjhlR0NERVRhQQ?oc=5",
       "source": "TradingView",
       "feed": "Google News 中文",
       "kind": "aggregation",
@@ -271,19 +349,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "51d995e75c93ca8ee30b",
-      "title": "Zcash 生态开发团队 Zakura 推出后量子 zk-SNARK 方案 Hinoki，计划纳入 NU9 升级 - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wQ1ZOdTFDYmVYQkdDcm9PYmZjWTNkUkZ6bmVHRUp5R0tWUXZUcnZlLVlSOTlSNDktaVAwbG5qQzcxU2RXN0hpSVV6ZTFTXzdMZlM5NnVkTjY?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-29T18:45:08+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：升级",
-      "verification": "未独立核实"
-    },
-    {
       "id": "a9b1319e564fedce235f",
       "title": "Zcash and Ethereum Pick Very Different Quantum Defenses After US Warning - BeInCrypto",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mODRldEZyb00tTkR3UTE0Mko0ejE0M1pxS0tyZXZmMVFHb1RSYW4weGl4Zm1IcU9kZm0xeG41MUJkbnNkUTg1bFlXYjdGdHdDSlJyeTNvMWJjeEhOV3ItNzBrR0oxTkxBVXc?oc=5",
@@ -294,6 +359,19 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "51d995e75c93ca8ee30b",
+      "title": "Zcash 生态开发团队 Zakura 推出后量子 zk-SNARK 方案 Hinoki，计划纳入 NU9 升级 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzeEhVTkZMN2pfbl9XLVhhV0x0S1RGSFFGQks4Y0RFZXA2bWlNUFFhNzdJZGlqeXdhM0g3d3EyQ2swYlE3WjdQU2UtMUJXS19DWnJHYlNOc204NVNS?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-29T18:28:32+00:00",
+      "event_time": null,
+      "sentiment": "偏利好",
+      "basis": "标题关键词：升级",
       "verification": "未独立核实"
     },
     {
@@ -427,19 +505,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "eaf5a24ff02c216a2080",
-      "title": "播客笔记｜Bankless 2027 年六大预测：加密总市值有望冲击 3 万亿美元，继续看好 ZEC - 区块周刊BlockWeeks",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zbmY0dGUtYm5ZQ0ptUkxGTTdiRXdkWm9mS3BRazNkRGdiXzM1ZW5jQnVGLW02d1pfdWxza0xwbGltc2JpTWdRbkVB?oc=5",
-      "source": "区块周刊BlockWeeks",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-29T15:57:40+00:00",
-      "event_time": null,
-      "sentiment": "偏利空",
-      "basis": "标题关键词：ban",
-      "verification": "未独立核实"
-    },
-    {
       "id": "ab11a34654822ccf6297",
       "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
       "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
@@ -486,6 +551,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-29T14:20:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "71ac0b1a3c6462a5b768",
+      "title": "加密货币新闻 | 亚洲芯片股走高，ZEC 上涨5%领涨加密货币反弹；比特币徘徊在48,000美元附近 - Binance",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZTk2LVpXSzlXd1Y5OHBSVy1ERkxlRDRvRm9feExuZVhnQk5IMjdKUHo3MXJKeVdEX1BIUDZQMzhiRVkxRkZINlN3Nm51MGJnbHhnVHVQMk5wUWw0VzFwQmdwV3llX05zeWFqT0JpZ0NxY1p6WHNMcnRSR3hNYnJiNnhndGMteEotZW5NY3J4RGxCRS1FVkYwVi1tUTZVa1hvVmJRTjhDYnZGNE4xYXdNVUN1UndlU0lKQk5IV3dpcW81cWRZcE5uWVdrMVp4a3FRWnVNX2pCNXdYLTl6aW1qUm41OEo5VEdVUXllWmp6Vkg3T1NOYXF1M0JOc2ZHbVE?oc=5",
+      "source": "Binance",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-29T13:59:34+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -546,11 +624,11 @@
     {
       "id": "77ee8d6f1c6708e1ae56",
       "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元 - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQ2tiWHUwanp6N0RkQjFwZUFHUDlXeENobHZZRGpqem5DSEhnVzJRQUNITVpObTdyemZsOWI3aWtwSU9WbnliZjl4MFB4aE9KZVRTZzBrbnBNSTBD?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLV90NVZPSTZhcG9sUlN5ZnV6RGRZRS1lU3UybVJIajFBcW1VNFpKTlhhTDhEenNtRWFfUm1PY2RJQmNBTkdJblE4R0Rla3JRM0plWG1rQWRpSWtrUUNER3l4T0Jna3RXWGVmTFFoTVlRREo3cGhCbUU4WFU5V2dITGZnbw?oc=5",
       "source": "CryptoRank",
       "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-12-29T05:15:13+00:00",
+      "published_at": "2026-12-29T05:15:14+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -606,84 +684,6 @@
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：增持",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "887578f5d5267cade15f",
-      "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SbnQ3d1E1MlZkMGNETmdhUTE0cU9MWnRnY0xudFNpajA0QnpsNkVnVi1mNTdyMzVOc0pKTXZ1dXh2YXBjOWJFaEI4T2RMaFViRldKbWVvM05BQlRXQnlhZkJRbFB6Zw?oc=5",
-      "source": "TradingView",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-29T02:21:33+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "ff490faec960b3278557",
-      "title": "为什么 Claude 称 Zcash 实际部署了迄今为止最复杂的密码学技术？ - 吴说",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQkxSbVFZdTFya1VoN2NvbE5CV2dvM0xqT2lRSjRldmtCQjZRdWktampuYmdlOG5QTThCUlFIZzZqeF9jV2lxUnNfX0hlanFqaXpGaTZ2eEl2Y0d3T3FCanBHQUJWX3IwVWhqbGVLWXpzR3ZEZ3JFN3lRQUpUeF91amNTNlUtREZENWZXUXRZaV9LTHU3U18zZUxwdUVadw?oc=5",
-      "source": "吴说",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-28T23:53:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "df7a82c29f14630a9521",
-      "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs - CryptoSlate",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlBXZlItR2txalZzUGZIOHNYQldPTVlaTUpkc3cwYmZaOWJWTk96SVZER1FlbFBudmRYX3l1ZGJlUUF1QXVteXdvVE1pQ0QwNlM0bnRPcXp0SWRkeGc1VGV1cnhXbDNyQkVyNEJRTnlsU3VaZURiczdfX0k5d0gzRWtZT3BRS3plaFBJQ0dmNlBaaTRnQU1GVUp0a09CbV9qLUZmNA?oc=5",
-      "source": "CryptoSlate",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-28T23:00:15+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "7f3cbaea11ea423482b4",
-      "title": "Zcash Is Up 55% in 2026 While Monero Is Down 8%. Why are the top privacy coins having different returns? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRUJ5eVZqWndwZTFMZFRCMjh5Wk9LLWZjR2QzWTdUdERaNHJUU05VaWIydnlWTTB5bDBveWV3eW9paGF1U1FRTE5xTGxCNkhmT1MyZWUxTHF6Z2tCWHF5SXU5RU1pM2ZGMHpNUHFWQUNKTHc2YW9Bb0RWQzBaa0ZodFdyOUJQTnkxT0dxUFIwdF92Vmcxamw2UDRFYVhZUXJlT2dMekNGekFMR1JtTmJzWkVDWXJ5ZWZIeDNWRUtVM0dQaTloeVN2WVZ5QmdBVHM1X1RDbHZvMS1wcXhyTFZJeWJlanJ2N0VZdDltdEZ1WTI?oc=5",
-      "source": "24/7 Wall St.",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-28T19:33:00+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "da7b13e749db440bc05f",
-      "title": "Bankless 2027 年六大预测：加密总市值有望冲击 3 万亿美元，继续看好 ZEC - PANews",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPdU9aUzNGSGhMeGRCbWdlbUhsSC05MGktLUliUG1Jek1vQ3RyVTVGekxHTDB3dk5UbW1WSkpmX2pDa1lnbC1ZZWNDMW10SHZiaWJHRmZMS2tGMmktZVF3eHQxQnowb0taSWJCMmZ5MTdBRURSb29GQmsweDVfR2M?oc=5",
-      "source": "PANews",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-28T13:48:30+00:00",
-      "event_time": null,
-      "sentiment": "偏利空",
-      "basis": "标题关键词：ban",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "6569a91fea77876a0ac7",
-      "title": "Cryptocurrencies Price Prediction: Zcash, PI & Hedera – European Wrap 28 December - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcW10U0VPM2RwVVZBSTVvVmd6Z084Skw5ZExyQ3duNVVRa0FhcktCeVdOME1YNjRWY3prelcwaVVCN2Nsb0RvRkpLcjFRcHViQUZlR2VpbUpldmxXd1VCMnlkMmR4RUFxeTE1bV9GLXVzZXEtNWFmSGIxTV96eE1jTEtjQkhvYkZIZHUxSXgwYU8zbGRzRmoyb3BYQXV2dTVZQU5KaDhRUXJJNDR5S0Nxc3BZanhvblFja3lBU0ZxNEZmS0FOenJ0SExSTHh5T0lN?oc=5",
-      "source": "FXStreet",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-28T13:03:09+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     }
   ]
