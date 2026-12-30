@@ -1,11 +1,11 @@
 {
   "version": "V6.3",
-  "last_processed_15m_ts": 1798606800000,
+  "last_processed_15m_ts": 1798607700000,
   "pending_signal": {
     "side": "long",
-    "signal_ts": 1798606800000,
-    "signal_close": 907.65,
-    "atr": 9.429122961833055,
+    "signal_ts": 1798607700000,
+    "signal_close": 929.36,
+    "atr": 11.014185607445906,
     "long_confirm": 6,
     "short_confirm": 0
   },
@@ -3988,19 +3988,36 @@
       "reason": "TP2",
       "gross_r": 2.0,
       "net_r": 1.915679
+    },
+    {
+      "side": "long",
+      "signal_ts": 1798606800000,
+      "entry_candle_ts": 1798607700000,
+      "entry": 907.59,
+      "risk": 14.143684442749583,
+      "sl": 893.4463155572505,
+      "tp1": 924.5624213312996,
+      "tp2": 935.8773688854992,
+      "long_confirm": 6,
+      "short_confirm": 0,
+      "exit_ts": 1798607700000,
+      "exit_price": 935.8773688854992,
+      "reason": "TP2",
+      "gross_r": 2.0,
+      "net_r": 1.910163
     }
   ],
   "long_confirm": 6,
   "short_confirm": 0,
   "max_drawdown": 13.859804000000002,
-  "updated_at": "2026-12-30T05:18:02.782607+00:00",
-  "last_processed_close_ts": 1798607700000,
+  "updated_at": "2026-12-30T05:33:02.212893+00:00",
+  "last_processed_close_ts": 1798608600000,
   "market_snapshot": {
     "source": "OKX public closed candles",
-    "close_ts": 1798607700000,
-    "close": 907.65,
-    "rsi_15m": 76.07897412351855,
-    "atr_15m": 9.429122961833055,
+    "close_ts": 1798608600000,
+    "close": 929.36,
+    "rsi_15m": 81.93392537454793,
+    "atr_15m": 11.014185607445906,
     "score_1h": 3,
     "score_4h": 3,
     "close_1h_ts": 1798606800000,
@@ -4009,12 +4026,12 @@
     "supertrend_4h": 1
   },
   "tp_confirmation_refresh": {
-    "event_id": "long:1798581600000:1798582500000:1798606800000:TP2",
+    "event_id": "long:1798606800000:1798607700000:1798607700000:TP2",
     "reason": "TP2",
-    "decision_ts": 1798607700000,
+    "decision_ts": 1798608600000,
     "long_confirm": 6,
     "short_confirm": 0,
-    "count": 103
+    "count": 104
   },
   "sl_confirmation_refresh": {
     "event_id": "long:1798560900000:1798561800000:1798568100000:SL",
