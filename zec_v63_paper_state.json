@@ -1,6 +1,6 @@
 {
   "version": "V6.3",
-  "last_processed_15m_ts": 1798807500000,
+  "last_processed_15m_ts": 1798808400000,
   "pending_signal": null,
   "open_trade": null,
   "closed_trades": [
@@ -4272,17 +4272,17 @@
       "net_r": -1.081268
     }
   ],
-  "long_confirm": 2,
+  "long_confirm": 3,
   "short_confirm": 1,
   "max_drawdown": 13.859804000000002,
-  "updated_at": "2027-01-01T13:03:02.834514+00:00",
-  "last_processed_close_ts": 1798808400000,
+  "updated_at": "2027-01-01T13:18:02.904251+00:00",
+  "last_processed_close_ts": 1798809300000,
   "market_snapshot": {
     "source": "OKX public closed candles",
-    "close_ts": 1798808400000,
-    "close": 1022.69,
-    "rsi_15m": 49.620438055146636,
-    "atr_15m": 5.243492102638881,
+    "close_ts": 1798809300000,
+    "close": 1024.65,
+    "rsi_15m": 52.70607840067638,
+    "atr_15m": 5.233242666692566,
     "score_1h": 3,
     "score_4h": 1,
     "close_1h_ts": 1798808400000,
