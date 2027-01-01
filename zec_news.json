@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-31T22:37:25.880422+00:00",
-  "last_success_at": "2026-12-31T22:37:25.880422+00:00",
+  "checked_at": "2027-01-01T03:44:07.270626+00:00",
+  "last_success_at": "2027-01-01T03:44:07.270626+00:00",
   "status": "partial",
   "sources": [
     {
@@ -37,13 +37,26 @@
   ],
   "items": [
     {
+      "id": "0f349b866baa490238fb",
+      "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018 - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0JqRFdEeHZvRS1lYjdvVGlDbkRKMHlMNk9ZSEZLZ3E5QTFiUmJ4ZGFNMzk4MXItNnJheE42ZGItMGM2RzZ3NTVFZVhqTm9kRENBbGhyWER5NDE2MFhTNHNkR0dwQzh1LU9HaF9sUlctT250SF9wYXJvNkh4a0hwYmF2cWJCVnBOUlRSalFzd3J4NFF2YzBsWg?oc=5",
+      "source": "The Defiant",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2027-01-01T01:33:55+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "d495a583f8b943483b05",
       "title": "Two Zcash-Linked Stocks Outpace ZEC in Year-End Rally - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1Fsc2RSWXhBZDRJbHBqZ1NGWHpZME12LVpOYUh3eFVwZ25hWWJUT1NST2thUmJTSjJFTEV2ckNWbUJJYkJsRlhCejJmdmktblpHcG1ZS1hzbWNnZzdpa3RoN1Z5emJyN29tT01JOERUeldmYkpXSXlrSWhuV29QODE2Ujc3REtnTmJCbTRHcEc3aUNTb3k4?oc=5",
       "source": "The Defiant",
       "feed": "Google News EN",
       "kind": "aggregation",
-      "published_at": "2026-12-31T20:52:05+00:00",
+      "published_at": "2026-12-31T21:48:46+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -89,6 +102,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "1aa391fc366fa75ec989",
+      "title": "某鲸鱼昨日以 850 美元摸顶做空 14,116 枚 ZEC，现浮亏 200 万美元濒临清算 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4T0gxRU9VNlRWRk1nel9LUG0tTE5WRHBZaVloamZhcndEYllUY3Y0TnNBOVlXOU1ac1NBTkNGMnM4a0VUekRTMDJfbW5RVHVVSXZMLTBIRnk?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-31T16:20:12+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "06294409e0fd7b30ff95",
       "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
@@ -109,6 +135,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-31T15:31:39+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "bc45d4f515101513ba0a",
+      "title": "Zcash price prediction — How $27.7M in ETF inflows, short liquidations are testing $1,082 - AMBCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzhodjM1YzExZkVKeHJQcUV0Uy1GZVU5V3VlaUphVDBsT0RjNEtUUXF6U1pPdnk3T05RTlBPbVJ0anNmRXdrcENId1lJM0N3eWdJc2tiUTY1SXhvdVlSTFJRLXpmcXFpZWwya2JOWjI1aVV2SUxOMjhiTzJNaFZoZEVwb2tjVW9FNnlNU1hRcnlTSmE3WTNJMmo5Vnh6QUtjMC1UdWZGcGJXUQ?oc=5",
+      "source": "AMBCrypto",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-31T14:00:51+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -203,6 +242,32 @@
       "event_time": null,
       "sentiment": "待核实",
       "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "d489e9de0a9698f988df",
+      "title": "Taiki Maeda Bets Zcash Will Outperform Bitcoin in 2027 After Liquidation - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMVVNZEkydm04N1lOdkRCYkdTZmR1bjZ1NW9Hd2F1UlduSGM1TVFkMWpEMWFuSWd3dUpEUGFTQTd4RTl4YWpzSFRONzJuM0ZEX09vTzFSVGxIM19PcjJudXN2dU44U2FWMmpkenlPemRsRHpaNHZOTjRFbkhpa0xvaUpCTkE3alhZMHl2ZnhjYk82dXZIcUtMTlJycHN2V1RJdzVTOUsyUVZCQkw0WXZUMUhpalVNa0RldEJCcUZuQ0hPUlV4OF9GMTZEbXFjZ2dM?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-31T11:34:46+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "c5fd00bf573095925115",
+      "title": "An Address Opens a 10x Long Position in 10,000 ZEC on Hyperliquid Worth $10.5 Million - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdHlhWmprempySm4td2ZPWW1kdVNrNm1pN211ME0wc3VUc1FrQUdLVFBMNlAyeEdvVHppTUI1TE9QeDdXQ2c5OTVMYWNpMVJuSzNpNnQ0MF9aem16TEJ3ZnZ3cHFLb2JmeTh0LUZOcUZpN19LUkNtOXVOWGlIbmxGMm1XRlZ5czY4dTE3SG1ydFhiYTVQT0pocDc5SFNqTWh4b0lkVVBGZEhQYkZRNnpIWWlWaExjODNKTC10UV9DUHNEd1I1RlhLNTFyOFItc054RDJ1dTA5OHNjX3F0aGh1dw?oc=5",
+      "source": "TradingView",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2026-12-31T10:19:34+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -307,19 +372,6 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "d1a602084f8f7adf589b",
-      "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnBRS1RkWWNHNVdDeUN6OGpCMnREemE5c2hHX2VGU3U2WmpFZFozVjgyVlo0Z2JFWUd5RHE5U1U5WXhhS0xDQmpYX2ZHZHF2LTZlYmRhbGFnbWlSZEhUbUZBWU1HajBNVFpEM0pvN1FGdGVxanFFRVE2MU9ReDByYXpPcV9IeHpEdW9feWVB?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-31T07:53:04+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
       "verification": "未独立核实"
     },
     {
@@ -544,13 +596,13 @@
       "verification": "未独立核实"
     },
     {
-      "id": "0e5c85e78282af83f401",
-      "title": "Top Weekly Crypto News: XRP Ledger Passes Quantum Security Test, Bitcoin Hits New Record in Daily Transactions, Zcash (ZEC) Price Rallies 39% in One Week - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQlpNNThQaGJEUU9mSzhRZkFnVWlTLWQ1NnhUbFhtQW1vcmVhRXFjQVAwWkpOZzhvWHhrY0gwNVZBSHBxTFkyOVJEb1k2aXNfZ0NRVGlyZ3MtOW5Zam01Wm1XdTBfcDFjQ0tBSWpPQjFoMkN4Z24yVGNIb18yZnBvbWdYaFVXcTRrdEVYZHhqRVFsUzZSU2N5UUxSbGdPVnVGM2pNOUhURko1b3F4M3cwdnprWlRGVW5fMjlnMzVXOXRLbnBXeUtEODRPR0hPREIzRmpWVTRWYjRQZFZxNzNLVFdNdXoyTXVSaVpOc1lPdG1uY1hjcC1UaVZWTHM5WWVoRXdkd0JKZHhRaFFkY1hTd1Qwbmk4UndReENNZGV6cEN3SkROOWpQckJXellWdw?oc=5",
-      "source": "TradingView",
-      "feed": "Google News EN",
+      "id": "93da805d3496b3073447",
+      "title": "ZEC Skyrockets by 18% After Anthropic Research, BTC Taps 2-Week Peak: Market Update - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNem1DUTZlT2p0SGZ1c05NaC00c2szN3FWNXk2ZnZiUDBRMXBzQllvVDB6LUp6M0VVaEpTcXhfVk1sbDFTRVg2QzRlVXprNHhtczFkRFdkYXowa1FxVG9za2s2RFZoRTdxRlA4cU5uYjlSMS1GbVJWUWgzazE2T0N1N09JYTExLTFoYzRhSDB6SGxXNkxNbnByUHFTdU9pX01YWmlvUzA5bjVnamo2VUloc2lEM1NVTTFNR1ZwSnZB?oc=5",
+      "source": "CryptoRank",
+      "feed": "Google News 中文",
       "kind": "aggregation",
-      "published_at": "2026-12-30T21:05:00+00:00",
+      "published_at": "2026-12-30T21:02:57+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -564,19 +616,6 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-30T21:02:14+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "259e637bb508c60e4e73",
-      "title": "Zcash Targets January 2027 for Post-Quantum Private Payments - GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSlR2Q2NMUUV4Y1lQc3VaR1pWeVVRM3hSc2Qzd25NMUtnTW5FdWJZV2pVZnEtMDRJM0k0VWctMVBlYWJCWjl3QXc0TUdIb2tTRWxnU0lVdDJDNkVsOHYxSjRqQW9WTXlXSGxuam9nLXUyNkw4SmYtUm04cjFmd0JYbVYtZHp4cDEycVZHVkgyVW1DYUlTUzhhUzlKb1ZHMlFFRmtNRkVTWmg2SXp3VlZGdFM2emp3OFdSVmtJallfZDJJUUFjZ1lobUFRd2I?oc=5",
-      "source": "GlobeNewswire",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-30T20:51:11+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -645,45 +684,6 @@
       "event_time": null,
       "sentiment": "偏利好",
       "basis": "标题关键词：upgrade",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "517e8d2c8e0d5a2f7dbe",
-      "title": "Zcash holders hand Valar Group $908K, over half of Q4 grants - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjJteE43T0llMUpZRnFVdVk4YVFCdW5GZVc4UEttV2E4WlEwTmhrYWVjUTJBa2NsbURyTUlCNFJ1RG5ZT19zWXR4X0NiVzBVWVFXZ1ptOE0wNExVdEkxcGg2RTVRTkVyUUQ0dEZhOFdDaW9sTUpsTWtaeVBlbmVCWThXdlN0RDJmQ01CTUc1aUp2SFE4OWNZ?oc=5",
-      "source": "Dealroom",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-30T18:08:49+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "4d84f63f77331748cc64",
-      "title": "Zcash Approaches $1000—Is the ZEC Price Rally Driven by Spot Demand, Derivatives or Whales? - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTzFNbUt0TGlpRDFNVTZtQ0ZmMTFsVHBfb01tTmF6NWZMSGFTWS1xbHBJY2h0VUNPRkNNbGZzN1BCUnhBMmVLZHdISHpmc183Q0VCdEZ2WDF5dGlIbDNhQTdWNW1Rbk5pMUstTUJYa0pNUFh4MThTeGUzaW5FUTVPMWt5TzZzYlRTbXJhYzVCWWs1Q1pScEhTaDNHd2ZnazdVTWJuRzBPY2dsZW9seDZUZ3JXZTA0eTA2c1JaWkozWEg5ZHhpcDdROA?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-30T17:52:58+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "833f971e6d8da2866365",
-      "title": "Zcash holders approve $840K grant for private voting system - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1Z3TE1yT0hZVTliS2dPem9JRmFfQmFlYW5aYlRIMVJZQjNqUl9wYW5zZ3hSRllET2plMUZFb24wTjZMQ0VhZjBrUWFWdzFYY1VaVkliclNGTHdEa29iVXVfLVdKbFJjcHFjUHNwQThhMG9SclBDdzl0RUN1WUUtMEE5dzJNZ21iNW5ieGhIWEtjS3RHa1hV?oc=5",
-      "source": "Dealroom",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-30T17:02:46+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     }
   ]
