@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2027-01-01T20:48:41.047097+00:00",
-  "last_success_at": "2027-01-01T20:48:41.047097+00:00",
+  "checked_at": "2027-01-02T01:56:08.575296+00:00",
+  "last_success_at": "2027-01-02T01:56:08.575296+00:00",
   "status": "partial",
   "sources": [
     {
@@ -32,7 +32,7 @@
     {
       "name": "Google News 中文",
       "status": "ok",
-      "matched": 40
+      "matched": 41
     }
   ],
   "items": [
@@ -83,6 +83,32 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2027-01-01T12:43:51+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "e08aaadf2d776b858962",
+      "title": "Coinbase Wrapped ZEC USD (CBZEC-USD) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fWEJQVUo0N01SSVF0eFhxN2NJLUQxeDlsNXhSOE5QVnFXSDQ0aUo3dElBclBud1FWeXlLUTBLVlExRFNnUm9CcXFNZWtySFprVWxnYWtWbkp3ZzRaVjJuTUN1aFdEaUdp?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2027-01-01T10:59:19+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "4002b8cb0a9a897c1322",
+      "title": "Coinbase Wrapped ZEC USD (CBZEC-USD) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fUGRrU2YyMHEtS0wwczRDY3hwSW1ZWjk2cEtzTEtGMmpzSTdwcmhrUzRnZ21PN05PZ2RCYWgwZ25LdzlDMU1Hbzc1a3c5VjNZVm4yOVIyVURxXzR4WFdCb0xXcGVlUFNK?oc=5",
+      "source": "Yahoo Finance UK",
+      "feed": "Google News EN",
+      "kind": "aggregation",
+      "published_at": "2027-01-01T10:23:11+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -206,6 +232,19 @@
       "verification": "未独立核实"
     },
     {
+      "id": "429a423ab2ae9cb08efc",
+      "title": "爆仓后重仓：交易员 Taiki 为何豪赌 Zcash 将在 2027 年跑赢比特币？ - PANews",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96ZnRnbHRPdmtlb1hncWNjTDVwZmp2bzc2VUpsR0dFZ2YxMkt1ZkVxRldLWHQ0SXFuLXhNb1VPOGxMcUdscDZnUjJSOHhqVXhaYWxwMjBfbmcxX255Y3AxdTc3RlJfT3BQcFpVc2tPUm1vU0x3cENSdDVIbjNGTFE?oc=5",
+      "source": "PANews",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-31T16:51:28+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "06294409e0fd7b30ff95",
       "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
@@ -239,6 +278,19 @@
       "feed": "Google News EN",
       "kind": "aggregation",
       "published_at": "2026-12-31T13:43:00+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
+      "id": "c3031eea260960440456",
+      "title": "Zcash (ZEC) 价格突破三个月下跌趋势，14万美元巨鲸空头面临清算 - Brave New Coin",
+      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQRjM1WnZOTGR4bER2SU82Z2RpM3ozWDRXUHNuZVpUUEpxYXMya2tPNlNSWnlJNDZ6UDI0ZDZBZVZQMlhiQlVoZF9ycjJYVlc2em9aMGMzTVo4QXZrbjFQTFpBTlJKb2lOc3FVV1RLNmVOX3RPNko3a0hyNzVVRTE5RzhqQ2tmME5ybDRHUlhhZUNfYWh3UzMzZlVuSWh2MlNMQkJ1RFRLVmN6bWdfOTZTUW9fNzlkMXhoYTF3czd6QzZTajJCb3hfeWp3V3lLbU9fRE1kZGIzTHF0QUNIZjUwLTVMcnBnR0lKN2xVS0hsa2hYRXVrRnB6cTl2SGtZdFdWakFQUE1HSnJmclZkM0pBcUtfcW5aM005aVNhS3JrX2pwbkpYVDBmZGZlYjluXzBVTkxlbkdxc0lSektqNnNTRXVGVzl1bFdRbU9HR1J5X1p6aTdudHZnSFZLOG91QnhWN09vZkV1R3RYMjU5c2N6VkJQMGNzaktENWVTVjNLZWNJaUJZX1JKYkRSSkxrNkJCaUZvNW4zZmM3LTV5YWI1bXNzbw?oc=5",
+      "source": "Brave New Coin",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-31T13:28:43+00:00",
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
@@ -388,19 +440,6 @@
       "verification": "未独立核实"
     },
     {
-      "id": "a13462b40dfd932549ec",
-      "title": "美国 ZEC 现货 ETF 单日总净流入 2766.88 万美元 - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLZ2xycXgwSVF1anM1YmZueFZ6Z0tJa3VuMlpjaTFfUzhGZkFTalY4VDBYRnRMZFozR3h3bXdhcHJOZ2V5R0lPaGNDVVQ1LWxLdWNTdkx1MXhuWFM5?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-31T09:43:03+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
       "id": "38075598ce6a093d3c7e",
       "title": "Zcash Price Analysis: ZEC Breaks 1000, Targets 1200 - FinanceFeeds",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUGY2SzlWWWdJQUIydHZ3Uk15Q19Rc2FBbW01c2ZTV2prbnZZbkRNY19jSGRZNGpfM1YyZ29aYnF4ZFBRNnhxQnB5MUM0S3FrUTlUTGRiMi1YREk1ZHcxMUszNU9nbEJyd2hWSnFoeVlRNE9Da09CWlNNd01pODdfNlptd2pNbVZGc01nSTdIS2ZjYjlqbFk5a09pS2VXZk81?oc=5",
@@ -489,19 +528,6 @@
       "event_time": null,
       "sentiment": "待核实",
       "basis": "标题含不确定表述或正负因素并存，需阅读原文核实",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "4530d6128c63b28fae8d",
-      "title": "Take Out Hyperliquid And Zcash, And Crypto’s 2026 Winners Look Very Different, Grayscale Data Shows - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkZWYjFIS1BzNTBpb2F6VVpGTEFfTEprSHJWYWNWV2thLUlVQmQ5WC1CVGlFM0ZEb1NYSnZSMndtUDNJUDZxWlpuQmZndktVa19yeG1uT3JTWGIwZVQ2WGdYdDJXTTJRemp5ajg4cjVHejk4QnpoZEJMMzVXdW1XWWUwazRyRy1aXzFoc1ZYaWtPMXJGTW4zbGo4dWYyc3VWMWZWNg?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-31T07:19:50+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
       "verification": "未独立核实"
     },
     {
@@ -622,9 +648,22 @@
       "verification": "未独立核实"
     },
     {
+      "id": "8fbf1a56229813c21563",
+      "title": "美国 ZEC 现货 ETF 单日总净流入 2766.88 万美元 - PANews",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42dmtQa1VNRXV5N2pvR1c2eG5pQ3ZIdkZreGk2ZGY0d0VuOHdaTjZTWFFJbjZCT2FDbWF0SkQwWkpGM2ZWWk04ay1nMUVjcV9Bd3RkVTFKV0IzWEt2RVlLRnM5WFNmS015MXpwSTRQWElLbmhzN1NoZEZIVHVEN3M?oc=5",
+      "source": "PANews",
+      "feed": "Google News 中文",
+      "kind": "aggregation",
+      "published_at": "2026-12-31T01:10:45+00:00",
+      "event_time": null,
+      "sentiment": "中性",
+      "basis": "标题未命中明确方向关键词",
+      "verification": "未独立核实"
+    },
+    {
       "id": "4560c99264019f84ae26",
       "title": "美国 ZEC 现货 ETF 单日总净流入 2766.88 万美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZY3pJQUlrSWd5SXM4RnM4RDM5SEhqbzVkTWYxamUzNTdtc2FaYjhobERPaFNQcUdlbWxPWGM3VUJQRlRSTHFiRHQtQ1Z1dnM5dWg3bnVhSjMtX05rcFhYYWp0ZXpDdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrYl9NRXNpQno3N01vRmFSZUt5eFVpdktlbTZCcFR3VlIycVpMSFl2aWlkQmVJdUVwZ1VxWGE4dG5peUZWdkZsX1hyUTB0SzlWVmxldTZ1eHZ1dXZpMTdQTVMyaENMZw?oc=5",
       "source": "TradingView",
       "feed": "Google News 中文",
       "kind": "aggregation",
@@ -645,45 +684,6 @@
       "event_time": null,
       "sentiment": "中性",
       "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "b0a353993a60c87683d7",
-      "title": "Zcash 开发者：呼吁用户将约 3 亿美元 ZEC 转出旧隐私系统 Sapling - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51RW5NZWNUdDNfOERHSXBoeVY1eTA5UDRwVWhtZXRybEhsX0ZmeWM4bFFkeXVjVW55N0tfWDdac0xMcjQ3UlhqWi1fbUFvWWtOeUZMV0pEMXA?oc=5",
-      "source": "CryptoRank",
-      "feed": "Google News 中文",
-      "kind": "aggregation",
-      "published_at": "2026-12-30T22:38:09+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "a5f4c8403efe78dc219a",
-      "title": "Zcash Targets January 2027 For Post-quantum Private Payments - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZQlNoeUdvQ0NKTUdfZEdoVDdiZ1hNTExUXzhZSXltSUlYa2txdklWMmpSbDR3YVFTWGoxSFNuVHdZX0ozOWdBYm9DamJkVTFKSE1KN3M2N2lOeWotUndBdXBLeVh2dFhPNlF6REZhdzdyNTZuZlJNcTZlWEdyZw?oc=5",
-      "source": "Quantum Zeitgeist",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-30T22:28:52+00:00",
-      "event_time": null,
-      "sentiment": "中性",
-      "basis": "标题未命中明确方向关键词",
-      "verification": "未独立核实"
-    },
-    {
-      "id": "d65baeefffc56e9da320",
-      "title": "ZEC Climbs Toward $1000 on ETF Inflows and Post-Quantum Upgrades - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVXNtSEFDTXdwazZCTFhZV0xQY2lmVUtVeVh1ai1uR3pHcjlUdkx5Nkk4M1dFZ0lhNnBPcTk5WTZPOVF6akxpT3ppZXFob0xzSEFnUUxfcGkxZ1p6SF9GZDg0Vy1sUGJJVGJOQ25ya2xoYUQwbHRUU083aU1sY0VHdU9HRmNmaW1ibXQzNzA3MURkTGdWTkE?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News EN",
-      "kind": "aggregation",
-      "published_at": "2026-12-30T21:58:00+00:00",
-      "event_time": null,
-      "sentiment": "偏利好",
-      "basis": "标题关键词：upgrade",
       "verification": "未独立核实"
     }
   ]
